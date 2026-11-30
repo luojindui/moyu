@@ -30,11 +30,16 @@ export class SpriteGrid {
     });
   }
 
-  /** 在 (x,y)（虚拟坐标=帧×scale 前的左上角）绘制某帧，scale 为整数放大倍数 */
-  draw(ctx: CanvasRenderingContext2D, col: number, row: number, x: number, y: number, scale: number): void {
+  /**
+   * 在 (x,y)（虚拟坐标）绘制某帧，scale 为整数放大倍数。
+   * size 可选：目标边长（虚拟单位，默认 = frame）。用于让人物/电脑相对桌子更大。
+   */
+  draw(ctx: CanvasRenderingContext2D, col: number, row: number, x: number, y: number, scale: number, size?: number): void {
     const sx = col * this.frame;
     const sy = row * this.frame;
-    ctx.drawImage(this.img, sx, sy, this.frame, this.frame, x * scale, y * scale, this.frame * scale, this.frame * scale);
+    const d = (size ?? this.frame) * scale;
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(this.img, sx, sy, this.frame, this.frame, x * scale, y * scale, d, d);
   }
 }
 

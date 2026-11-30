@@ -10,6 +10,21 @@ import {
 } from "../engine/events";
 
 /** 场景精灵的行列映射（视觉定稿前可一键调整） */
+/**
+ * 工位比例常量（用户反馈：桌子太大、人物/电脑太小 → 已调窄桌子、放大角色与显示器）
+ * 单位 u = 16 虚拟像素。改动这些数值请同步视觉验收。
+ */
+export const SCENE_METRICS = {
+  /** 桌子宽度（原 4.2u） */
+  deskWidthU: 3.4,
+  /** 人物边长（原 1u） */
+  workerSizeU: 1.6,
+  /** 显示器边长（原 1u） */
+  pcSizeU: 1.3,
+  /** 显示器相对桌子中心的横向偏移 */
+  pcOffsetU: 0.3,
+} as const;
+
 export const SPRITE_MAP = {
   worker: { typingRow: 2, drinkingRow: 5, walkRow: 0 },
   computer: { screenRow: 0 },
@@ -233,9 +248,12 @@ export class Scene {
     const { worker, computer, cooler } = this.sprites;
 
     // ================= 工位 =================
-    const deskW = 4.2 * u;
+    // 用户反馈：桌子太大、人物/电脑太小 → 桌子收窄、角色与显示器放大
+    const deskW = SCENE_METRICS.deskWidthU * u;
     const deskX = vw / 2 - deskW / 2;
     const deskY = groundY - 2 * u;
+    const WORKER_SIZE = SCENE_METRICS.workerSizeU * u;
+    const PC_SIZE = SCENE_METRICS.pcSizeU * u;
 
     // 饮水机（右墙脚，桌子右侧）
     const coolerX = vw - 1.9 * u;
@@ -248,13 +266,15 @@ export class Scene {
 
     // 职员（坐姿，先画——桌沿会盖住下半身）
     const row = this.drinkUntil >= 0 ? SPRITE_MAP.worker.drinkingRow : SPRITE_MAP.worker.typingRow;
-    const wkrX = vw / 2 - u / 2;
-    const wkrY = deskY - 1.55 * u;
+    // 人物底部落在桌沿下方一点（被桌板自然遮住），整体比原来大 75%
+    // 人物略偏左，显示器偏右：形成"坐在桌前偏一侧"的自然构图，互不遮挡太多
+    const wkrX = vw / 2 - WORKER_SIZE / 2 - 0.18 * u;
+    const wkrY = deskY - 0.05 * u - WORKER_SIZE;
     const activeWorker = this.sprites.workers?.[this.palette % (this.sprites.workers.length || 1)] ?? worker;
     if (activeWorker) {
-      activeWorker.draw(ctx, this.workerCol, row, wkrX, wkrY, s);
+      activeWorker.draw(ctx, this.workerCol, row, wkrX, wkrY, s, WORKER_SIZE);
     } else {
-      R(wkrX, wkrY, u, 1.05 * u, "#e8c8a8");
+      R(wkrX, wkrY, WORKER_SIZE, WORKER_SIZE, "#e8c8a8");
     }
 
     // 桌面 + 桌腿 + 横撑
@@ -264,24 +284,24 @@ export class Scene {
     R(deskX + deskW - 0.48 * u, deskY + 0.5 * u, 0.28 * u, 2 * u, "#6d5238");
     R(deskX + 0.2 * u, deskY + 1.9 * u, deskW - 0.4 * u, 0.18 * u, "#5d4630");
 
-    // 显示器（桌上正对职员）
-    const pcX = vw / 2 - u / 2;
-    const pcY = deskY - 1.05 * u;
+    // 显示器（桌上正对职员，放大到 1.25u 并坐在桌板上）
+    const pcX = vw / 2 - PC_SIZE / 2 + SCENE_METRICS.pcOffsetU * u;
+    const pcY = deskY - PC_SIZE + 0.1 * u;
     if (computer) {
-      computer.draw(ctx, this.screenCol, SPRITE_MAP.computer.screenRow, pcX, pcY, s);
+      computer.draw(ctx, this.screenCol, SPRITE_MAP.computer.screenRow, pcX, pcY, s, PC_SIZE);
     } else {
-      R(pcX, pcY, u, u, "#c8c8d8");
+      R(pcX, pcY, PC_SIZE, PC_SIZE, "#c8c8d8");
     }
 
-    // 键盘（显示器前）
-    R(vw / 2 - 0.9 * u, deskY - 0.42 * u, 1.8 * u, 0.22 * u, "#d8d8e0");
-    R(vw / 2 - 0.85 * u, deskY - 0.38 * u, 1.7 * u, 0.14 * u, "#b9b9c8");
+    // 键盘（显示器前，按新桌宽收窄）
+    R(vw / 2 - 0.58 * u, deskY - 0.26 * u, 1.16 * u, 0.18 * u, "#d8d8e0");
+    R(vw / 2 - 0.54 * u, deskY - 0.22 * u, 1.08 * u, 0.11 * u, "#b9b9c8");
 
     // 桌面小物：马克杯 + 文件堆
-    R(deskX + deskW - 0.95 * u, deskY - 0.48 * u, 0.42 * u, 0.48 * u, "#ddd6c6");
-    R(deskX + deskW - 0.86 * u, deskY - 0.36 * u, 0.2 * u, 0.2 * u, "#4a3021");
-    R(deskX + 0.25 * u, deskY - 0.28 * u, 0.75 * u, 0.28 * u, "#cfd6e6");
-    R(deskX + 0.32 * u, deskY - 0.42 * u, 0.6 * u, 0.18 * u, "#e8eefc");
+    R(deskX + deskW - 0.62 * u, deskY - 0.44 * u, 0.36 * u, 0.44 * u, "#ddd6c6");
+    R(deskX + deskW - 0.54 * u, deskY - 0.33 * u, 0.18 * u, 0.18 * u, "#4a3021");
+    R(deskX + 0.22 * u, deskY - 0.26 * u, 0.62 * u, 0.26 * u, "#cfd6e6");
+    R(deskX + 0.28 * u, deskY - 0.38 * u, 0.5 * u, 0.16 * u, "#e8eefc");
 
     // ================= 提示 / 事件横幅 =================
     ctx.textAlign = "center";
