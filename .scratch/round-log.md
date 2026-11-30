@@ -484,3 +484,19 @@ final-hardcore / final-frag / final-quitter / final-collector / final-manager / 
 - **46 文件 / 262 测试全绿**
 - 0 孤儿进程
 - 文档：spec-batch1~5 + PROJECT-SUMMARY + round-log
+
+---
+
+## v1.0.1：场景比例优化（用户反馈：桌子太大、人物电脑太小）
+| 项目 | v1.0.0 | v1.0.1 | 变化 |
+|---|---|---|---|
+| 桌子宽度 | 4.2u | **3.4u** | −19% |
+| 人物边长 | 1.0u | **1.6u** | **+60%** |
+| 显示器边长 | 1.0u | **1.3u** | **+30%** |
+| 显示器位置 | 正中（挡住人物脸） | 略右移 0.3u | 脸部完整可见 |
+
+- `SpriteGrid.draw()` 新增 `size` 参数（支持按虚拟单位指定目标尺寸，保持像素锐利：`imageSmoothingEnabled=false`）
+- 比例抽成 `SCENE_METRICS` 常量 + 5 条回归测试（防以后又把人物画小）
+- 键盘/桌面小物按新桌宽同步收窄
+- 对比图：`docs/scene-compare.png`
+- 测试：47 文件 / 267 例全绿；线上 v1.0.1 包 `index-Dm2zSJxw.js` 与本地一致，点击与交互验证正常
