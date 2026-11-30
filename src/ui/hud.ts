@@ -5,6 +5,7 @@ import { effectOf } from "../engine/upgrades";
 import { rankFor } from "../engine/titles";
 import { dailyAllDone } from "../engine/daily";
 import { canPrestige } from "../engine/prestige";
+import { formatDuration, prestigeAdvice } from "../engine/pacing";
 import { CARDS } from "../engine/cards";
 
 /** HUD 节流刷新（由主循环 ~150ms 调用一次） */
@@ -65,9 +66,20 @@ export class Hud {
     }
     if (canPrestige(state)) {
       // 转生入口常驻可见（原来只在 📔 里，佛系党发现不了）
-      this.elStreak.textContent = state.prestige > 0 ? `♻ 转生×${state.prestige}（可晋升）` : "♻ 可离职再就业";
+      // 后期硬墙时改成明确建议：攒一次升级太久就提示转生，并给出可得点数与倍率
+      const adv = prestigeAdvice(state);
+      if (adv.suggest) {
+        this.elStreak.textContent = `♻ 该转生了！+${adv.points} 点（×${adv.multBefore.toFixed(1)}→×${adv.multAfter.toFixed(1)}）`;
+        this.elStreak.classList.add("prestige-hint");
+        this.elStreak.title = `当前攒一次升级约需 ${formatDuration(adv.secondsToNext)}，转生后约 ${formatDuration(adv.secondsToNextAfter)}`;
+      } else {
+        this.elStreak.textContent = state.prestige > 0 ? `♻ 转生×${state.prestige}（可晋升）` : "♻ 可离职再就业";
+        this.elStreak.classList.remove("prestige-hint");
+        this.elStreak.title = "点 📔 打开日报，可离职再就业";
+      }
       this.elStreak.classList.remove("hidden");
     } else if (state.prestige > 0) {
+      this.elStreak.classList.remove("prestige-hint");
       this.elStreak.textContent = `♻ 转生×${state.prestige}`;
       this.elStreak.classList.remove("hidden");
     }

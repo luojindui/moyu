@@ -23,6 +23,7 @@ import { chapterFor, zhouLine, bossOutcome, bossChoiceLine, HR_PRESTIGE_LINE } f
 import { APP_VERSION } from "./version";
 import { RECORDS_KEY, parseRecords, updateRecords, type Records } from "./engine/records";
 import { doPrestige } from "./engine/prestige";
+import { formatDuration, prestigeAdvice } from "./engine/pacing";
 import { dailyAllDone, dailyReward, ensureDaily, dailyTrack, claimDaily } from "./engine/daily";
 import { ACHIEVEMENTS, achDone } from "./engine/achievements";
 import { Hud } from "./ui/hud";
@@ -571,6 +572,8 @@ async function boot(): Promise<void> {
   const rng = Math.random;
   let frameErrorLogged = false;
   let lastDailyHintAt = 0;
+  let lastPrestigeHintAt = 0;
+  let lastPrestigeSuggest = false;
   let doneAch = new Set<string>();
   // 新手期：目标链未走完前，隐藏系统入口角标（避免首分钟就被"作业墙"劝退）
   let onboardingActive = true;
@@ -896,6 +899,22 @@ async function boot(): Promise<void> {
           showToast(`🏆 成就解锁：${a.name}`);
           announce(`成就解锁：${a.name}`, 1);
         }
+      }
+      // 转生引导：后期"攒一次升级"太久时，主动提示转生（首次触发 + 每 10 分钟最多一次）
+      {
+        const adv = prestigeAdvice(state);
+        const nowMs = Date.now();
+        if (adv.suggest && (!lastPrestigeSuggest || nowMs - lastPrestigeHintAt > 600_000)) {
+          lastPrestigeHintAt = nowMs;
+          // 延后 2.2s 再弹：避免和同帧的「成就解锁」等 toast 互相覆盖
+          setTimeout(() => {
+            showToast(
+              `⏳ 攒一次升级约需 ${formatDuration(adv.secondsToNext)}，建议转生：+${adv.points} 点（倍率 ×${adv.multBefore.toFixed(1)}→×${adv.multAfter.toFixed(1)}）`,
+            );
+            announce(`建议转生，可得 ${adv.points} 点，倍率提升到 ${adv.multAfter.toFixed(1)} 倍`, 1);
+          }, 2200);
+        }
+        lastPrestigeSuggest = adv.suggest;
       }
       // 成就用：记录历史最高挂机/秒 & 段位
       {

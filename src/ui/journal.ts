@@ -7,6 +7,7 @@ import { formatMoyu } from "../engine/format";
 import { CLICK_MEMES } from "../engine/flavor";
 import { clickPowerOf } from "../engine/actions";
 import { canPrestige, prestigeGain, prestigeMultiplier, prestigeThreshold } from "../engine/prestige";
+import { formatDuration, prestigeAdvice } from "../engine/pacing";
 import { computeStats } from "../engine/stats";
 import {
   ACHIEVEMENTS,
@@ -252,13 +253,17 @@ export class Journal {
 
     // 转生信息
     const gain = prestigeGain(state);
+    const adv = prestigeAdvice(state);
     const unlocked = canPrestige(state);
     this.elPrestigeBtn.disabled = !unlocked;
     this.elPrestigeBtn.textContent = unlocked
       ? `离职再就业：+${gain} 点（永久 ×${prestigeMultiplier(state.prestige + gain).toFixed(2)}）`
       : `未解锁（本局累计 ${formatMoyu(state.totalEarned)} / 需 ${formatMoyu(prestigeThreshold(state))}）`;
-    this.elPrestigeInfo.textContent =
-      state.prestige > 0 ? `已有 ${state.prestige} 点 · 当前 ×${prestigeMultiplier(state.prestige).toFixed(2)}` : "";
+    const pacingText = adv.suggest
+      ? `⏳ 攒一次升级约需 ${formatDuration(adv.secondsToNext)}；转生后约 ${formatDuration(adv.secondsToNextAfter)}。`
+      : "";
+    const ownedText = state.prestige > 0 ? `已有 ${state.prestige} 点 · 当前 ×${prestigeMultiplier(state.prestige).toFixed(2)}` : "";
+    this.elPrestigeInfo.textContent = [pacingText, ownedText].filter(Boolean).join(" ");
 
     // 最新收集（彩蛋优先展示文本）
     const latestFlavor = state.collected.flavors.at(-1);

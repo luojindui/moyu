@@ -1,7 +1,8 @@
 import type { GameState } from "../engine/state";
-import { UPGRADES, costOf, marginalEffect, milestoneGap, valueScoreOf } from "../engine/upgrades";
+import { UPGRADES, effectOf, costOf, marginalEffect, milestoneGap, valueScoreOf } from "../engine/upgrades";
 import { formatMoyu } from "../engine/format";
 import { clickPowerOf } from "../engine/actions";
+import { affordanceText } from "../engine/pacing";
 import { flavorFor } from "../engine/flavor";
 
 /** 展示顺序：点击线与挂机线交错，保证首屏就能看到挂机卡（挂机是核心卖点） */
@@ -151,9 +152,13 @@ export class Shop {
       }
       const remain = btn.querySelector(".shop-remain")!;
       if (state.moyu < price) {
-        const gapVal = price - state.moyu;
-        const perTap = Math.max(1, clickPowerOf(state));
-        remain.textContent = u.clickPower ? `再戳 ${Math.ceil(gapVal / perTap)} 下` : `还差 ${formatMoyu(gapVal)}`;
+        // 点击次数合理时才写「再戳 N 下」；否则给出时间估算（避免「再戳 289 万下」）
+        remain.textContent = affordanceText({
+          isClick: !!u.clickPower,
+          gap: price - state.moyu,
+          clickPower: clickPowerOf(state),
+          idleRate: effectOf(state).idleRate,
+        });
       } else {
         remain.textContent = "";
       }

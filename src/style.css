@@ -1633,3 +1633,19 @@ body.onboarding #btn-arcade .arcade-badge {
   font-size: 11px;
   color: #b8b39c;
 }
+
+/* 转生建议高亮（后期硬墙时提示玩家转生） */
+#hud-streak.prestige-hint {
+  color: #10241a;
+  background: #ffd76e;
+  padding: 1px 6px;
+  border-radius: 4px;
+  animation: prestigePulse 1.6s ease-in-out infinite;
+}
+@keyframes prestigePulse {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.18); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #hud-streak.prestige-hint { animation: none; }
+}
