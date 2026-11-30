@@ -1,0 +1,25 @@
+[08:53:09] 捕捉 toast 覆盖截图
+[08:53:11] 新手 390 完成，帧数 12
+[08:53:12] 新手 375 完成，帧数 12
+[08:53:14] buy plant: clicked
+[08:53:14] buy lamp: clicked
+[08:53:14] buy rug: clicked
+[08:53:14] buy fridge: clicked
+[08:53:15] buy chair: clicked
+[08:53:15] buy aquarium: clicked
+[08:53:15] buy projector: clicked
+[08:53:15] buy catbed: clicked
+[08:53:19] 装修 390 完成，decor=["plant","lamp","rug","fridge","chair","aquarium","projector","catbed"] 帧数 12
+[08:53:20] 装修 1280 完成，帧数 0
+[08:53:23] 连击完成 fx=6
+file:///Users/p/Desktop/workspace/code/moyu/playtest/vis-review/lib/cdp.mjs:59
+  throw new Error(`waitFor timeout: ${label}`);
+        ^
+
+Error: waitFor timeout: cards modal
+    at waitFor (file:///Users/p/Desktop/workspace/code/moyu/playtest/vis-review/lib/cdp.mjs:59:9)
+    at async runChrome.timeoutMs (file:///Users/p/Desktop/workspace/code/moyu/playtest/vis-review/shots.mjs:224:5)
+    at async runChrome (file:///Users/p/Desktop/workspace/code/moyu/playtest/lib/chrome.mjs:53:12)
+    at async file:///Users/p/Desktop/workspace/code/moyu/playtest/vis-review/shots.mjs:127:1
+
+Node.js v22.23.2

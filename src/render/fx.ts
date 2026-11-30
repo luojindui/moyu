@@ -73,9 +73,14 @@ export class Fx {
   draw(ctx: CanvasRenderingContext2D, scale: number, viewW = 240, viewH = 160): void {
     ctx.textAlign = "center";
     for (const t of this.texts) {
-      ctx.globalAlpha = Math.max(0, t.alpha);
+      const age = (performance.now() - t.born) / 1000;
+      // 前 0.35 秒保持全不透明，之后才淡出（原来 0.25s 后就难读了）
+      const a = age < 0.35 ? 1 : Math.max(0, t.alpha);
+      ctx.globalAlpha = a;
       ctx.font = `bold ${Math.max(13, 5 * scale)}px system-ui`;
       ctx.fillStyle = "#fff8e1";
+      ctx.strokeStyle = "#20243a";
+      ctx.lineWidth = Math.max(2, scale * 0.7);
       // 长文本按宽度折成两行，避免在手机上被左右裁切
       const maxW = viewW - 16;
       const lines: string[] = [];
@@ -95,6 +100,8 @@ export class Fx {
       const cx = Math.max(halfMax, Math.min(viewW - halfMax, t.x));
       const cy = Math.max(18, Math.min(viewH - 8, t.y));
       shown.forEach((line, i) => {
+        // 先描边再填字：像素风场景里白字有深描边才读得清
+        ctx.strokeText(line, cx, cy + i * 11 * scale);
         ctx.fillText(line, cx, cy + i * 11 * scale);
       });
     }

@@ -1,0 +1,1055 @@
+{
+  "cardsModal": {
+    "rect": {
+      "x": 15.59375,
+      "y": 209.5,
+      "w": 358.796875,
+      "h": 425
+    },
+    "cardCount": 3
+  },
+  "decor390": {
+    "scene": {
+      "canvas": {
+        "x": 0,
+        "y": 75,
+        "w": 390,
+        "h": 625,
+        "cssW": 780,
+        "cssH": 1250
+      },
+      "dpr": 2,
+      "byWidth": 3,
+      "byHeight": 5,
+      "scale": 3,
+      "vw": 130,
+      "vh": 208.33333333333334,
+      "groundY": 141.13333333333333,
+      "shortView": false,
+      "hudH": 75,
+      "shopH": 144.25,
+      "appW": 390
+    },
+    "ui": {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "dpr": 2
+      },
+      "hud": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75
+      },
+      "quest": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "questVisible": false,
+      "stage": {
+        "x": 0,
+        "y": 75,
+        "w": 390,
+        "h": 624.8
+      },
+      "shop": {
+        "x": 0,
+        "y": 699.8,
+        "w": 390,
+        "h": 144.3
+      },
+      "hudSub": {
+        "x": 12,
+        "y": 45,
+        "w": 366,
+        "h": 20
+      },
+      "hudSubText": "点击 +1.3\n不点也 0.3/秒\n宇宙尽头 20%\n♻ 可离职再就业\n🎮\n3\n👥\n精力 100\n天赋\n🔊\n📔",
+      "hudMoyuText": "7.65亿摸鱼值",
+      "buttons": {
+        "btn-arcade": {
+          "x": 336,
+          "y": 458,
+          "w": 44,
+          "h": 44,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "btn-team": {
+          "x": 336,
+          "y": 510,
+          "w": 44,
+          "h": 44,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "btn-mute": {
+          "x": 336,
+          "y": 562,
+          "w": 44,
+          "h": 44,
+          "radius": "50%",
+          "fontSize": "18px"
+        },
+        "btn-journal": {
+          "x": 336,
+          "y": 614,
+          "w": 44,
+          "h": 44,
+          "radius": "4px",
+          "fontSize": "15px"
+        }
+      },
+      "shopScroll": {
+        "scrollWidth": 1332,
+        "clientWidth": 374,
+        "visibleCards": 2.67
+      },
+      "cards": [
+        {
+          "w": 140,
+          "h": 105,
+          "name": "咖啡续命",
+          "nameClip": false,
+          "next": "+1 点击力",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "★ 点击最优",
+          "cost": "15 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "刷手机",
+          "nameClip": false,
+          "next": "+1/秒 · ×2差5级",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "★ 挂机最优",
+          "cost": "50 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "带薪喝水",
+          "nameClip": false,
+          "next": "+2 点击力",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "100 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "带薪蹲坑",
+          "nameClip": false,
+          "next": "+5/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "600 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "人体工学椅",
+          "nameClip": false,
+          "next": "+5 点击力",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "800 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "摸鱼群聊",
+          "nameClip": false,
+          "next": "+15/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "4000 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "无用会议",
+          "nameClip": false,
+          "next": "+50/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "2.50万 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "深度摸鱼",
+          "nameClip": false,
+          "next": "+180/秒 · ×2差5级",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "15.00万 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "退休式躺平",
+          "nameClip": false,
+          "next": "+700/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "100.00万 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        }
+      ],
+      "onboardingClass": false,
+      "toastVisible": false,
+      "toastRect": null,
+      "panels": {
+        "journal": false,
+        "team": false,
+        "cards": false,
+        "arcade": false,
+        "bossChoice": false,
+        "welcome": false
+      },
+      "colors": {
+        "hudBg": "rgb(35, 35, 50)",
+        "hudMain": "rgb(255, 215, 110)",
+        "hudSub": "rgb(168, 164, 147)",
+        "shopBg": "rgb(35, 35, 50)",
+        "cardBg": "rgb(61, 74, 107)",
+        "cardName": "rgb(244, 241, 232)",
+        "cardNext": "rgb(184, 224, 255)",
+        "cardRemain": "rgb(184, 179, 156)",
+        "cardCost": "rgb(255, 215, 110)",
+        "cardFlavor": null,
+        "hudCard": "rgb(255, 215, 110)",
+        "hudCombo": "rgb(126, 200, 255)",
+        "stageCursor": "pointer",
+        "toastBg": "rgba(24, 24, 38, 0.94)",
+        "toastFont": "14px"
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "moyu": 765257010.8620378,
+      "fps": 60,
+      "frames": 377
+    },
+    "decor": [
+      "plant",
+      "lamp",
+      "rug",
+      "fridge",
+      "chair",
+      "aquarium",
+      "projector",
+      "catbed"
+    ],
+    "frames": 16
+  },
+  "decor1280": {
+    "scene": {
+      "canvas": {
+        "x": 190,
+        "y": 75,
+        "w": 900,
+        "h": 581,
+        "cssW": 1800,
+        "cssH": 1162
+      },
+      "dpr": 2,
+      "byWidth": 7,
+      "byHeight": 4,
+      "scale": 4,
+      "vw": 225,
+      "vh": 145.25,
+      "groundY": 78.05,
+      "shortView": true,
+      "hudH": 75,
+      "shopH": 144.25,
+      "appW": 900
+    },
+    "ui": {
+      "viewport": {
+        "w": 1280,
+        "h": 800,
+        "dpr": 2
+      },
+      "hud": {
+        "x": 190,
+        "y": 0,
+        "w": 900,
+        "h": 75
+      },
+      "quest": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "questVisible": false,
+      "stage": {
+        "x": 190,
+        "y": 75,
+        "w": 900,
+        "h": 580.8
+      },
+      "shop": {
+        "x": 190,
+        "y": 655.8,
+        "w": 900,
+        "h": 144.3
+      },
+      "hudSub": {
+        "x": 202,
+        "y": 45,
+        "w": 876,
+        "h": 20
+      },
+      "hudSubText": "点击 +1.3\n不点也 0.3/秒\n宇宙尽头 20%\n♻ 可离职再就业\n🎮\n3\n👥\n精力 100\n天赋\n🔊\n📔",
+      "hudMoyuText": "7.65亿摸鱼值",
+      "buttons": {
+        "btn-arcade": {
+          "x": 1226,
+          "y": 414,
+          "w": 44,
+          "h": 44,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "btn-team": {
+          "x": 1226,
+          "y": 466,
+          "w": 44,
+          "h": 44,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "btn-mute": {
+          "x": 1226,
+          "y": 518,
+          "w": 44,
+          "h": 44,
+          "radius": "50%",
+          "fontSize": "18px"
+        },
+        "btn-journal": {
+          "x": 1226,
+          "y": 570,
+          "w": 44,
+          "h": 44,
+          "radius": "4px",
+          "fontSize": "15px"
+        }
+      },
+      "shopScroll": {
+        "scrollWidth": 1332,
+        "clientWidth": 884,
+        "visibleCards": 6.31
+      },
+      "cards": [
+        {
+          "w": 140,
+          "h": 105,
+          "name": "咖啡续命",
+          "nameClip": false,
+          "next": "+1 点击力",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "★ 点击最优",
+          "cost": "15 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "刷手机",
+          "nameClip": false,
+          "next": "+1/秒 · ×2差5级",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "★ 挂机最优",
+          "cost": "50 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "带薪喝水",
+          "nameClip": false,
+          "next": "+2 点击力",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "100 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "带薪蹲坑",
+          "nameClip": false,
+          "next": "+5/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "600 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "人体工学椅",
+          "nameClip": false,
+          "next": "+5 点击力",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "800 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "摸鱼群聊",
+          "nameClip": false,
+          "next": "+15/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "4000 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "无用会议",
+          "nameClip": false,
+          "next": "+50/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "2.50万 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "深度摸鱼",
+          "nameClip": false,
+          "next": "+180/秒 · ×2差5级",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "15.00万 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        },
+        {
+          "w": 140,
+          "h": 105,
+          "name": "退休式躺平",
+          "nameClip": false,
+          "next": "+700/秒",
+          "nextClip": false,
+          "nextH": 16,
+          "value": "",
+          "cost": "100.00万 摸鱼值",
+          "remain": "",
+          "remainClip": false,
+          "fontSizes": {
+            "name": "13px",
+            "next": "13px",
+            "remain": "12px",
+            "cost": "15px"
+          },
+          "affordable": true
+        }
+      ],
+      "onboardingClass": false,
+      "toastVisible": false,
+      "toastRect": null,
+      "panels": {
+        "journal": false,
+        "team": false,
+        "cards": false,
+        "arcade": false,
+        "bossChoice": false,
+        "welcome": false
+      },
+      "colors": {
+        "hudBg": "rgb(35, 35, 50)",
+        "hudMain": "rgb(255, 215, 110)",
+        "hudSub": "rgb(168, 164, 147)",
+        "shopBg": "rgb(35, 35, 50)",
+        "cardBg": "rgb(61, 74, 107)",
+        "cardName": "rgb(244, 241, 232)",
+        "cardNext": "rgb(184, 224, 255)",
+        "cardRemain": "rgb(184, 179, 156)",
+        "cardCost": "rgb(255, 215, 110)",
+        "cardFlavor": null,
+        "hudCard": "rgb(255, 215, 110)",
+        "hudCombo": "rgb(126, 200, 255)",
+        "stageCursor": "pointer",
+        "toastBg": "rgba(24, 24, 38, 0.94)",
+        "toastFont": "14px"
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "moyu": 765257011.4940827,
+      "fps": 60,
+      "frames": 487
+    },
+    "frames": 18
+  },
+  "combo": {
+    "fxTexts": [
+      {
+        "x": 205,
+        "y": 251,
+        "text": "连点×6 +1"
+      },
+      {
+        "x": 196,
+        "y": 220,
+        "text": "连点×7 +1"
+      },
+      {
+        "x": 212,
+        "y": 234,
+        "text": "连点×8 +1"
+      },
+      {
+        "x": 188,
+        "y": 231,
+        "text": "连点×9 +1"
+      },
+      {
+        "x": 196,
+        "y": 241,
+        "text": "连点×10 +1"
+      },
+      {
+        "x": 202,
+        "y": 213,
+        "text": "连点×11 +1"
+      }
+    ],
+    "state": {
+      "totalClicks": 20
+    }
+  },
+  "boss": {
+    "rect": {
+      "x": 15.59375,
+      "y": 417,
+      "w": 358.796875,
+      "h": 227
+    },
+    "tell": "有人过来了——他一路盯着别人的屏幕走过来",
+    "opts": [
+      "立刻装忙",
+      "切到工作界面",
+      "继续摸鱼"
+    ],
+    "banner": {
+      "surviveStreak": 0
+    }
+  },
+  "journal": {
+    "rect": {
+      "x": 25,
+      "y": 75.953125,
+      "w": 340,
+      "h": 692.078125
+    },
+    "scrollH": {
+      "scroll": 3320,
+      "client": 684
+    }
+  },
+  "teamDecor": {
+    "rect": {
+      "x": 15.59375,
+      "y": 59.078125,
+      "w": 358.796875,
+      "h": 725.828125
+    },
+    "scrollH": {
+      "scroll": 718,
+      "client": 718
+    }
+  },
+  "decor375": {
+    "scene": {
+      "canvas": {
+        "x": 0,
+        "y": 75,
+        "w": 375,
+        "h": 448,
+        "cssW": 750,
+        "cssH": 896
+      },
+      "dpr": 2,
+      "byWidth": 3,
+      "byHeight": 3,
+      "scale": 3,
+      "vw": 125,
+      "vh": 149.33333333333334,
+      "groundY": 82.13333333333334,
+      "shortView": true,
+      "hudH": 75,
+      "shopH": 144.25,
+      "appW": 375
+    }
+  },
+  "drink": {
+    "frames": 84,
+    "workerSrcRows": [
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ],
+      [
+        80
+      ]
+    ],
+    "t": 23024.900000572205
+  },
+  "pixelScene": {
+    "canvas": {
+      "x": 0,
+      "y": 75,
+      "w": 390,
+      "h": 625,
+      "cssW": 780,
+      "cssH": 1250
+    },
+    "dpr": 1,
+    "byWidth": 3,
+    "byHeight": 5,
+    "scale": 3,
+    "vw": 130,
+    "vh": 208.33333333333334,
+    "groundY": 141.13333333333333,
+    "shortView": false,
+    "hudH": 75,
+    "shopH": 144.25,
+    "appW": 390
+  },
+  "pixelFrames": 16,
+  "errors": []
+}

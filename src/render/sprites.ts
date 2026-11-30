@@ -37,9 +37,12 @@ export class SpriteGrid {
   draw(ctx: CanvasRenderingContext2D, col: number, row: number, x: number, y: number, scale: number, size?: number): void {
     const sx = col * this.frame;
     const sy = row * this.frame;
-    const d = (size ?? this.frame) * scale;
+    // 像素对齐：目标尺寸取整到 frame 的整数倍，源像素才会是整数设备像素（否则 4.8px 忽粗忽细）
+    const want = (size ?? this.frame) * scale;
+    const k = Math.max(1, Math.round(want / this.frame));
+    const d = this.frame * k;
     ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(this.img, sx, sy, this.frame, this.frame, x * scale, y * scale, d, d);
+    ctx.drawImage(this.img, sx, sy, this.frame, this.frame, Math.round(x * scale), Math.round(y * scale), d, d);
   }
 }
 

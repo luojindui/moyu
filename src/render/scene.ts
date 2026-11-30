@@ -21,8 +21,10 @@ export const SCENE_METRICS = {
   workerSizeU: 1.6,
   /** 显示器边长（原 1u） */
   pcSizeU: 1.3,
-  /** 显示器相对桌子中心的横向偏移 */
-  pcOffsetU: 0.3,
+  /** 显示器相对桌子中心的横向偏移（右侧留出人物脸部空间） */
+  pcOffsetU: 0.85,
+  /** 饮水机边长（原 1u，用户反馈太小；与冰箱 2.05u 等高，符合真实比例） */
+  coolerSizeU: 1.8,
 } as const;
 
 export const SPRITE_MAP = {
@@ -109,7 +111,8 @@ export class Scene {
   private layout() {
     const vw = this.w / this.scale;
     const vh = this.h / this.scale;
-    const groundY = vh - 4.2 * 16;
+    // 地面高度自适应：短屏（375×667 / 桌面横屏）地板不再固定占 4.2u，否则墙面被压扁、场景挤成一团
+    const groundY = vh - Math.min(4.2 * 16, vh * 0.36);
     const deskX = vw / 2 - 2.2 * 16;
     const deskY = groundY - 1.9 * 16;
     return { vw, vh, groundY, deskX, deskY };
@@ -119,26 +122,31 @@ export class Scene {
     const s = this.scale;
     const { vw, vh, groundY } = this.layout();
     const u = 16;
+    // 矩形取整到整数设备像素：避免小数坐标产生的 1px 抗锯齿半色边与细缝
     const R = (x: number, y: number, w: number, h: number, color: string): void => {
+      const x0 = Math.round(x * s);
+      const y0 = Math.round(y * s);
+      const x1 = Math.round((x + w) * s);
+      const y1 = Math.round((y + h) * s);
       ctx.fillStyle = color;
-      ctx.fillRect(x * s, y * s, w * s, h * s);
+      ctx.fillRect(x0, y0, Math.max(0, x1 - x0), Math.max(0, y1 - y0));
     };
 
     // ================= 背景 =================
     // 墙面 + 竖条纹 + 护墙板
-    R(0, 0, vw, groundY, "#3a3f5c");
+    R(0, 0, vw, groundY, "#454c6e");
     ctx.globalAlpha = 0.05;
     for (let x = 0; x < vw; x += u * 2) R(x, 0, u, groundY, "#ffffff");
     ctx.globalAlpha = 1;
-    R(0, groundY - 3.4 * u, vw, 3.4 * u, "#353b56");
-    R(0, groundY - 3.4 * u, vw, 0.25 * u, "#4b5271");
+    R(0, groundY - 3.4 * u, vw, 3.4 * u, "#3f4665");
+    R(0, groundY - 3.4 * u, vw, 0.25 * u, "#586084");
     R(0, groundY - 0.5 * u, vw, 0.5 * u, "#2e334d");
 
     // 地板（透视砖）
-    R(0, groundY, vw, vh - groundY, "#5a4a3f");
+    R(0, groundY, vw, vh - groundY, "#6a584a");
     for (let i = 0; i * u < vh - groundY + u; i++) {
       const y = groundY + i * u;
-      R(0, y, vw, 0.12 * u, "#6b584b");
+      R(0, y, vw, 0.12 * u, "#7a6656");
       const inset = i * u * 0.3;
       for (let x = -inset; x < vw; x += u * 2) R(x, y, u, 0.12 * u, "#4c3f37");
     }
@@ -149,8 +157,8 @@ export class Scene {
     const winW = 3.6 * u;
     const winH = 2.4 * u;
     R(winX - 0.35 * u, winY - 0.35 * u, winW + 0.7 * u, winH + 0.7 * u, "#262b42");
-    R(winX, winY, winW, winH, "#7ec8ff");
-    R(winX, winY, winW, winH * 0.42, "#a3dcff");
+    R(winX, winY, winW, winH, "#5fa9d6");
+    R(winX, winY, winW, winH * 0.42, "#8ec4e8");
     R(winX + 0.4 * u, winY + 0.5 * u, 1.1 * u, 0.35 * u, "#eef8ff");
     R(winX + 0.75 * u, winY + 0.32 * u, 0.7 * u, 0.3 * u, "#eef8ff");
     R(winX + 2.2 * u, winY + 1.35 * u, 0.95 * u, 0.3 * u, "#dff2ff");
@@ -164,44 +172,45 @@ export class Scene {
     const clockY = 2 * u;
     ctx.fillStyle = "#e8e2d0";
     ctx.beginPath();
-    ctx.arc(clockX * s, clockY * s, 0.72 * u * s, 0, Math.PI * 2);
+    ctx.arc(clockX * s, clockY * s, 0.45 * u * s, 0, Math.PI * 2);
     ctx.fill();
     ctx.strokeStyle = "#262b42";
     ctx.lineWidth = Math.max(2, s);
     ctx.beginPath();
-    ctx.arc(clockX * s, clockY * s, 0.72 * u * s, 0, Math.PI * 2);
+    ctx.arc(clockX * s, clockY * s, 0.45 * u * s, 0, Math.PI * 2);
     ctx.stroke();
     ctx.beginPath();
     ctx.moveTo(clockX * s, clockY * s);
-    ctx.lineTo(clockX * s + 0.32 * u * s, clockY * s - 0.22 * u * s);
+    ctx.lineTo(clockX * s + 0.2 * u * s, clockY * s - 0.14 * u * s);
     ctx.stroke();
 
     // 地毯（桌下，锚定工位；需购买「毛绒地毯」）
     if (this.decor.includes("rug")) {
       ctx.globalAlpha = 0.82;
-      R(vw / 2 - 3.1 * u, groundY + 1.1 * u, 6.2 * u, 1.5 * u, "#8a5f4a"); // 外沿
-      R(vw / 2 - 2.6 * u, groundY + 1.25 * u, 5.2 * u, 1.2 * u, "#a97556"); // 毯面
-      R(vw / 2 - 2.3 * u, groundY + 1.45 * u, 4.6 * u, 0.16 * u, "#c08a63"); // 花纹
+      R(vw / 2 - 2.3 * u, groundY + 0.55 * u, 4.6 * u, 1.6 * u, "#8a5f4a"); // 外沿
+      R(vw / 2 - 1.95 * u, groundY + 0.7 * u, 3.9 * u, 1.3 * u, "#a97556"); // 毯面
+      R(vw / 2 - 1.7 * u, groundY + 0.9 * u, 3.4 * u, 0.16 * u, "#c08a63"); // 花纹
       ctx.globalAlpha = 1;
     }
 
     // 公告板（右墙中部，避开饮水机）
     const shortView = groundY < 90;
     // 矮屏（桌面/平板横屏）：墙饰整体上移，把墙面下半区让给家具，避免墙饰与家具互压
-    const boardX = vw - 3.9 * u;
+    const boardX = shortView ? vw - 5.7 * u : vw - 3.9 * u;
     const boardY = shortView ? 2.2 * u : Math.min(4.6 * u, groundY - 4.4 * u);
-    R(boardX, boardY, 2.5 * u, 1.6 * u, "#5f4529");
-    R(boardX + 0.1 * u, boardY + 0.1 * u, 2.3 * u, 1.4 * u, "#d9c9a3");
-    R(boardX + 0.25 * u, boardY + 0.28 * u, 0.75 * u, 0.18 * u, "#c05a4a");
-    R(boardX + 0.25 * u, boardY + 0.6 * u, 1.3 * u, 0.11 * u, "#8a7a58");
-    R(boardX + 0.25 * u, boardY + 0.8 * u, 1 * u, 0.11 * u, "#8a7a58");
-    R(boardX + 1.55 * u, boardY + 0.3 * u, 0.75 * u, 0.55 * u, "#f3e27a"); // 便签
-    R(boardX + 1.62 * u, boardY + 0.85 * u, 0.4 * u, 0.36 * u, "#9fe0a0");
+    const bws = shortView ? 0.72 : 1; // 短屏墙饰等比缩小，避免压满整个墙面
+    R(boardX, boardY, 2.5 * u * bws, 1.6 * u * bws, "#5f4529");
+    R(boardX + 0.1 * u * bws, boardY + 0.1 * u * bws, 2.3 * u * bws, 1.4 * u * bws, "#b8a982");
+    R(boardX + 0.25 * u * bws, boardY + 0.28 * u * bws, 0.75 * u * bws, 0.18 * u * bws, "#c05a4a");
+    R(boardX + 0.25 * u * bws, boardY + 0.6 * u * bws, 1.3 * u * bws, 0.11 * u * bws, "#8a7a58");
+    R(boardX + 0.25 * u * bws, boardY + 0.8 * u * bws, 1 * u * bws, 0.11 * u * bws, "#8a7a58");
+    R(boardX + 1.55 * u * bws, boardY + 0.3 * u * bws, 0.75 * u * bws, 0.55 * u * bws, "#f3e27a");
+    R(boardX + 1.62 * u * bws, boardY + 0.85 * u * bws, 0.4 * u * bws, 0.36 * u * bws, "#9fe0a0");
     if (this.note) {
       ctx.fillStyle = "#3a3020";
       ctx.font = `${Math.max(9, 1.6 * s)}px system-ui`;
       ctx.textAlign = "left";
-      ctx.fillText(this.note.slice(0, 8), (boardX + 1.6 * u) * s, (boardY + 0.62 * u) * s);
+      ctx.fillText(this.note.slice(0, 8), (boardX + 1.6 * u * bws) * s, (boardY + 0.62 * u * bws) * s);
     }
 
     // 吊灯
@@ -223,21 +232,21 @@ export class Scene {
 
     // 绿植（左下）：矮圆盆 + 分叶（需购买「绿萝」）
     if (this.decor.includes("plant")) {
-    const plantX = 1.15 * u;
-    const potTop = groundY - 0.85 * u; // 盆口
-    R(plantX, potTop, 1.05 * u, 0.85 * u, "#a4643f"); // 盆身
-    R(plantX - 0.08 * u, potTop - 0.14 * u, 1.21 * u, 0.18 * u, "#8a4f2f"); // 盆沿
-    R(plantX + 0.14 * u, potTop + 0.06 * u, 0.77 * u, 0.1 * u, "#4a3021"); // 土
+    const plantX = 0.75 * u;
+    const potTop = groundY - 0.6 * u; // 盆口
+    R(plantX, potTop, 0.75 * u, 0.6 * u, "#a4643f"); // 盆身
+    R(plantX - 0.06 * u, potTop - 0.1 * u, 0.87 * u, 0.13 * u, "#8a4f2f"); // 盆沿
+    R(plantX + 0.1 * u, potTop + 0.05 * u, 0.55 * u, 0.08 * u, "#4a3021"); // 土
     ctx.fillStyle = "#4f8f53";
     // 叶簇：以盆口中心为锚点向上堆叠
-    const cx = plantX + 0.52 * u;
+    const cx = plantX + 0.38 * u;
     for (const [dx, dy, r] of [
-      [0, 0.55, 0.3],
-      [-0.3, 0.85, 0.27],
-      [0.3, 0.85, 0.27],
-      [-0.14, 1.15, 0.25],
-      [0.18, 1.12, 0.25],
-      [0.02, 1.42, 0.22],
+      [0, 0.4, 0.21],
+      [-0.21, 0.62, 0.19],
+      [0.21, 0.62, 0.19],
+      [-0.1, 0.84, 0.18],
+      [0.13, 0.82, 0.18],
+      [0.01, 1.03, 0.16],
     ] as const) {
       ctx.beginPath();
       ctx.arc((cx + dx * u) * s, (potTop - dy * u) * s, r * u * s, 0, Math.PI * 2);
@@ -255,13 +264,18 @@ export class Scene {
     const WORKER_SIZE = SCENE_METRICS.workerSizeU * u;
     const PC_SIZE = SCENE_METRICS.pcSizeU * u;
 
-    // 饮水机（右墙脚，桌子右侧）
-    const coolerX = vw - 1.9 * u;
-    const coolerY = groundY - 1.05 * u; // 落地（原来悬空）
+    // 饮水机（右墙脚，桌子右侧）：2u 高、底边贴地（用户反馈：之前太小）
+    const COOLER_SIZE = SCENE_METRICS.coolerSizeU * u;
+    const coolerX = vw - 2.15 * u;
+    const coolerY = groundY - COOLER_SIZE;
+    // 接触阴影
+    ctx.globalAlpha = 0.28;
+    R(coolerX + 0.15 * u, groundY - 0.12 * u, COOLER_SIZE * 0.75, 0.28 * u, "#262b42");
+    ctx.globalAlpha = 1;
     if (cooler) {
-      cooler.draw(ctx, this.coolerCol, SPRITE_MAP.cooler.row, coolerX, coolerY, s);
+      cooler.draw(ctx, this.coolerCol, SPRITE_MAP.cooler.row, coolerX, coolerY, s, COOLER_SIZE);
     } else {
-      R(coolerX, coolerY, u, 2 * u, "#9ec8e8");
+      R(coolerX, coolerY, COOLER_SIZE, COOLER_SIZE, "#9ec8e8");
     }
 
     // 职员（坐姿，先画——桌沿会盖住下半身）
@@ -278,11 +292,12 @@ export class Scene {
     }
 
     // 桌面 + 桌腿 + 横撑
-    R(deskX, deskY, deskW, 0.5 * u, "#8a6a4a");
-    R(deskX, deskY, deskW, 0.12 * u, "#a5825c");
-    R(deskX + 0.2 * u, deskY + 0.5 * u, 0.28 * u, 2 * u, "#6d5238");
-    R(deskX + deskW - 0.48 * u, deskY + 0.5 * u, 0.28 * u, 2 * u, "#6d5238");
-    R(deskX + 0.2 * u, deskY + 1.9 * u, deskW - 0.4 * u, 0.18 * u, "#5d4630");
+    R(deskX, deskY, deskW, 0.26 * u, "#8a6a4a"); // 桌面（原 0.5u 太厚）
+    R(deskX, deskY, deskW, 0.08 * u, "#a5825c"); // 高光
+    R(deskX, deskY + 0.26 * u, deskW, 0.06 * u, "#4a3021"); // 桌沿描边
+    R(deskX + 0.2 * u, deskY + 0.32 * u, 0.24 * u, 2.18 * u, "#6d5238");
+    R(deskX + deskW - 0.44 * u, deskY + 0.32 * u, 0.24 * u, 2.18 * u, "#6d5238");
+    R(deskX + 0.2 * u, deskY + 2.1 * u, deskW - 0.4 * u, 0.16 * u, "#5d4630");
 
     // 显示器（桌上正对职员，放大到 1.25u 并坐在桌板上）
     const pcX = vw / 2 - PC_SIZE / 2 + SCENE_METRICS.pcOffsetU * u;
@@ -293,15 +308,21 @@ export class Scene {
       R(pcX, pcY, PC_SIZE, PC_SIZE, "#c8c8d8");
     }
 
-    // 键盘（显示器前，按新桌宽收窄）
-    R(vw / 2 - 0.58 * u, deskY - 0.26 * u, 1.16 * u, 0.18 * u, "#d8d8e0");
-    R(vw / 2 - 0.54 * u, deskY - 0.22 * u, 1.08 * u, 0.11 * u, "#b9b9c8");
+    // 键盘由人物/显示器精灵自带，不再手绘（避免双键盘重叠）
 
     // 桌面小物：马克杯 + 文件堆
     R(deskX + deskW - 0.62 * u, deskY - 0.44 * u, 0.36 * u, 0.44 * u, "#ddd6c6");
     R(deskX + deskW - 0.54 * u, deskY - 0.33 * u, 0.18 * u, 0.18 * u, "#4a3021");
     R(deskX + 0.22 * u, deskY - 0.26 * u, 0.62 * u, 0.26 * u, "#cfd6e6");
     R(deskX + 0.28 * u, deskY - 0.38 * u, 0.5 * u, 0.16 * u, "#e8eefc");
+
+    // ===== 前景层（在桌子之后绘制，形成"靠近镜头"的层次）=====
+    // 桌面小物接触阴影（让马克杯/文件不"贴"在桌面上）
+    ctx.globalAlpha = 0.2;
+    R(deskX + deskW - 0.6 * u, deskY + 0.22 * u, 0.34 * u, 0.06 * u, "#4a3021");
+    R(deskX + 0.24 * u, deskY + 0.2 * u, 0.6 * u, 0.06 * u, "#4a3021");
+    ctx.globalAlpha = 1;
+
 
     // ================= 提示 / 事件横幅 =================
     ctx.textAlign = "center";
@@ -360,11 +381,12 @@ export class Scene {
   ): void {
     const has = (id: string): boolean => this.decor.includes(id);
     const shortView = groundY < 90;
+    const deskY = (): number => groundY - 2 * u;
 
     // 护眼台灯（桌面上方，挂在桌板右侧）
     if (has("lamp")) {
       const lx = vw / 2 + (shortView ? 1.7 * u : -1.5 * u);
-      const ly = groundY - 3.35 * u;
+      const ly = groundY - 3.2 * u; // 杆底 = 桌面（groundY-2u）
       R(lx, ly, 0.18 * u, 1.2 * u, "#8a8f9c"); // 灯杆
       R(lx - 0.25 * u, ly - 0.3 * u, 0.72 * u, 0.32 * u, "#ffd76e"); // 灯罩
       ctx.globalAlpha = 0.12;
@@ -383,41 +405,53 @@ export class Scene {
     if (has("fridge")) {
       const fx = 0.1 * u;
       const fy = groundY - 2.05 * u;
+      ctx.globalAlpha = 0.26;
+      R(fx + 0.05 * u, groundY - 0.1 * u, 0.86 * u, 0.26 * u, "#262b42"); // 接触阴影
+      ctx.globalAlpha = 1;
       R(fx, fy, 0.78 * u, 2.05 * u, "#d8e3ea");
       R(fx, fy + 0.85 * u, 0.78 * u, 0.09 * u, "#9fb0bb");
       R(fx + 0.62 * u, fy + 0.3 * u, 0.1 * u, 0.35 * u, "#8a9aa5"); // 上把手
       R(fx + 0.62 * u, fy + 1.05 * u, 0.1 * u, 0.45 * u, "#8a9aa5"); // 下把手
     }
 
-    // 按摩椅（桌子右侧地面）
+    // 按摩椅：做成"人物身后的椅背+头枕+扶手"，不占地面空间（避免与饮水机/桌腿抢位）
     if (has("chair")) {
-      const cx = vw / 2 + 1.55 * u;
-      const cy = groundY - 2.0 * u;
-      R(cx, cy, 1.25 * u, 1.45 * u, "#4a3b52"); // 椅背
-      R(cx + 0.08 * u, cy + 0.55 * u, 1.1 * u, 0.55 * u, "#5d4a66"); // 坐垫
-      R(cx + 0.12 * u, cy - 0.16 * u, 1.0 * u, 0.2 * u, "#6b5680"); // 头枕
+      const cbX = vw / 2 - 1.0 * u;
+      const cbTop = groundY - 4.05 * u; // 顶部高过头顶
+      const cbBottom = deskY(); // 底边藏在桌面下
+      // 椅背主体
+      R(cbX, cbTop, 2.0 * u, cbBottom - cbTop, "#4a3b52");
+      // 侧翼（比人物宽，露出左右两条）
+      R(cbX, cbTop + 0.25 * u, 0.22 * u, 1.5 * u, "#5d4a66");
+      R(cbX + 1.78 * u, cbTop + 0.25 * u, 0.22 * u, 1.5 * u, "#6b5680");
+      // 头枕
+      R(cbX + 0.25 * u, cbTop - 0.22 * u, 1.5 * u, 0.3 * u, "#6b5680");
+      R(cbX + 0.3 * u, cbTop - 0.16 * u, 1.4 * u, 0.12 * u, "#7d6a94");
     }
 
     // 鱼缸（左墙，绿植上方）
     if (has("aquarium")) {
       // 高度自适应：矮屏时挂在右侧墙面下方（公告板已上移），避免与公告板/挂钟重叠
-      const ax = shortView ? vw - 3.0 * u : vw - 2.9 * u;
-      const ay = shortView ? Math.max(5.0 * u, groundY - 4.2 * u) : Math.max(0.6 * u, Math.min(groundY - 6.1 * u, groundY - 4.6 * u));
-      R(ax, ay, 1.5 * u, 1.1 * u, "#3f6f8a"); // 水
-      R(ax - 0.07 * u, ay - 0.1 * u, 1.64 * u, 0.12 * u, "#8a9aa5"); // 上框
-      R(ax - 0.07 * u, ay + 1.06 * u, 1.64 * u, 0.16 * u, "#6b7880"); // 底座
-      // 两条小鱼
-      R(ax + 0.3 * u, ay + 0.35 * u, 0.28 * u, 0.16 * u, "#ffd76e");
-      R(ax + 0.95 * u, ay + 0.7 * u, 0.28 * u, 0.16 * u, "#ff9e9e");
+      const tws = shortView ? 0.75 : 1; // 短屏等比缩小
+      const ax = shortView ? vw - 5.4 * u : vw - 2.9 * u;
+      const ay = shortView ? Math.max(1.6 * u, groundY - 4.6 * u) : Math.max(0.6 * u, Math.min(groundY - 6.1 * u, groundY - 4.6 * u));
+      R(ax, ay, 1.5 * u * tws, 1.1 * u * tws, "#3f6f8a"); // 水
+      R(ax - 0.07 * u * tws, ay - 0.1 * u * tws, 1.64 * u * tws, 0.12 * u * tws, "#8a9aa5");
+      R(ax - 0.07 * u * tws, ay + 1.06 * u * tws, 1.64 * u * tws, 0.16 * u * tws, "#6b7880");
+      // 两条小鱼（带轻微游动）
+      const swim = Math.sin(performance.now() / 1400) * 0.12 * u;
+      R(ax + 0.3 * u * tws + swim, ay + 0.35 * u * tws, 0.28 * u * tws, 0.16 * u * tws, "#ffd76e");
+      R(ax + 0.95 * u * tws - swim, ay + 0.7 * u * tws, 0.28 * u * tws, 0.16 * u * tws, "#ff9e9e");
     }
 
     // 投影仪（吊在天花板）
     if (has("projector")) {
-      const px = shortView ? 1.4 * u : vw / 2 + 1.4 * u;
-      const py = shortView ? 0.3 * u : 0.2 * u;
-      R(px, py, 0.45 * u, shortView ? 0.6 * u : 1.0 * u, "#55596b"); // 吊杆
-      R(px - 0.7 * u, py + (shortView ? 0.5 * u : 0.9 * u), 1.7 * u, 0.55 * u, "#6f7488"); // 机身
-      R(px + 0.85 * u, py + (shortView ? 0.6 * u : 1.02 * u), 0.3 * u, 0.3 * u, "#9fe0ff"); // 镜头
+      const pws = shortView ? 0.8 : 1;
+      const px = shortView ? vw - 2.6 * u : vw / 2 + 1.4 * u;
+      const py = 0.2 * u;
+      R(px, py, 0.45 * u, 1.0 * u, "#55596b"); // 吊杆
+      R(px - 0.7 * u * pws, py + 0.9 * u, 1.7 * u * pws, 0.55 * u * pws, "#6f7488"); // 机身
+      R(px + 0.85 * u * pws, py + 1.02 * u, 0.3 * u * pws, 0.3 * u * pws, "#9fe0ff"); // 镜头
       // 投到地面的光斑
       ctx.globalAlpha = 0.08;
       ctx.fillStyle = "#cfe8ff";
@@ -435,6 +469,9 @@ export class Scene {
     if (has("catbed")) {
       const bx = vw / 2 - 0.6 * u;
       const by = groundY - 0.75 * u;
+      ctx.globalAlpha = 0.24;
+      R(bx - 0.05 * u, groundY + 0.18 * u, 1.65 * u, 0.24 * u, "#262b42"); // 接触阴影
+      ctx.globalAlpha = 1;
       R(bx, by + 0.35 * u, 1.5 * u, 0.42 * u, "#a4643f"); // 窝底
       R(bx + 0.05 * u, by, 1.4 * u, 0.45 * u, "#c47a4f"); // 窝沿
       // 猫（趴着，尾巴动）

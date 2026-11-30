@@ -22,6 +22,19 @@ describe("场景比例（用户反馈：桌子别太大、人物电脑别太小�
     expect(SCENE_METRICS.pcSizeU).toBeGreaterThanOrEqual(1.2);
   });
 
+  it("饮水机不再过大/过小：1.6～2.0u 之间（评审建议 1.8u）", () => {
+    expect(SCENE_METRICS.coolerSizeU).toBeGreaterThanOrEqual(1.6);
+    expect(SCENE_METRICS.coolerSizeU).toBeLessThanOrEqual(2.0);
+  });
+
+  it("饮水机高度应接近冰箱（2.05u）的 70% 以上，不能只有一半", () => {
+    expect(SCENE_METRICS.coolerSizeU / 2.05).toBeGreaterThanOrEqual(0.7);
+  });
+
+  it("显示器不挡人物脸：偏移至少 0.7u", () => {
+    expect(SCENE_METRICS.pcOffsetU).toBeGreaterThanOrEqual(0.7);
+  });
+
   it("显示器偏移在桌宽范围内（不会飘出桌外）", () => {
     const halfDesk = SCENE_METRICS.deskWidthU / 2;
     const pcHalf = SCENE_METRICS.pcSizeU / 2;
