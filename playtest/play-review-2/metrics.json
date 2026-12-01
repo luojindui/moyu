@@ -1,0 +1,7676 @@
+{
+ "390": {
+  "canvas_file": "D01-canvas-390.png",
+  "ratio": 2.0,
+  "css": {
+   "w": 390,
+   "h": 595
+  },
+  "canvasW": 390,
+  "canvasH": 595,
+  "groundY": 417,
+  "floorH": 178,
+  "floorPct": 29.92,
+  "scale_guess": 3,
+  "props": {
+   "curtain_left": {
+    "color": "#9d4e4b",
+    "x": 36,
+    "y": 48,
+    "w": 34,
+    "h": 144,
+    "a": 1
+   },
+   "curtain_right": {
+    "color": "#9d4e4b",
+    "x": 228,
+    "y": 48,
+    "w": 34,
+    "h": 144,
+    "a": 1
+   },
+   "desk": {
+    "color": "#8a6a4a",
+    "x": 113,
+    "y": 321,
+    "w": 164,
+    "h": 12,
+    "a": 1
+   },
+   "desk_edge": {
+    "color": "#4a3021",
+    "x": 113,
+    "y": 333,
+    "w": 164,
+    "h": 3,
+    "a": 1
+   },
+   "fridge": {
+    "color": "#d8e3ea",
+    "x": 11,
+    "y": 318,
+    "w": 45,
+    "h": 99,
+    "a": 1
+   },
+   "plant": {
+    "color": "#a4643f",
+    "x": 67,
+    "y": 388,
+    "w": 36,
+    "h": 29,
+    "a": 1
+   },
+   "cat_rim": {
+    "color": "#c47a4f",
+    "x": 190,
+    "y": 379,
+    "w": 63,
+    "h": 22,
+    "a": 1
+   },
+   "cat_bottom": {
+    "color": "#a4643f",
+    "x": 188,
+    "y": 396,
+    "w": 67,
+    "h": 19,
+    "a": 1
+   },
+   "rug": {
+    "color": "#a97556",
+    "x": 101,
+    "y": 450,
+    "w": 188,
+    "h": 63,
+    "a": 0.82
+   },
+   "board": {
+    "color": "#b8a982",
+    "x": 208,
+    "y": 210,
+    "w": 96,
+    "h": 58,
+    "a": 1
+   },
+   "aquarium": {
+    "color": "#3f6f8a",
+    "x": 306,
+    "y": 139,
+    "w": 77,
+    "h": 58,
+    "a": 1
+   },
+   "projector": {
+    "color": "#6f7488",
+    "x": 293,
+    "y": 50,
+    "w": 58,
+    "h": 24,
+    "a": 1
+   },
+   "window": {
+    "color": "#5fa9d6",
+    "x": 72,
+    "y": 72,
+    "w": 154,
+    "h": 101,
+    "a": 1
+   },
+   "curtains": [
+    {
+     "color": "#9d4e4b",
+     "x": 36,
+     "y": 48,
+     "w": 34,
+     "h": 144,
+     "a": 1
+    },
+    {
+     "color": "#9d4e4b",
+     "x": 228,
+     "y": 48,
+     "w": 34,
+     "h": 144,
+     "a": 1
+    }
+   ],
+   "lamp_shade": {
+    "color": "#ffd76e",
+    "x": 113,
+    "y": 251,
+    "w": 35,
+    "h": 15,
+    "a": 1
+   },
+   "lamp_pole": {
+    "color": "#8a8f9c",
+    "x": 125,
+    "y": 265,
+    "w": 9,
+    "h": 58,
+    "a": 1
+   },
+   "chair": {
+    "color": "#4a3b52",
+    "x": 147,
+    "y": 237,
+    "w": 96,
+    "h": 84,
+    "a": 1
+   },
+   "legs": [
+    {
+     "color": "#6d5238",
+     "x": 123,
+     "y": 336,
+     "w": 12,
+     "h": 102,
+     "a": 1
+    },
+    {
+     "color": "#6d5238",
+     "x": 255,
+     "y": 336,
+     "w": 12,
+     "h": 102,
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "x": 148,
+    "y": 248,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 205,
+    "y": 263,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "x": 287,
+    "y": 337,
+    "w": 80,
+    "h": 80
+   },
+   "desk_board_bottom": 333,
+   "desk_outline_bottom": 336,
+   "catbed": {
+    "x": 188,
+    "y": 379,
+    "w": 67,
+    "h": 36
+   },
+   "clock": {
+    "x": 275.7,
+    "y": 72.9,
+    "w": 46.2,
+    "h": 46.2,
+    "cx": 298.8,
+    "cy": 96,
+    "r": 21.6
+   },
+   "board_outline": {
+    "x": 207.04,
+    "y": 209.04,
+    "w": 97.92,
+    "h": 59.92
+   }
+  },
+  "draw_order": {
+   "worker_image_present": true,
+   "desk_rect_present": true
+  },
+  "feet": {
+   "worker_bottom_css": 328,
+   "desk_board_top_css": 321,
+   "desk_board_bottom_css": 333,
+   "desk_outline_bottom_css": 336,
+   "worker_below_board_css": -5,
+   "worker_below_outline_css": -8,
+   "hidden_by_board": true,
+   "overlap_into_board_css": 7,
+   "region_css": {
+    "y0": 337,
+    "y1": 416,
+    "x0": 148,
+    "x1": 228
+   },
+   "palette_px_found": 0,
+   "palette_colors": {},
+   "region_px": 25280,
+   "verdict": "脚被桌板完全遮住（下方无人物像素）"
+  },
+  "face_monitor": {
+   "worker": {
+    "name": "worker-1.png",
+    "x": 148,
+    "y": 248,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 205,
+    "y": 263,
+    "w": 64,
+    "h": 64
+   },
+   "overlap_css": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "pc_left_css": 205,
+   "eye_white": {
+    "x_max_css": 203.0,
+    "x_min_css": 168.0,
+    "y_range_css": [
+     268.0,
+     283.0
+    ],
+    "n": 800
+   },
+   "face_clear": true
+  },
+  "prop_bottoms": {
+   "fridge": {
+    "bottom_css": 417,
+    "vs_ground_css": 0
+   },
+   "plant": {
+    "bottom_css": 417,
+    "vs_ground_css": 0
+   },
+   "catbed": {
+    "bottom_css": 415,
+    "vs_ground_css": -2
+   },
+   "cooler": {
+    "bottom_css": 417,
+    "vs_ground_css": 0
+   },
+   "rug": {
+    "bottom_css": 513,
+    "vs_ground_css": 96
+   },
+   "lamp_pole": {
+    "bottom_css": 323,
+    "vs_desk_top_css": 2
+   },
+   "desk_legs": [
+    {
+     "bottom_css": 438,
+     "vs_ground_css": 21
+    },
+    {
+     "bottom_css": 438,
+     "vs_ground_css": 21
+    }
+   ]
+  },
+  "ground_pixel_probe": {
+   "cooler": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        71,
+        74,
+        92
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        71,
+        74,
+        92
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        54,
+        59,
+        84
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        54,
+        59,
+        84
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      }
+     ]
+    }
+   ],
+   "fridge": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    }
+   ],
+   "plant": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.6,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      }
+     ]
+    }
+   ],
+   "catbed": [
+    {
+     "col": 0.2,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.8,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        122,
+        102,
+        86
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        122,
+        102,
+        86
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "overlaps": {
+   "cooler×fridge": {
+    "w": 0,
+    "h": 80,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×plant": {
+    "w": 0,
+    "h": 29,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×catbed": {
+    "w": 0,
+    "h": 36,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×clock": {
+    "w": 34.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "cooler×aquarium": {
+    "w": 64.8,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "cooler×board": {
+    "w": 19.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "fridge×plant": {
+    "w": 0,
+    "h": 29,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×catbed": {
+    "w": 0,
+    "h": 36,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×catbed": {
+    "w": 0,
+    "h": 27,
+    "area": 0,
+    "positive": false
+   },
+   "plant×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×board": {
+    "w": 49.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "clock×aquarium": {
+    "w": 19.7,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "clock×board": {
+    "w": 31.2,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×board": {
+    "w": 4.7,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "lamp_shade×window": {
+    "w": 35,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_left": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_right": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain_left": {
+    "w": 0,
+    "h": 56.8,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×curtain_right": {
+    "w": 0,
+    "h": 56.8,
+    "area": 0.0,
+    "positive": false
+   },
+   "projector×window": {
+    "w": 0,
+    "h": 2,
+    "area": 0,
+    "positive": false
+   },
+   "projector×clock": {
+    "w": 28.9,
+    "h": 1.1,
+    "area": 31.8,
+    "positive": true
+   },
+   "clock×window": {
+    "w": 0,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×window": {
+    "w": 0,
+    "h": 37.8,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×curtain": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "board×window": {
+    "w": 20.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "pc×worker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "chair×worker": {
+    "w": 80,
+    "h": 73,
+    "area": 5840,
+    "positive": true
+   },
+   "catbed×rim_tail": {
+    "w": 67,
+    "h": 19,
+    "area": 1273,
+    "positive": true
+   },
+   "catbed×legs": {
+    "w": 0,
+    "h": 36,
+    "area": 0,
+    "positive": false
+   }
+  },
+  "wall_decor_drawn": {
+   "aquarium": true,
+   "board": true,
+   "projector": true,
+   "clock": true
+  },
+  "sprite_integer": {
+   "cooler": {
+    "frame": [
+     5,
+     0
+    ],
+    "checked": 128,
+    "ok": 128,
+    "bad_sample": [],
+    "label": "饮水机整只",
+    "device_px_per_src_px": 10,
+    "all_exact": true,
+    "match_ratio": 1.0
+   },
+   "worker_upper": {
+    "frame": [
+     0,
+     2
+    ],
+    "checked": 138,
+    "ok": 136,
+    "bad_sample": [
+     {
+      "src": [
+       11,
+       11
+      ],
+      "expect": [
+       255,
+       255,
+       255
+      ],
+      "got": [
+       255,
+       255,
+       255
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       11
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     }
+    ],
+    "label": "人物上半身（源像素级）",
+    "device_px_per_src_px": 10,
+    "all_exact": false,
+    "match_ratio": 0.9855
+   },
+   "pc": {
+    "frame": [
+     3,
+     0
+    ],
+    "checked": 192,
+    "ok": 164,
+    "bad_sample": [
+     {
+      "src": [
+       10,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       121,
+       121,
+       121
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     },
+     {
+      "src": [
+       12,
+       9
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     },
+     {
+      "src": [
+       10,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": false
+     }
+    ],
+    "label": "显示器整只",
+    "device_px_per_src_px": 8,
+    "all_exact": false,
+    "match_ratio": 0.8542
+   }
+  },
+  "mug_vs_pc": {
+   "mug_css": {
+    "color": "#ddd6c6",
+    "x": 247,
+    "y": 299,
+    "w": 17,
+    "h": 22,
+    "a": 1
+   },
+   "pc_css": {
+    "name": "computer.png",
+    "x": 205,
+    "y": 263,
+    "w": 64,
+    "h": 64
+   },
+   "overlap": {
+    "w": 17,
+    "h": 22,
+    "area": 374,
+    "positive": true
+   }
+  },
+  "board_note": {
+   "board_css": {
+    "color": "#b8a982",
+    "x": 208,
+    "y": 210,
+    "w": 96,
+    "h": 58,
+    "a": 1
+   },
+   "yellow_note_css": {
+    "color": "#f3e27a",
+    "x": 277,
+    "y": 220,
+    "w": 36,
+    "h": 26,
+    "a": 1
+   },
+   "green_note_css": {
+    "color": "#9fe0a0",
+    "x": 281,
+    "y": 246,
+    "w": 19,
+    "h": 17,
+    "a": 1
+   },
+   "board_outline_css": {
+    "color": "#262b42",
+    "x": 200,
+    "y": 202,
+    "w": 111,
+    "h": 73,
+    "a": 1
+   },
+   "drawn_text": {
+    "text": "顶层 ·",
+    "x": 281,
+    "y": 225,
+    "color": "#3a3020",
+    "font": "bold 8px system-ui"
+   },
+   "text_css": {
+    "x": 284.5,
+    "y": 218.5,
+    "w": 16.5,
+    "h": 7.0,
+    "x2": 301.0,
+    "y2": 225.5
+   },
+   "text_px": 129,
+   "text_inside_yellow_note": false,
+   "overflow_right_of_note_css": -12.0,
+   "note_right_css": 313,
+   "board_right_css": 304,
+   "board_outline_right_css": 311,
+   "note_overhang_outline_css": 2,
+   "text_above_note_css": 1.5
+  },
+  "hard_edges": [
+   {
+    "name": "桌右缘",
+    "colors": [
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ]
+    ],
+    "unique": 3
+   },
+   {
+    "name": "桌板顶",
+    "colors": [
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ]
+    ],
+    "unique": 1
+   },
+   {
+    "name": "冰箱左缘",
+    "colors": [
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ]
+    ],
+    "unique": 3
+   }
+  ]
+ },
+ "375": {
+  "canvas_file": "D02-canvas-375.png",
+  "ratio": 2.0,
+  "css": {
+   "w": 375,
+   "h": 454
+  },
+  "canvasW": 375,
+  "canvasH": 454,
+  "groundY": 318,
+  "floorH": 136,
+  "floorPct": 29.96,
+  "scale_guess": 3,
+  "props": {
+   "curtain_left": {
+    "color": "#9d4e4b",
+    "x": 36,
+    "y": 48,
+    "w": 34,
+    "h": 144,
+    "a": 1
+   },
+   "curtain_right": {
+    "color": "#9d4e4b",
+    "x": 228,
+    "y": 48,
+    "w": 34,
+    "h": 144,
+    "a": 1
+   },
+   "desk": {
+    "color": "#8a6a4a",
+    "x": 106,
+    "y": 222,
+    "w": 163,
+    "h": 12,
+    "a": 1
+   },
+   "desk_edge": {
+    "color": "#4a3021",
+    "x": 106,
+    "y": 234,
+    "w": 163,
+    "h": 3,
+    "a": 1
+   },
+   "fridge": {
+    "color": "#d8e3ea",
+    "x": 11,
+    "y": 219,
+    "w": 45,
+    "h": 99,
+    "a": 1
+   },
+   "plant": {
+    "color": "#a4643f",
+    "x": 67,
+    "y": 289,
+    "w": 36,
+    "h": 29,
+    "a": 1
+   },
+   "cat_rim": {
+    "color": "#c47a4f",
+    "x": 183,
+    "y": 280,
+    "w": 62,
+    "h": 22,
+    "a": 1
+   },
+   "cat_bottom": {
+    "color": "#a4643f",
+    "x": 180,
+    "y": 297,
+    "w": 68,
+    "h": 19,
+    "a": 1
+   },
+   "rug": {
+    "color": "#a97556",
+    "x": 94,
+    "y": 351,
+    "w": 187,
+    "h": 63,
+    "a": 0.82
+   },
+   "board": null,
+   "aquarium": null,
+   "projector": null,
+   "window": {
+    "color": "#5fa9d6",
+    "x": 72,
+    "y": 72,
+    "w": 154,
+    "h": 101,
+    "a": 1
+   },
+   "curtains": [
+    {
+     "color": "#9d4e4b",
+     "x": 36,
+     "y": 48,
+     "w": 34,
+     "h": 144,
+     "a": 1
+    },
+    {
+     "color": "#9d4e4b",
+     "x": 228,
+     "y": 48,
+     "w": 34,
+     "h": 144,
+     "a": 1
+    }
+   ],
+   "lamp_shade": {
+    "color": "#ffd76e",
+    "x": 231,
+    "y": 152,
+    "w": 34,
+    "h": 16,
+    "a": 1
+   },
+   "lamp_pole": {
+    "color": "#8a8f9c",
+    "x": 243,
+    "y": 167,
+    "w": 8,
+    "h": 57,
+    "a": 1
+   },
+   "chair": {
+    "color": "#4a3b52",
+    "x": 140,
+    "y": 138,
+    "w": 96,
+    "h": 84,
+    "a": 1
+   },
+   "legs": [
+    {
+     "color": "#6d5238",
+     "x": 116,
+     "y": 237,
+     "w": 11,
+     "h": 102,
+     "a": 1
+    },
+    {
+     "color": "#6d5238",
+     "x": 248,
+     "y": 237,
+     "w": 11,
+     "h": 102,
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "x": 140,
+    "y": 149,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 197,
+    "y": 164,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "x": 272,
+    "y": 238,
+    "w": 80,
+    "h": 80
+   },
+   "desk_board_bottom": 234,
+   "desk_outline_bottom": 237,
+   "catbed": {
+    "x": 180,
+    "y": 280,
+    "w": 68,
+    "h": 36
+   },
+   "clock": {
+    "x": 260.7,
+    "y": 72.9,
+    "w": 46.2,
+    "h": 46.2,
+    "cx": 283.8,
+    "cy": 96,
+    "r": 21.6
+   }
+  },
+  "draw_order": {
+   "worker_image_present": true,
+   "desk_rect_present": true
+  },
+  "feet": {
+   "worker_bottom_css": 229,
+   "desk_board_top_css": 222,
+   "desk_board_bottom_css": 234,
+   "desk_outline_bottom_css": 237,
+   "worker_below_board_css": -5,
+   "worker_below_outline_css": -8,
+   "hidden_by_board": true,
+   "overlap_into_board_css": 7,
+   "region_css": {
+    "y0": 238,
+    "y1": 317,
+    "x0": 140,
+    "x1": 220
+   },
+   "palette_px_found": 0,
+   "palette_colors": {},
+   "region_px": 25280,
+   "verdict": "脚被桌板完全遮住（下方无人物像素）"
+  },
+  "face_monitor": {
+   "worker": {
+    "name": "worker-1.png",
+    "x": 140,
+    "y": 149,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 197,
+    "y": 164,
+    "w": 64,
+    "h": 64
+   },
+   "overlap_css": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "pc_left_css": 197,
+   "eye_white": {
+    "x_max_css": 195.0,
+    "x_min_css": 160.0,
+    "y_range_css": [
+     169.0,
+     184.0
+    ],
+    "n": 800
+   },
+   "face_clear": true
+  },
+  "prop_bottoms": {
+   "fridge": {
+    "bottom_css": 318,
+    "vs_ground_css": 0
+   },
+   "plant": {
+    "bottom_css": 318,
+    "vs_ground_css": 0
+   },
+   "catbed": {
+    "bottom_css": 316,
+    "vs_ground_css": -2
+   },
+   "cooler": {
+    "bottom_css": 318,
+    "vs_ground_css": 0
+   },
+   "rug": {
+    "bottom_css": 414,
+    "vs_ground_css": 96
+   },
+   "lamp_pole": {
+    "bottom_css": 224,
+    "vs_desk_top_css": 2
+   },
+   "desk_legs": [
+    {
+     "bottom_css": 339,
+     "vs_ground_css": 21
+    },
+    {
+     "bottom_css": 339,
+     "vs_ground_css": 21
+    }
+   ]
+  },
+  "ground_pixel_probe": {
+   "cooler": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        63,
+        65,
+        82
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        63,
+        65,
+        82
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    }
+   ],
+   "fridge": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    }
+   ],
+   "plant": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.6,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      }
+     ]
+    }
+   ],
+   "catbed": [
+    {
+     "col": 0.2,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.8,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "overlaps": {
+   "cooler×fridge": {
+    "w": 0,
+    "h": 80,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×plant": {
+    "w": 0,
+    "h": 29,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×catbed": {
+    "w": 0,
+    "h": 36,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×clock": {
+    "w": 34.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "cooler×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×plant": {
+    "w": 0,
+    "h": 29,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×catbed": {
+    "w": 0,
+    "h": 36,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×catbed": {
+    "w": 0,
+    "h": 27,
+    "area": 0,
+    "positive": false
+   },
+   "plant×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×window": {
+    "w": 0,
+    "h": 16,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_left": {
+    "w": 0,
+    "h": 16,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_right": {
+    "w": 31,
+    "h": 16,
+    "area": 496,
+    "positive": true
+   },
+   "aquarium×curtain_left": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain_right": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "projector×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "projector×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×window": {
+    "w": 0,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "board×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "pc×worker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "chair×worker": {
+    "w": 80,
+    "h": 73,
+    "area": 5840,
+    "positive": true
+   },
+   "catbed×rim_tail": {
+    "w": 68,
+    "h": 19,
+    "area": 1292,
+    "positive": true
+   },
+   "catbed×legs": {
+    "w": 0,
+    "h": 36,
+    "area": 0,
+    "positive": false
+   }
+  },
+  "wall_decor_drawn": {
+   "aquarium": false,
+   "board": false,
+   "projector": false,
+   "clock": true
+  },
+  "sprite_integer": {
+   "cooler": {
+    "frame": [
+     0,
+     0
+    ],
+    "checked": 128,
+    "ok": 128,
+    "bad_sample": [],
+    "label": "饮水机整只",
+    "device_px_per_src_px": 10,
+    "all_exact": true,
+    "match_ratio": 1.0
+   },
+   "worker_upper": {
+    "frame": [
+     0,
+     2
+    ],
+    "checked": 138,
+    "ok": 136,
+    "bad_sample": [
+     {
+      "src": [
+       11,
+       11
+      ],
+      "expect": [
+       255,
+       255,
+       255
+      ],
+      "got": [
+       255,
+       255,
+       255
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       11
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     }
+    ],
+    "label": "人物上半身（源像素级）",
+    "device_px_per_src_px": 10,
+    "all_exact": false,
+    "match_ratio": 0.9855
+   },
+   "pc": {
+    "frame": [
+     4,
+     0
+    ],
+    "checked": 192,
+    "ok": 164,
+    "bad_sample": [
+     {
+      "src": [
+       10,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       121,
+       121,
+       121
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       121,
+       121,
+       121
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       9
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       10,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": false
+     }
+    ],
+    "label": "显示器整只",
+    "device_px_per_src_px": 8,
+    "all_exact": false,
+    "match_ratio": 0.8542
+   }
+  },
+  "mug_vs_pc": {
+   "mug_css": {
+    "color": "#ddd6c6",
+    "x": 239,
+    "y": 201,
+    "w": 18,
+    "h": 21,
+    "a": 1
+   },
+   "pc_css": {
+    "name": "computer.png",
+    "x": 197,
+    "y": 164,
+    "w": 64,
+    "h": 64
+   },
+   "overlap": {
+    "w": 18,
+    "h": 21,
+    "area": 378,
+    "positive": true
+   }
+  },
+  "board_note": {
+   "drawn": false,
+   "reason": "短屏不画公告板"
+  },
+  "hard_edges": [
+   {
+    "name": "桌右缘",
+    "colors": [
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      107,
+      107,
+      115
+     ],
+     [
+      107,
+      107,
+      115
+     ],
+     [
+      107,
+      107,
+      115
+     ]
+    ],
+    "unique": 3
+   },
+   {
+    "name": "桌板顶",
+    "colors": [
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ]
+    ],
+    "unique": 1
+   },
+   {
+    "name": "冰箱左缘",
+    "colors": [
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ]
+    ],
+    "unique": 3
+   }
+  ]
+ },
+ "1280": {
+  "canvas_file": "D03-canvas-1280.png",
+  "ratio": 2.0,
+  "css": {
+   "w": 900,
+   "h": 551
+  },
+  "canvasW": 900,
+  "canvasH": 551,
+  "groundY": 386,
+  "floorH": 165,
+  "floorPct": 29.95,
+  "scale_guess": 4,
+  "props": {
+   "curtain_left": {
+    "color": "#9d4e4b",
+    "x": 48,
+    "y": 64,
+    "w": 45,
+    "h": 192,
+    "a": 1
+   },
+   "curtain_right": {
+    "color": "#9d4e4b",
+    "x": 304,
+    "y": 64,
+    "w": 45,
+    "h": 192,
+    "a": 1
+   },
+   "desk": {
+    "color": "#8a6a4a",
+    "x": 341,
+    "y": 258,
+    "w": 218,
+    "h": 16,
+    "a": 1
+   },
+   "desk_edge": {
+    "color": "#4a3021",
+    "x": 341,
+    "y": 274,
+    "w": 218,
+    "h": 4,
+    "a": 1
+   },
+   "fridge": {
+    "color": "#d8e3ea",
+    "x": 14,
+    "y": 255,
+    "w": 61,
+    "h": 131,
+    "a": 1
+   },
+   "plant": {
+    "color": "#a4643f",
+    "x": 90,
+    "y": 347,
+    "w": 48,
+    "h": 39,
+    "a": 1
+   },
+   "cat_rim": {
+    "color": "#c47a4f",
+    "x": 444,
+    "y": 336,
+    "w": 83,
+    "h": 29,
+    "a": 1
+   },
+   "cat_bottom": {
+    "color": "#a4643f",
+    "x": 440,
+    "y": 358,
+    "w": 90,
+    "h": 26,
+    "a": 1
+   },
+   "rug": {
+    "color": "#a97556",
+    "x": 325,
+    "y": 431,
+    "w": 250,
+    "h": 83,
+    "a": 0.82
+   },
+   "board": null,
+   "aquarium": null,
+   "projector": null,
+   "window": {
+    "color": "#5fa9d6",
+    "x": 96,
+    "y": 96,
+    "w": 205,
+    "h": 134,
+    "a": 1
+   },
+   "curtains": [
+    {
+     "color": "#9d4e4b",
+     "x": 48,
+     "y": 64,
+     "w": 45,
+     "h": 192,
+     "a": 1
+    },
+    {
+     "color": "#9d4e4b",
+     "x": 304,
+     "y": 64,
+     "w": 45,
+     "h": 192,
+     "a": 1
+    }
+   ],
+   "lamp_shade": {
+    "color": "#ffd76e",
+    "x": 508,
+    "y": 165,
+    "w": 46,
+    "h": 20,
+    "a": 1
+   },
+   "lamp_pole": {
+    "color": "#8a8f9c",
+    "x": 524,
+    "y": 184,
+    "w": 11,
+    "h": 77,
+    "a": 1
+   },
+   "chair": {
+    "color": "#4a3b52",
+    "x": 386,
+    "y": 146,
+    "w": 128,
+    "h": 112,
+    "a": 1
+   },
+   "legs": [
+    {
+     "color": "#6d5238",
+     "x": 354,
+     "y": 278,
+     "w": 15,
+     "h": 136,
+     "a": 1
+    },
+    {
+     "color": "#6d5238",
+     "x": 531,
+     "y": 278,
+     "w": 15,
+     "h": 136,
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "x": 387,
+    "y": 172,
+    "w": 96,
+    "h": 96
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 463,
+    "y": 181,
+    "w": 80,
+    "h": 80
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "x": 762,
+    "y": 274,
+    "w": 112,
+    "h": 112
+   },
+   "desk_board_bottom": 274,
+   "desk_outline_bottom": 278,
+   "catbed": {
+    "x": 440,
+    "y": 336,
+    "w": 90,
+    "h": 48
+   },
+   "clock": {
+    "x": 746.1,
+    "y": 95.7,
+    "w": 64.6,
+    "h": 64.6,
+    "cx": 778.4,
+    "cy": 128,
+    "r": 28.8
+   }
+  },
+  "draw_order": {
+   "worker_image_present": true,
+   "desk_rect_present": true
+  },
+  "feet": {
+   "worker_bottom_css": 268,
+   "desk_board_top_css": 258,
+   "desk_board_bottom_css": 274,
+   "desk_outline_bottom_css": 278,
+   "worker_below_board_css": -6,
+   "worker_below_outline_css": -10,
+   "hidden_by_board": true,
+   "overlap_into_board_css": 10,
+   "region_css": {
+    "y0": 279,
+    "y1": 385,
+    "x0": 387,
+    "x1": 483
+   },
+   "palette_px_found": 0,
+   "palette_colors": {},
+   "region_px": 40704,
+   "verdict": "脚被桌板完全遮住（下方无人物像素）"
+  },
+  "face_monitor": {
+   "worker": {
+    "name": "worker-1.png",
+    "x": 387,
+    "y": 172,
+    "w": 96,
+    "h": 96
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 463,
+    "y": 181,
+    "w": 80,
+    "h": 80
+   },
+   "overlap_css": {
+    "w": 20,
+    "h": 80,
+    "area": 1600,
+    "positive": true
+   },
+   "pc_left_css": 463,
+   "eye_white": {
+    "x_max_css": 453.0,
+    "x_min_css": 411.0,
+    "y_range_css": [
+     202.0,
+     220.0
+    ],
+    "n": 1152
+   },
+   "face_clear": true
+  },
+  "prop_bottoms": {
+   "fridge": {
+    "bottom_css": 386,
+    "vs_ground_css": 0
+   },
+   "plant": {
+    "bottom_css": 386,
+    "vs_ground_css": 0
+   },
+   "catbed": {
+    "bottom_css": 384,
+    "vs_ground_css": -2
+   },
+   "cooler": {
+    "bottom_css": 386,
+    "vs_ground_css": 0
+   },
+   "rug": {
+    "bottom_css": 514,
+    "vs_ground_css": 128
+   },
+   "lamp_pole": {
+    "bottom_css": 261,
+    "vs_desk_top_css": 3
+   },
+   "desk_legs": [
+    {
+     "bottom_css": 414,
+     "vs_ground_css": 28
+    },
+    {
+     "bottom_css": 414,
+     "vs_ground_css": 28
+    }
+   ]
+  },
+  "ground_pixel_probe": {
+   "cooler": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      }
+     ]
+    }
+   ],
+   "fridge": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        216,
+        227,
+        234
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        66,
+        57,
+        57
+       ]
+      }
+     ]
+    }
+   ],
+   "plant": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.6,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        38,
+        43,
+        66
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        101,
+        87,
+        81
+       ]
+      }
+     ]
+    }
+   ],
+   "catbed": [
+    {
+     "col": 0.2,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        122,
+        102,
+        86
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        122,
+        102,
+        86
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        122,
+        102,
+        86
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        122,
+        102,
+        86
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.8,
+     "rows": [
+      {
+       "dy_css": -4,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -3,
+       "rgb": [
+        164,
+        100,
+        63
+       ]
+      },
+      {
+       "dy_css": -2,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        73,
+        74,
+        89
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        76,
+        63,
+        55
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "overlaps": {
+   "cooler×fridge": {
+    "w": 0,
+    "h": 112,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×plant": {
+    "w": 0,
+    "h": 39,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×catbed": {
+    "w": 0,
+    "h": 48,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×clock": {
+    "w": 48.7,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "cooler×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×plant": {
+    "w": 0,
+    "h": 39,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×catbed": {
+    "w": 0,
+    "h": 48,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×catbed": {
+    "w": 0,
+    "h": 37,
+    "area": 0,
+    "positive": false
+   },
+   "plant×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×window": {
+    "w": 0,
+    "h": 20,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_left": {
+    "w": 0,
+    "h": 20,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_right": {
+    "w": 0,
+    "h": 20,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain_left": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain_right": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "projector×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "projector×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×window": {
+    "w": 0,
+    "h": 64.3,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "board×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "pc×worker": {
+    "w": 20,
+    "h": 80,
+    "area": 1600,
+    "positive": true
+   },
+   "chair×worker": {
+    "w": 96,
+    "h": 86,
+    "area": 8256,
+    "positive": true
+   },
+   "catbed×rim_tail": {
+    "w": 90,
+    "h": 26,
+    "area": 2340,
+    "positive": true
+   },
+   "catbed×legs": {
+    "w": 0,
+    "h": 48,
+    "area": 0,
+    "positive": false
+   }
+  },
+  "wall_decor_drawn": {
+   "aquarium": false,
+   "board": false,
+   "projector": false,
+   "clock": true
+  },
+  "sprite_integer": {
+   "cooler": {
+    "frame": [
+     2,
+     0
+    ],
+    "checked": 128,
+    "ok": 128,
+    "bad_sample": [],
+    "label": "饮水机整只",
+    "device_px_per_src_px": 14,
+    "all_exact": true,
+    "match_ratio": 1.0
+   },
+   "worker_upper": {
+    "frame": [
+     1,
+     2
+    ],
+    "checked": 127,
+    "ok": 127,
+    "bad_sample": [],
+    "label": "人物上半身（源像素级）",
+    "device_px_per_src_px": 12,
+    "all_exact": true,
+    "match_ratio": 1.0
+   },
+   "pc": {
+    "frame": [
+     0,
+     0
+    ],
+    "checked": 192,
+    "ok": 160,
+    "bad_sample": [
+     {
+      "src": [
+       11,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       121,
+       121,
+       121
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       9
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     },
+     {
+      "src": [
+       13,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     },
+     {
+      "src": [
+       14,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     }
+    ],
+    "label": "显示器整只",
+    "device_px_per_src_px": 10,
+    "all_exact": false,
+    "match_ratio": 0.8333
+   }
+  },
+  "mug_vs_pc": {
+   "mug_css": {
+    "color": "#ddd6c6",
+    "x": 519,
+    "y": 230,
+    "w": 23,
+    "h": 28,
+    "a": 1
+   },
+   "pc_css": {
+    "name": "computer.png",
+    "x": 463,
+    "y": 181,
+    "w": 80,
+    "h": 80
+   },
+   "overlap": {
+    "w": 23,
+    "h": 28,
+    "area": 644,
+    "positive": true
+   }
+  },
+  "board_note": {
+   "drawn": false,
+   "reason": "短屏不画公告板"
+  },
+  "hard_edges": [
+   {
+    "name": "桌右缘",
+    "colors": [
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      107,
+      107,
+      115
+     ],
+     [
+      107,
+      107,
+      115
+     ]
+    ],
+    "unique": 3
+   },
+   {
+    "name": "桌板顶",
+    "colors": [
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ]
+    ],
+    "unique": 1
+   },
+   {
+    "name": "冰箱左缘",
+    "colors": [
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ]
+    ],
+    "unique": 3
+   }
+  ]
+ },
+ "390_nodecor": {
+  "canvas_file": "D00-canvas-390-nodecor.png",
+  "ratio": 2.0,
+  "css": {
+   "w": 390,
+   "h": 595
+  },
+  "canvasW": 390,
+  "canvasH": 595,
+  "groundY": 417,
+  "floorH": 178,
+  "floorPct": 29.92,
+  "scale_guess": 3,
+  "props": {
+   "curtain_left": {
+    "color": "#9d4e4b",
+    "x": 36,
+    "y": 48,
+    "w": 34,
+    "h": 144,
+    "a": 1
+   },
+   "curtain_right": {
+    "color": "#9d4e4b",
+    "x": 228,
+    "y": 48,
+    "w": 34,
+    "h": 144,
+    "a": 1
+   },
+   "desk": {
+    "color": "#8a6a4a",
+    "x": 113,
+    "y": 321,
+    "w": 164,
+    "h": 12,
+    "a": 1
+   },
+   "desk_edge": {
+    "color": "#4a3021",
+    "x": 113,
+    "y": 333,
+    "w": 164,
+    "h": 3,
+    "a": 1
+   },
+   "fridge": null,
+   "plant": null,
+   "cat_rim": null,
+   "cat_bottom": null,
+   "rug": null,
+   "board": {
+    "color": "#b8a982",
+    "x": 208,
+    "y": 210,
+    "w": 96,
+    "h": 58,
+    "a": 1
+   },
+   "aquarium": null,
+   "projector": null,
+   "window": {
+    "color": "#5fa9d6",
+    "x": 72,
+    "y": 72,
+    "w": 154,
+    "h": 101,
+    "a": 1
+   },
+   "curtains": [
+    {
+     "color": "#9d4e4b",
+     "x": 36,
+     "y": 48,
+     "w": 34,
+     "h": 144,
+     "a": 1
+    },
+    {
+     "color": "#9d4e4b",
+     "x": 228,
+     "y": 48,
+     "w": 34,
+     "h": 144,
+     "a": 1
+    }
+   ],
+   "lamp_shade": null,
+   "lamp_pole": null,
+   "chair": null,
+   "legs": [
+    {
+     "color": "#6d5238",
+     "x": 123,
+     "y": 336,
+     "w": 12,
+     "h": 102,
+     "a": 1
+    },
+    {
+     "color": "#6d5238",
+     "x": 255,
+     "y": 336,
+     "w": 12,
+     "h": 102,
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "x": 148,
+    "y": 248,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 205,
+    "y": 263,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "x": 287,
+    "y": 337,
+    "w": 80,
+    "h": 80
+   },
+   "desk_board_bottom": 333,
+   "desk_outline_bottom": 336,
+   "clock": {
+    "x": 275.7,
+    "y": 72.9,
+    "w": 46.2,
+    "h": 46.2,
+    "cx": 298.8,
+    "cy": 96,
+    "r": 21.6
+   },
+   "board_outline": {
+    "x": 207.04,
+    "y": 209.04,
+    "w": 97.92,
+    "h": 59.92
+   }
+  },
+  "draw_order": {
+   "worker_image_present": true,
+   "desk_rect_present": true
+  },
+  "feet": {
+   "worker_bottom_css": 328,
+   "desk_board_top_css": 321,
+   "desk_board_bottom_css": 333,
+   "desk_outline_bottom_css": 336,
+   "worker_below_board_css": -5,
+   "worker_below_outline_css": -8,
+   "hidden_by_board": true,
+   "overlap_into_board_css": 7,
+   "region_css": {
+    "y0": 337,
+    "y1": 416,
+    "x0": 148,
+    "x1": 228
+   },
+   "palette_px_found": 0,
+   "palette_colors": {},
+   "region_px": 25280,
+   "verdict": "脚被桌板完全遮住（下方无人物像素）"
+  },
+  "face_monitor": {
+   "worker": {
+    "name": "worker-1.png",
+    "x": 148,
+    "y": 248,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "name": "computer.png",
+    "x": 205,
+    "y": 263,
+    "w": 64,
+    "h": 64
+   },
+   "overlap_css": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "pc_left_css": 205,
+   "eye_white": {
+    "x_max_css": 203.0,
+    "x_min_css": 168.0,
+    "y_range_css": [
+     273.0,
+     288.0
+    ],
+    "n": 800
+   },
+   "face_clear": true
+  },
+  "prop_bottoms": {
+   "cooler": {
+    "bottom_css": 417,
+    "vs_ground_css": 0
+   },
+   "desk_legs": [
+    {
+     "bottom_css": 438,
+     "vs_ground_css": 21
+    },
+    {
+     "bottom_css": 438,
+     "vs_ground_css": 21
+    }
+   ]
+  },
+  "ground_pixel_probe": {
+   "cooler": [
+    {
+     "col": 0.3,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        63,
+        65,
+        82
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        63,
+        65,
+        82
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.5,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        65,
+        57,
+        57
+       ]
+      }
+     ]
+    },
+    {
+     "col": 0.7,
+     "rows": [
+      {
+       "dy_css": -2,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": -1,
+       "rgb": [
+        44,
+        48,
+        73
+       ]
+      },
+      {
+       "dy_css": 0,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 1,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 2,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      },
+      {
+       "dy_css": 3,
+       "rgb": [
+        99,
+        85,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "overlaps": {
+   "cooler×fridge": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×plant": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×catbed": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×clock": {
+    "w": 34.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "cooler×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "cooler×board": {
+    "w": 19.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "fridge×plant": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×catbed": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "fridge×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×catbed": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "plant×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×aquarium": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×board": {
+    "w": 31.2,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×board": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_left": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "lamp_shade×curtain_right": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain_left": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain_right": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "projector×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "projector×clock": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "clock×window": {
+    "w": 0,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   },
+   "aquarium×window": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "aquarium×curtain": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "board×window": {
+    "w": 20.9,
+    "h": 0,
+    "area": 0.0,
+    "positive": false
+   },
+   "pc×worker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "chair×worker": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   },
+   "catbed×rim_tail": {
+    "w": 0,
+    "h": 0,
+    "area": 0,
+    "positive": false
+   }
+  },
+  "wall_decor_drawn": {
+   "aquarium": false,
+   "board": true,
+   "projector": false,
+   "clock": true
+  },
+  "sprite_integer": {
+   "cooler": {
+    "frame": [
+     2,
+     0
+    ],
+    "checked": 128,
+    "ok": 128,
+    "bad_sample": [],
+    "label": "饮水机整只",
+    "device_px_per_src_px": 10,
+    "all_exact": true,
+    "match_ratio": 1.0
+   },
+   "worker_upper": {
+    "frame": [
+     3,
+     2
+    ],
+    "checked": 128,
+    "ok": 125,
+    "bad_sample": [
+     {
+      "src": [
+       11,
+       11
+      ],
+      "expect": [
+       178,
+       178,
+       178
+      ],
+      "got": [
+       178,
+       178,
+       178
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       11
+      ],
+      "expect": [
+       255,
+       255,
+       255
+      ],
+      "got": [
+       255,
+       255,
+       255
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       13,
+       11
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     }
+    ],
+    "label": "人物上半身（源像素级）",
+    "device_px_per_src_px": 10,
+    "all_exact": false,
+    "match_ratio": 0.9766
+   },
+   "pc": {
+    "frame": [
+     4,
+     0
+    ],
+    "checked": 192,
+    "ok": 164,
+    "bad_sample": [
+     {
+      "src": [
+       10,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       121,
+       121,
+       121
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       9
+      ],
+      "expect": [
+       121,
+       121,
+       121
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     },
+     {
+      "src": [
+       12,
+       9
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": true
+     },
+     {
+      "src": [
+       10,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       0,
+       0,
+       0
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       11,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": false
+     },
+     {
+      "src": [
+       12,
+       10
+      ],
+      "expect": [
+       0,
+       0,
+       0
+      ],
+      "got": [
+       221,
+       214,
+       198
+      ],
+      "uniform": false
+     }
+    ],
+    "label": "显示器整只",
+    "device_px_per_src_px": 8,
+    "all_exact": false,
+    "match_ratio": 0.8542
+   }
+  },
+  "mug_vs_pc": {
+   "mug_css": {
+    "color": "#ddd6c6",
+    "x": 247,
+    "y": 299,
+    "w": 17,
+    "h": 22,
+    "a": 1
+   },
+   "pc_css": {
+    "name": "computer.png",
+    "x": 205,
+    "y": 263,
+    "w": 64,
+    "h": 64
+   },
+   "overlap": {
+    "w": 17,
+    "h": 22,
+    "area": 374,
+    "positive": true
+   }
+  },
+  "board_note": {
+   "board_css": {
+    "color": "#b8a982",
+    "x": 208,
+    "y": 210,
+    "w": 96,
+    "h": 58,
+    "a": 1
+   },
+   "yellow_note_css": {
+    "color": "#f3e27a",
+    "x": 277,
+    "y": 220,
+    "w": 36,
+    "h": 26,
+    "a": 1
+   },
+   "green_note_css": {
+    "color": "#9fe0a0",
+    "x": 281,
+    "y": 246,
+    "w": 19,
+    "h": 17,
+    "a": 1
+   },
+   "board_outline_css": {
+    "color": "#262b42",
+    "x": 200,
+    "y": 202,
+    "w": 111,
+    "h": 73,
+    "a": 1
+   },
+   "drawn_text": {
+    "text": "顶层 ·",
+    "x": 281,
+    "y": 225,
+    "color": "#3a3020",
+    "font": "bold 8px system-ui"
+   },
+   "text_css": {
+    "x": 284.5,
+    "y": 218.5,
+    "w": 16.5,
+    "h": 7.0,
+    "x2": 301.0,
+    "y2": 225.5
+   },
+   "text_px": 129,
+   "text_inside_yellow_note": false,
+   "overflow_right_of_note_css": -12.0,
+   "note_right_css": 313,
+   "board_right_css": 304,
+   "board_outline_right_css": 311,
+   "note_overhang_outline_css": 2,
+   "text_above_note_css": 1.5
+  },
+  "hard_edges": [
+   {
+    "name": "桌右缘",
+    "colors": [
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ]
+    ],
+    "unique": 3
+   },
+   {
+    "name": "桌板顶",
+    "colors": [
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ]
+    ],
+    "unique": 1
+   }
+  ]
+ },
+ "dom": {
+  "390": {
+   "fabs": {
+    "btn-arcade": {
+     "rect": {
+      "x": 336,
+      "y": 457,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "rect": {
+        "x": 366,
+        "y": 455,
+        "w": 16,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 16,
+       "clientW": 16,
+       "text_px_per_char": 16.0
+      }
+     ]
+    },
+    "btn-team": {
+     "rect": {
+      "x": 336,
+      "y": 509,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": [
+      {
+       "cls": "energy-badge",
+       "text": "精力 100",
+       "rect": {
+        "x": 334,
+        "y": 539,
+        "w": 49.9,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 50,
+       "clientW": 50,
+       "text_px_per_char": 8.3
+      },
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "rect": {
+        "x": 354,
+        "y": 507,
+        "w": 28,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 28,
+       "clientW": 28,
+       "text_px_per_char": 14.0
+      }
+     ]
+    },
+    "btn-mute": {
+     "rect": {
+      "x": 336,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": []
+    },
+    "btn-journal": {
+     "rect": {
+      "x": 336,
+      "y": 613,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": []
+    }
+   },
+   "badge_overlaps_positive": [],
+   "badge_protrude": {
+    "btn-arcade.arcade-badge": {
+     "left": -30,
+     "right": 2,
+     "top": 2,
+     "bottom": -30,
+     "wider_than_button": -28
+    },
+    "btn-team.energy-badge": {
+     "left": 2,
+     "right": 3.9,
+     "top": -30,
+     "bottom": 2,
+     "wider_than_button": 5.9
+    },
+    "btn-team.talent-badge": {
+     "left": -18,
+     "right": 2,
+     "top": 2,
+     "bottom": -30,
+     "wider_than_button": -16
+    }
+   },
+   "fab_scene_overlaps": [
+    {
+     "fab": "btn-arcade",
+     "scene": "cooler",
+     "w": 31,
+     "h": 35,
+     "area": 1085,
+     "positive": true
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "right": 390,
+    "bottom": 670
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 844,
+    "right": 390,
+    "bottom": 844
+   },
+   "canvas_side_gaps": {
+    "left": 0,
+    "right": 0
+   },
+   "onboarding": false,
+   "buttons": {
+    "#btn-arcade": {
+     "x": 336,
+     "y": 457,
+     "w": 44,
+     "h": 44,
+     "right": 380,
+     "bottom": 501,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-team": {
+     "x": 336,
+     "y": 509,
+     "w": 44,
+     "h": 44,
+     "right": 380,
+     "bottom": 553,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-mute": {
+     "x": 336,
+     "y": 561,
+     "w": 44,
+     "h": 44,
+     "right": 380,
+     "bottom": 605,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-journal": {
+     "x": 336,
+     "y": 613,
+     "w": 44,
+     "h": 44,
+     "right": 380,
+     "bottom": 657,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#cards-skip": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "5px",
+     "fontSize": "14px"
+    },
+    "#welcome-ok": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "16px"
+    },
+    "#team-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#journal-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#arcade-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#tab-colleagues": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "13px"
+    },
+    "#tab-decor": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "13px"
+    }
+   }
+  },
+  "375": {
+   "fabs": {
+    "btn-arcade": {
+     "rect": {
+      "x": 321,
+      "y": 297,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "rect": {
+        "x": 351,
+        "y": 295,
+        "w": 16,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 16,
+       "clientW": 16,
+       "text_px_per_char": 16.0
+      }
+     ]
+    },
+    "btn-team": {
+     "rect": {
+      "x": 321,
+      "y": 349,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": [
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "rect": {
+        "x": 339,
+        "y": 347,
+        "w": 28,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 28,
+       "clientW": 28,
+       "text_px_per_char": 14.0
+      },
+      {
+       "cls": "energy-badge",
+       "text": "精力 100",
+       "rect": {
+        "x": 319,
+        "y": 379,
+        "w": 49.9,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 50,
+       "clientW": 50,
+       "text_px_per_char": 8.3
+      }
+     ]
+    },
+    "btn-mute": {
+     "rect": {
+      "x": 321,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": []
+    },
+    "btn-journal": {
+     "rect": {
+      "x": 321,
+      "y": 453,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": []
+    }
+   },
+   "badge_overlaps_positive": [],
+   "badge_protrude": {
+    "btn-arcade.arcade-badge": {
+     "left": -30,
+     "right": 2,
+     "top": 2,
+     "bottom": -30,
+     "wider_than_button": -28
+    },
+    "btn-team.talent-badge": {
+     "left": -18,
+     "right": 2,
+     "top": 2,
+     "bottom": -30,
+     "wider_than_button": -16
+    },
+    "btn-team.energy-badge": {
+     "left": 2,
+     "right": 3.9,
+     "top": -30,
+     "bottom": 2,
+     "wider_than_button": 5.9
+    }
+   },
+   "fab_scene_overlaps": [
+    {
+     "fab": "btn-arcade",
+     "scene": "cooler",
+     "w": 31,
+     "h": 44,
+     "area": 1364,
+     "positive": true
+    },
+    {
+     "fab": "btn-team",
+     "scene": "cooler",
+     "w": 31,
+     "h": 24.2,
+     "area": 750.2,
+     "positive": true
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 55.2,
+    "w": 375,
+    "h": 454,
+    "right": 375,
+    "bottom": 509.2
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 667,
+    "right": 375,
+    "bottom": 667
+   },
+   "canvas_side_gaps": {
+    "left": 0,
+    "right": 0
+   },
+   "onboarding": false,
+   "buttons": {
+    "#btn-arcade": {
+     "x": 321,
+     "y": 297,
+     "w": 44,
+     "h": 44,
+     "right": 365,
+     "bottom": 341,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-team": {
+     "x": 321,
+     "y": 349,
+     "w": 44,
+     "h": 44,
+     "right": 365,
+     "bottom": 393,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-mute": {
+     "x": 321,
+     "y": 401,
+     "w": 44,
+     "h": 44,
+     "right": 365,
+     "bottom": 445,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-journal": {
+     "x": 321,
+     "y": 453,
+     "w": 44,
+     "h": 44,
+     "right": 365,
+     "bottom": 497,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#cards-skip": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "5px",
+     "fontSize": "14px"
+    },
+    "#welcome-ok": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "16px"
+    },
+    "#team-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#journal-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#arcade-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#tab-colleagues": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "13px"
+    },
+    "#tab-decor": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "13px"
+    }
+   }
+  },
+  "1280": {
+   "fabs": {
+    "btn-arcade": {
+     "rect": {
+      "x": 1036,
+      "y": 413,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "rect": {
+        "x": 1066,
+        "y": 411,
+        "w": 16,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 16,
+       "clientW": 16,
+       "text_px_per_char": 16.0
+      }
+     ]
+    },
+    "btn-team": {
+     "rect": {
+      "x": 1036,
+      "y": 465,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": [
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "rect": {
+        "x": 1054,
+        "y": 463,
+        "w": 28,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 28,
+       "clientW": 28,
+       "text_px_per_char": 14.0
+      },
+      {
+       "cls": "energy-badge",
+       "text": "精力 100",
+       "rect": {
+        "x": 1034,
+        "y": 495,
+        "w": 49.9,
+        "h": 16
+       },
+       "text_complete": true,
+       "scrollW": 50,
+       "clientW": 50,
+       "text_px_per_char": 8.3
+      }
+     ]
+    },
+    "btn-mute": {
+     "rect": {
+      "x": 1036,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": []
+    },
+    "btn-journal": {
+     "rect": {
+      "x": 1036,
+      "y": 569,
+      "w": 44,
+      "h": 44
+     },
+     "radius": "50%",
+     "fontSize": "20px",
+     "badges": []
+    }
+   },
+   "badge_overlaps_positive": [],
+   "badge_protrude": {
+    "btn-arcade.arcade-badge": {
+     "left": -30,
+     "right": 2,
+     "top": 2,
+     "bottom": -30,
+     "wider_than_button": -28
+    },
+    "btn-team.talent-badge": {
+     "left": -18,
+     "right": 2,
+     "top": 2,
+     "bottom": -30,
+     "wider_than_button": -16
+    },
+    "btn-team.energy-badge": {
+     "left": 2,
+     "right": 3.9,
+     "top": -30,
+     "bottom": 2,
+     "wider_than_button": 5.9
+    }
+   },
+   "fab_scene_overlaps": [
+    {
+     "fab": "btn-arcade",
+     "scene": "cooler",
+     "w": 28,
+     "h": 44,
+     "area": 1232,
+     "positive": true
+    }
+   ],
+   "stage": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "right": 1090,
+    "bottom": 626
+   },
+   "app": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 800,
+    "right": 1090,
+    "bottom": 800
+   },
+   "canvas_side_gaps": {
+    "left": 190,
+    "right": 190
+   },
+   "onboarding": false,
+   "buttons": {
+    "#btn-arcade": {
+     "x": 1036,
+     "y": 413,
+     "w": 44,
+     "h": 44,
+     "right": 1080,
+     "bottom": 457,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-team": {
+     "x": 1036,
+     "y": 465,
+     "w": 44,
+     "h": 44,
+     "right": 1080,
+     "bottom": 509,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-mute": {
+     "x": 1036,
+     "y": 517,
+     "w": 44,
+     "h": 44,
+     "right": 1080,
+     "bottom": 561,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#btn-journal": {
+     "x": 1036,
+     "y": 569,
+     "w": 44,
+     "h": 44,
+     "right": 1080,
+     "bottom": 613,
+     "radius": "50%",
+     "fontSize": "20px"
+    },
+    "#cards-skip": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "5px",
+     "fontSize": "14px"
+    },
+    "#welcome-ok": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "16px"
+    },
+    "#team-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#journal-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#arcade-close": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "0px",
+     "fontSize": "18px"
+    },
+    "#tab-colleagues": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "13px"
+    },
+    "#tab-decor": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "right": 0,
+     "bottom": 0,
+     "radius": "4px",
+     "fontSize": "13px"
+    }
+   }
+  }
+ },
+ "summary": {
+  "390": {
+   "floorPct": 29.92,
+   "groundY": 417,
+   "canvas": {
+    "w": 390,
+    "h": 595
+   },
+   "feet": {
+    "worker_bottom_css": 328,
+    "desk_board_top_css": 321,
+    "desk_board_bottom_css": 333,
+    "desk_outline_bottom_css": 336,
+    "worker_below_board_css": -5,
+    "worker_below_outline_css": -8,
+    "hidden_by_board": true,
+    "overlap_into_board_css": 7,
+    "region_css": {
+     "y0": 337,
+     "y1": 416,
+     "x0": 148,
+     "x1": 228
+    },
+    "palette_px_found": 0,
+    "palette_colors": {},
+    "region_px": 25280,
+    "verdict": "脚被桌板完全遮住（下方无人物像素）"
+   },
+   "prop_bottoms": {
+    "fridge": {
+     "bottom_css": 417,
+     "vs_ground_css": 0
+    },
+    "plant": {
+     "bottom_css": 417,
+     "vs_ground_css": 0
+    },
+    "catbed": {
+     "bottom_css": 415,
+     "vs_ground_css": -2
+    },
+    "cooler": {
+     "bottom_css": 417,
+     "vs_ground_css": 0
+    },
+    "rug": {
+     "bottom_css": 513,
+     "vs_ground_css": 96
+    },
+    "lamp_pole": {
+     "bottom_css": 323,
+     "vs_desk_top_css": 2
+    },
+    "desk_legs": [
+     {
+      "bottom_css": 438,
+      "vs_ground_css": 21
+     },
+     {
+      "bottom_css": 438,
+      "vs_ground_css": 21
+     }
+    ]
+   },
+   "wall_decor_drawn": {
+    "aquarium": true,
+    "board": true,
+    "projector": true,
+    "clock": true
+   },
+   "overlap_positive": {
+    "projector×clock": {
+     "w": 28.9,
+     "h": 1.1,
+     "area": 31.8,
+     "positive": true
+    },
+    "pc×worker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "chair×worker": {
+     "w": 80,
+     "h": 73,
+     "area": 5840,
+     "positive": true
+    },
+    "catbed×rim_tail": {
+     "w": 67,
+     "h": 19,
+     "area": 1273,
+     "positive": true
+    }
+   },
+   "board_note": {
+    "board_css": {
+     "color": "#b8a982",
+     "x": 208,
+     "y": 210,
+     "w": 96,
+     "h": 58,
+     "a": 1
+    },
+    "yellow_note_css": {
+     "color": "#f3e27a",
+     "x": 277,
+     "y": 220,
+     "w": 36,
+     "h": 26,
+     "a": 1
+    },
+    "green_note_css": {
+     "color": "#9fe0a0",
+     "x": 281,
+     "y": 246,
+     "w": 19,
+     "h": 17,
+     "a": 1
+    },
+    "board_outline_css": {
+     "color": "#262b42",
+     "x": 200,
+     "y": 202,
+     "w": 111,
+     "h": 73,
+     "a": 1
+    },
+    "drawn_text": {
+     "text": "顶层 ·",
+     "x": 281,
+     "y": 225,
+     "color": "#3a3020",
+     "font": "bold 8px system-ui"
+    },
+    "text_css": {
+     "x": 284.5,
+     "y": 218.5,
+     "w": 16.5,
+     "h": 7.0,
+     "x2": 301.0,
+     "y2": 225.5
+    },
+    "text_px": 129,
+    "text_inside_yellow_note": false,
+    "overflow_right_of_note_css": -12.0,
+    "note_right_css": 313,
+    "board_right_css": 304,
+    "board_outline_right_css": 311,
+    "note_overhang_outline_css": 2,
+    "text_above_note_css": 1.5
+   },
+   "sprite_integer": {
+    "cooler": {
+     "frame": [
+      5,
+      0
+     ],
+     "checked": 128,
+     "ok": 128,
+     "bad_sample": [],
+     "label": "饮水机整只",
+     "device_px_per_src_px": 10,
+     "all_exact": true,
+     "match_ratio": 1.0
+    },
+    "worker_upper": {
+     "frame": [
+      0,
+      2
+     ],
+     "checked": 138,
+     "ok": 136,
+     "bad_sample": [
+      {
+       "src": [
+        11,
+        11
+       ],
+       "expect": [
+        255,
+        255,
+        255
+       ],
+       "got": [
+        255,
+        255,
+        255
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        11
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      }
+     ],
+     "label": "人物上半身（源像素级）",
+     "device_px_per_src_px": 10,
+     "all_exact": false,
+     "match_ratio": 0.9855
+    },
+    "pc": {
+     "frame": [
+      3,
+      0
+     ],
+     "checked": 192,
+     "ok": 164,
+     "bad_sample": [
+      {
+       "src": [
+        10,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        121,
+        121,
+        121
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      },
+      {
+       "src": [
+        12,
+        9
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      },
+      {
+       "src": [
+        10,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": false
+      }
+     ],
+     "label": "显示器整只",
+     "device_px_per_src_px": 8,
+     "all_exact": false,
+     "match_ratio": 0.8542
+    }
+   },
+   "face_monitor": {
+    "worker": {
+     "name": "worker-1.png",
+     "x": 148,
+     "y": 248,
+     "w": 80,
+     "h": 80
+    },
+    "pc": {
+     "name": "computer.png",
+     "x": 205,
+     "y": 263,
+     "w": 64,
+     "h": 64
+    },
+    "overlap_css": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "pc_left_css": 205,
+    "eye_white": {
+     "x_max_css": 203.0,
+     "x_min_css": 168.0,
+     "y_range_css": [
+      268.0,
+      283.0
+     ],
+     "n": 800
+    },
+    "face_clear": true
+   },
+   "hard_edges": [
+    {
+     "name": "桌右缘",
+     "unique_colors": 3
+    },
+    {
+     "name": "桌板顶",
+     "unique_colors": 1
+    },
+    {
+     "name": "冰箱左缘",
+     "unique_colors": 3
+    }
+   ]
+  },
+  "375": {
+   "floorPct": 29.96,
+   "groundY": 318,
+   "canvas": {
+    "w": 375,
+    "h": 454
+   },
+   "feet": {
+    "worker_bottom_css": 229,
+    "desk_board_top_css": 222,
+    "desk_board_bottom_css": 234,
+    "desk_outline_bottom_css": 237,
+    "worker_below_board_css": -5,
+    "worker_below_outline_css": -8,
+    "hidden_by_board": true,
+    "overlap_into_board_css": 7,
+    "region_css": {
+     "y0": 238,
+     "y1": 317,
+     "x0": 140,
+     "x1": 220
+    },
+    "palette_px_found": 0,
+    "palette_colors": {},
+    "region_px": 25280,
+    "verdict": "脚被桌板完全遮住（下方无人物像素）"
+   },
+   "prop_bottoms": {
+    "fridge": {
+     "bottom_css": 318,
+     "vs_ground_css": 0
+    },
+    "plant": {
+     "bottom_css": 318,
+     "vs_ground_css": 0
+    },
+    "catbed": {
+     "bottom_css": 316,
+     "vs_ground_css": -2
+    },
+    "cooler": {
+     "bottom_css": 318,
+     "vs_ground_css": 0
+    },
+    "rug": {
+     "bottom_css": 414,
+     "vs_ground_css": 96
+    },
+    "lamp_pole": {
+     "bottom_css": 224,
+     "vs_desk_top_css": 2
+    },
+    "desk_legs": [
+     {
+      "bottom_css": 339,
+      "vs_ground_css": 21
+     },
+     {
+      "bottom_css": 339,
+      "vs_ground_css": 21
+     }
+    ]
+   },
+   "wall_decor_drawn": {
+    "aquarium": false,
+    "board": false,
+    "projector": false,
+    "clock": true
+   },
+   "overlap_positive": {
+    "lamp_shade×curtain_right": {
+     "w": 31,
+     "h": 16,
+     "area": 496,
+     "positive": true
+    },
+    "pc×worker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "chair×worker": {
+     "w": 80,
+     "h": 73,
+     "area": 5840,
+     "positive": true
+    },
+    "catbed×rim_tail": {
+     "w": 68,
+     "h": 19,
+     "area": 1292,
+     "positive": true
+    }
+   },
+   "board_note": {
+    "drawn": false,
+    "reason": "短屏不画公告板"
+   },
+   "sprite_integer": {
+    "cooler": {
+     "frame": [
+      0,
+      0
+     ],
+     "checked": 128,
+     "ok": 128,
+     "bad_sample": [],
+     "label": "饮水机整只",
+     "device_px_per_src_px": 10,
+     "all_exact": true,
+     "match_ratio": 1.0
+    },
+    "worker_upper": {
+     "frame": [
+      0,
+      2
+     ],
+     "checked": 138,
+     "ok": 136,
+     "bad_sample": [
+      {
+       "src": [
+        11,
+        11
+       ],
+       "expect": [
+        255,
+        255,
+        255
+       ],
+       "got": [
+        255,
+        255,
+        255
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        11
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      }
+     ],
+     "label": "人物上半身（源像素级）",
+     "device_px_per_src_px": 10,
+     "all_exact": false,
+     "match_ratio": 0.9855
+    },
+    "pc": {
+     "frame": [
+      4,
+      0
+     ],
+     "checked": 192,
+     "ok": 164,
+     "bad_sample": [
+      {
+       "src": [
+        10,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        121,
+        121,
+        121
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        121,
+        121,
+        121
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        9
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        10,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": false
+      }
+     ],
+     "label": "显示器整只",
+     "device_px_per_src_px": 8,
+     "all_exact": false,
+     "match_ratio": 0.8542
+    }
+   },
+   "face_monitor": {
+    "worker": {
+     "name": "worker-1.png",
+     "x": 140,
+     "y": 149,
+     "w": 80,
+     "h": 80
+    },
+    "pc": {
+     "name": "computer.png",
+     "x": 197,
+     "y": 164,
+     "w": 64,
+     "h": 64
+    },
+    "overlap_css": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "pc_left_css": 197,
+    "eye_white": {
+     "x_max_css": 195.0,
+     "x_min_css": 160.0,
+     "y_range_css": [
+      169.0,
+      184.0
+     ],
+     "n": 800
+    },
+    "face_clear": true
+   },
+   "hard_edges": [
+    {
+     "name": "桌右缘",
+     "unique_colors": 3
+    },
+    {
+     "name": "桌板顶",
+     "unique_colors": 1
+    },
+    {
+     "name": "冰箱左缘",
+     "unique_colors": 3
+    }
+   ]
+  },
+  "1280": {
+   "floorPct": 29.95,
+   "groundY": 386,
+   "canvas": {
+    "w": 900,
+    "h": 551
+   },
+   "feet": {
+    "worker_bottom_css": 268,
+    "desk_board_top_css": 258,
+    "desk_board_bottom_css": 274,
+    "desk_outline_bottom_css": 278,
+    "worker_below_board_css": -6,
+    "worker_below_outline_css": -10,
+    "hidden_by_board": true,
+    "overlap_into_board_css": 10,
+    "region_css": {
+     "y0": 279,
+     "y1": 385,
+     "x0": 387,
+     "x1": 483
+    },
+    "palette_px_found": 0,
+    "palette_colors": {},
+    "region_px": 40704,
+    "verdict": "脚被桌板完全遮住（下方无人物像素）"
+   },
+   "prop_bottoms": {
+    "fridge": {
+     "bottom_css": 386,
+     "vs_ground_css": 0
+    },
+    "plant": {
+     "bottom_css": 386,
+     "vs_ground_css": 0
+    },
+    "catbed": {
+     "bottom_css": 384,
+     "vs_ground_css": -2
+    },
+    "cooler": {
+     "bottom_css": 386,
+     "vs_ground_css": 0
+    },
+    "rug": {
+     "bottom_css": 514,
+     "vs_ground_css": 128
+    },
+    "lamp_pole": {
+     "bottom_css": 261,
+     "vs_desk_top_css": 3
+    },
+    "desk_legs": [
+     {
+      "bottom_css": 414,
+      "vs_ground_css": 28
+     },
+     {
+      "bottom_css": 414,
+      "vs_ground_css": 28
+     }
+    ]
+   },
+   "wall_decor_drawn": {
+    "aquarium": false,
+    "board": false,
+    "projector": false,
+    "clock": true
+   },
+   "overlap_positive": {
+    "pc×worker": {
+     "w": 20,
+     "h": 80,
+     "area": 1600,
+     "positive": true
+    },
+    "chair×worker": {
+     "w": 96,
+     "h": 86,
+     "area": 8256,
+     "positive": true
+    },
+    "catbed×rim_tail": {
+     "w": 90,
+     "h": 26,
+     "area": 2340,
+     "positive": true
+    }
+   },
+   "board_note": {
+    "drawn": false,
+    "reason": "短屏不画公告板"
+   },
+   "sprite_integer": {
+    "cooler": {
+     "frame": [
+      2,
+      0
+     ],
+     "checked": 128,
+     "ok": 128,
+     "bad_sample": [],
+     "label": "饮水机整只",
+     "device_px_per_src_px": 14,
+     "all_exact": true,
+     "match_ratio": 1.0
+    },
+    "worker_upper": {
+     "frame": [
+      1,
+      2
+     ],
+     "checked": 127,
+     "ok": 127,
+     "bad_sample": [],
+     "label": "人物上半身（源像素级）",
+     "device_px_per_src_px": 12,
+     "all_exact": true,
+     "match_ratio": 1.0
+    },
+    "pc": {
+     "frame": [
+      0,
+      0
+     ],
+     "checked": 192,
+     "ok": 160,
+     "bad_sample": [
+      {
+       "src": [
+        11,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        121,
+        121,
+        121
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        9
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      },
+      {
+       "src": [
+        13,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      },
+      {
+       "src": [
+        14,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      }
+     ],
+     "label": "显示器整只",
+     "device_px_per_src_px": 10,
+     "all_exact": false,
+     "match_ratio": 0.8333
+    }
+   },
+   "face_monitor": {
+    "worker": {
+     "name": "worker-1.png",
+     "x": 387,
+     "y": 172,
+     "w": 96,
+     "h": 96
+    },
+    "pc": {
+     "name": "computer.png",
+     "x": 463,
+     "y": 181,
+     "w": 80,
+     "h": 80
+    },
+    "overlap_css": {
+     "w": 20,
+     "h": 80,
+     "area": 1600,
+     "positive": true
+    },
+    "pc_left_css": 463,
+    "eye_white": {
+     "x_max_css": 453.0,
+     "x_min_css": 411.0,
+     "y_range_css": [
+      202.0,
+      220.0
+     ],
+     "n": 1152
+    },
+    "face_clear": true
+   },
+   "hard_edges": [
+    {
+     "name": "桌右缘",
+     "unique_colors": 3
+    },
+    {
+     "name": "桌板顶",
+     "unique_colors": 1
+    },
+    {
+     "name": "冰箱左缘",
+     "unique_colors": 3
+    }
+   ]
+  },
+  "390_nodecor": {
+   "floorPct": 29.92,
+   "groundY": 417,
+   "canvas": {
+    "w": 390,
+    "h": 595
+   },
+   "feet": {
+    "worker_bottom_css": 328,
+    "desk_board_top_css": 321,
+    "desk_board_bottom_css": 333,
+    "desk_outline_bottom_css": 336,
+    "worker_below_board_css": -5,
+    "worker_below_outline_css": -8,
+    "hidden_by_board": true,
+    "overlap_into_board_css": 7,
+    "region_css": {
+     "y0": 337,
+     "y1": 416,
+     "x0": 148,
+     "x1": 228
+    },
+    "palette_px_found": 0,
+    "palette_colors": {},
+    "region_px": 25280,
+    "verdict": "脚被桌板完全遮住（下方无人物像素）"
+   },
+   "prop_bottoms": {
+    "cooler": {
+     "bottom_css": 417,
+     "vs_ground_css": 0
+    },
+    "desk_legs": [
+     {
+      "bottom_css": 438,
+      "vs_ground_css": 21
+     },
+     {
+      "bottom_css": 438,
+      "vs_ground_css": 21
+     }
+    ]
+   },
+   "wall_decor_drawn": {
+    "aquarium": false,
+    "board": true,
+    "projector": false,
+    "clock": true
+   },
+   "overlap_positive": {
+    "pc×worker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    }
+   },
+   "board_note": {
+    "board_css": {
+     "color": "#b8a982",
+     "x": 208,
+     "y": 210,
+     "w": 96,
+     "h": 58,
+     "a": 1
+    },
+    "yellow_note_css": {
+     "color": "#f3e27a",
+     "x": 277,
+     "y": 220,
+     "w": 36,
+     "h": 26,
+     "a": 1
+    },
+    "green_note_css": {
+     "color": "#9fe0a0",
+     "x": 281,
+     "y": 246,
+     "w": 19,
+     "h": 17,
+     "a": 1
+    },
+    "board_outline_css": {
+     "color": "#262b42",
+     "x": 200,
+     "y": 202,
+     "w": 111,
+     "h": 73,
+     "a": 1
+    },
+    "drawn_text": {
+     "text": "顶层 ·",
+     "x": 281,
+     "y": 225,
+     "color": "#3a3020",
+     "font": "bold 8px system-ui"
+    },
+    "text_css": {
+     "x": 284.5,
+     "y": 218.5,
+     "w": 16.5,
+     "h": 7.0,
+     "x2": 301.0,
+     "y2": 225.5
+    },
+    "text_px": 129,
+    "text_inside_yellow_note": false,
+    "overflow_right_of_note_css": -12.0,
+    "note_right_css": 313,
+    "board_right_css": 304,
+    "board_outline_right_css": 311,
+    "note_overhang_outline_css": 2,
+    "text_above_note_css": 1.5
+   },
+   "sprite_integer": {
+    "cooler": {
+     "frame": [
+      2,
+      0
+     ],
+     "checked": 128,
+     "ok": 128,
+     "bad_sample": [],
+     "label": "饮水机整只",
+     "device_px_per_src_px": 10,
+     "all_exact": true,
+     "match_ratio": 1.0
+    },
+    "worker_upper": {
+     "frame": [
+      3,
+      2
+     ],
+     "checked": 128,
+     "ok": 125,
+     "bad_sample": [
+      {
+       "src": [
+        11,
+        11
+       ],
+       "expect": [
+        178,
+        178,
+        178
+       ],
+       "got": [
+        178,
+        178,
+        178
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        11
+       ],
+       "expect": [
+        255,
+        255,
+        255
+       ],
+       "got": [
+        255,
+        255,
+        255
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        13,
+        11
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      }
+     ],
+     "label": "人物上半身（源像素级）",
+     "device_px_per_src_px": 10,
+     "all_exact": false,
+     "match_ratio": 0.9766
+    },
+    "pc": {
+     "frame": [
+      4,
+      0
+     ],
+     "checked": 192,
+     "ok": 164,
+     "bad_sample": [
+      {
+       "src": [
+        10,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        121,
+        121,
+        121
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        9
+       ],
+       "expect": [
+        121,
+        121,
+        121
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      },
+      {
+       "src": [
+        12,
+        9
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": true
+      },
+      {
+       "src": [
+        10,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        0,
+        0,
+        0
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        11,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": false
+      },
+      {
+       "src": [
+        12,
+        10
+       ],
+       "expect": [
+        0,
+        0,
+        0
+       ],
+       "got": [
+        221,
+        214,
+        198
+       ],
+       "uniform": false
+      }
+     ],
+     "label": "显示器整只",
+     "device_px_per_src_px": 8,
+     "all_exact": false,
+     "match_ratio": 0.8542
+    }
+   },
+   "face_monitor": {
+    "worker": {
+     "name": "worker-1.png",
+     "x": 148,
+     "y": 248,
+     "w": 80,
+     "h": 80
+    },
+    "pc": {
+     "name": "computer.png",
+     "x": 205,
+     "y": 263,
+     "w": 64,
+     "h": 64
+    },
+    "overlap_css": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "pc_left_css": 205,
+    "eye_white": {
+     "x_max_css": 203.0,
+     "x_min_css": 168.0,
+     "y_range_css": [
+      273.0,
+      288.0
+     ],
+     "n": 800
+    },
+    "face_clear": true
+   },
+   "hard_edges": [
+    {
+     "name": "桌右缘",
+     "unique_colors": 3
+    },
+    {
+     "name": "桌板顶",
+     "unique_colors": 1
+    }
+   ]
+  }
+ }
+}

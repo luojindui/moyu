@@ -1,0 +1,512 @@
+{
+ "z1-390-worker-desk.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   276,
+   476,
+   476,
+   692
+  ],
+  "nearest_scale": 6,
+  "out_px": [
+   1200,
+   1296
+  ],
+  "note": "① 人物与桌沿交界：脚是否露出（6×，纯 canvas）"
+ },
+ "z2-390-face-monitor.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   380,
+   510,
+   552,
+   662
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   1376,
+   1216
+  ],
+  "note": "② 显示器与人脸：眼睛最右 vs 显示器不透明左缘（8×）"
+ },
+ "z3-390-board-note.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   384,
+   388,
+   640,
+   568
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   2048,
+   1440
+  ],
+  "note": "③ 公告板便签：文字是否溢出便签 / 板框（8×）"
+ },
+ "z4-390-wall-clock-projector.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   500,
+   0,
+   780,
+   280
+  ],
+  "nearest_scale": 6,
+  "out_px": [
+   1680,
+   1680
+  ],
+  "note": "③ 挂钟/投影仪交界（6×）"
+ },
+ "z5-390-aquarium-curtain.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   580,
+   216,
+   780,
+   436
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   1600,
+   1760
+  ],
+  "note": "③ 鱼缸与左/右窗帘、窗玻璃是否互压（8×）"
+ },
+ "z6-390-cooler-fabs.png": {
+  "src": "A10-main-decorated-390.png",
+  "crop_device_px": [
+   536,
+   792,
+   780,
+   1128
+  ],
+  "nearest_scale": 5,
+  "out_px": [
+   1220,
+   1680
+  ],
+  "note": "④ 饮水机底边贴地 + 被 🎮 FAB 压住多少（5×，含 DOM）"
+ },
+ "z7-390-fridge-plant.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   0,
+   560,
+   260,
+   850
+  ],
+  "nearest_scale": 6,
+  "out_px": [
+   1560,
+   1740
+  ],
+  "note": "③④ 冰箱/绿植：互穿 + 底边贴地（6×）"
+ },
+ "z8-390-floorline-left.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   0,
+   776,
+   390,
+   940
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1560,
+   656
+  ],
+  "note": "④ 地面线左半：冰箱/绿植/桌腿/地毯底边（4×）"
+ },
+ "z9-390-floorline-right.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   390,
+   776,
+   780,
+   940
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1560,
+   656
+  ],
+  "note": "④ 地面线右半：猫窝/饮水机/桌腿底边（4×）"
+ },
+ "z10-390-catbed.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   336,
+   716,
+   560,
+   856
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   1792,
+   1120
+  ],
+  "note": "④ 猫窝：底边是否贴地 + 辨识度（8×）"
+ },
+ "z11-390-desk-lamp.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   200,
+   472,
+   340,
+   688
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   1120,
+   1728
+  ],
+  "note": "④ 台灯：灯杆底 vs 桌面（8×）"
+ },
+ "z12-390-mug-keyboard.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   464,
+   576,
+   568,
+   664
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   832,
+   704
+  ],
+  "note": "⑦ 马克杯压键盘（8×）"
+ },
+ "z13-390-fabs-badges.png": {
+  "src": "A10-main-decorated-390.png",
+  "crop_device_px": [
+   644,
+   880,
+   780,
+   1340
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   544,
+   1840
+  ],
+  "note": "② 精力/天赋双角标位置与文本完整（4×，含 DOM）"
+ },
+ "z14-390-tap-combo.png": {
+  "src": "A02-main-tap-combo-390.png",
+  "crop_device_px": [
+   220,
+   660,
+   740,
+   940
+  ],
+  "nearest_scale": 5,
+  "out_px": [
+   2600,
+   1400
+  ],
+  "note": "飘字可读性：连点合并「连点×20 +1」（4×）"
+ },
+ "z15-390-worker-head-chair.png": {
+  "src": "D01-canvas-390.png",
+  "crop_device_px": [
+   260,
+   460,
+   500,
+   660
+  ],
+  "nearest_scale": 6,
+  "out_px": [
+   1440,
+   1200
+  ],
+  "note": "人物头部 vs 按摩椅头枕/显示器（6×）"
+ },
+ "z1-375-lamp-window.png": {
+  "src": "D02-canvas-375.png",
+  "crop_device_px": [
+   392,
+   240,
+   612,
+   424
+  ],
+  "nearest_scale": 8,
+  "out_px": [
+   1760,
+   1472
+  ],
+  "note": "③ 台灯灯罩 vs 右窗帘/窗玻璃（8×，本轮仍相交 31×16px）"
+ },
+ "z2-375-worker-desk.png": {
+  "src": "D02-canvas-375.png",
+  "crop_device_px": [
+   256,
+   276,
+   472,
+   486
+  ],
+  "nearest_scale": 6,
+  "out_px": [
+   1296,
+   1260
+  ],
+  "note": "① 人物与桌沿（6×）"
+ },
+ "z3-375-floorline-left.png": {
+  "src": "D02-canvas-375.png",
+  "crop_device_px": [
+   0,
+   580,
+   376,
+   700
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1504,
+   480
+  ],
+  "note": "④ 地面线左半（4×）"
+ },
+ "z4-375-floorline-right.png": {
+  "src": "D02-canvas-375.png",
+  "crop_device_px": [
+   376,
+   580,
+   750,
+   700
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1496,
+   480
+  ],
+  "note": "④ 地面线右半 + 饮水机底边（4×）"
+ },
+ "z5-375-cooler-fabs.png": {
+  "src": "B01-main-375.png",
+  "crop_device_px": [
+   500,
+   500,
+   750,
+   860
+  ],
+  "nearest_scale": 5,
+  "out_px": [
+   1250,
+   1800
+  ],
+  "note": "④ 饮水机被 🎮/👥 FAB 压住（5×，含 DOM）"
+ },
+ "z6-375-wall-clock.png": {
+  "src": "D02-canvas-375.png",
+  "crop_device_px": [
+   456,
+   60,
+   750,
+   300
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1176,
+   960
+  ],
+  "note": "③ 矮墙只留挂钟（4×）"
+ },
+ "z1-1280-worker-desk.png": {
+  "src": "D03-canvas-1280.png",
+  "crop_device_px": [
+   720,
+   280,
+   1160,
+   580
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1760,
+   1200
+  ],
+  "note": "① 人物与桌沿（4×）"
+ },
+ "z2-1280-wall-right.png": {
+  "src": "D03-canvas-1280.png",
+  "crop_device_px": [
+   1380,
+   0,
+   1800,
+   420
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   1680,
+   1680
+  ],
+  "note": "③ 矮墙墙饰（只留挂钟）+ 右侧空墙（4×）"
+ },
+ "z3-1280-fridge-plant.png": {
+  "src": "D03-canvas-1280.png",
+  "crop_device_px": [
+   0,
+   550,
+   380,
+   800
+  ],
+  "nearest_scale": 5,
+  "out_px": [
+   1900,
+   1250
+  ],
+  "note": "③④ 冰箱/绿植（5×）"
+ },
+ "z4-1280-floorline-left.png": {
+  "src": "D03-canvas-1280.png",
+  "crop_device_px": [
+   0,
+   700,
+   900,
+   864
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   3600,
+   656
+  ],
+  "note": "④ 地面线左半（4×）"
+ },
+ "z5-1280-floorline-right.png": {
+  "src": "D03-canvas-1280.png",
+  "crop_device_px": [
+   900,
+   700,
+   1800,
+   864
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   3600,
+   656
+  ],
+  "note": "④ 地面线右半（4×）"
+ },
+ "z6-1280-cooler-fabs.png": {
+  "src": "C01-main-1280.png",
+  "crop_device_px": [
+   2000,
+   640,
+   2560,
+   1080
+  ],
+  "nearest_scale": 4,
+  "out_px": [
+   2240,
+   1760
+  ],
+  "note": "④ 饮水机与 FAB 列（4×，含 DOM）"
+ },
+ "z1-boss-choice-panel.png": {
+  "src": "A11-panel-boss-choice-390.png",
+  "crop_device_px": [
+   28,
+   800,
+   752,
+   1320
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   1448,
+   1040
+  ],
+  "note": "老板 3 选项按钮 332.8×48 + 倒计时条（2×）"
+ },
+ "z2-boss-result.png": {
+  "src": "A12-panel-boss-result-390.png",
+  "crop_device_px": [
+   28,
+   800,
+   752,
+   1320
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   1448,
+   1040
+  ],
+  "note": "老板结算台词「王总：屏幕挺干净啊。+90」（2×）"
+ },
+ "z3-welcome-panel.png": {
+  "src": "A16-panel-welcome-390.png",
+  "crop_device_px": [
+   28,
+   360,
+   752,
+   1200
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   1448,
+   1680
+  ],
+  "note": "欢迎回来面板（2×）"
+ },
+ "z4-cards-panel.png": {
+  "src": "A03-panel-cards-390.png",
+  "crop_device_px": [
+   28,
+   120,
+   752,
+   1360
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   1448,
+   2480
+  ],
+  "note": "今日摸鱼卡（2×）"
+ },
+ "z5-team-decor-all8.png": {
+  "src": "A08-panel-team-decor-all8-390.png",
+  "crop_device_px": [
+   28,
+   112,
+   752,
+   1552
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   1448,
+   2880
+  ],
+  "note": "工位家具 8/8（2×）"
+ },
+ "z6-arcade-panel.png": {
+  "src": "A05-panel-arcade-390.png",
+  "crop_device_px": [
+   28,
+   120,
+   752,
+   1360
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   1448,
+   2480
+  ],
+  "note": "摸鱼站面板（2×）"
+ },
+ "z7-journal-1280.png": {
+  "src": "C02-panel-journal-1280.png",
+  "crop_device_px": [
+   380,
+   120,
+   2180,
+   1120
+  ],
+  "nearest_scale": 2,
+  "out_px": [
+   3600,
+   2000
+  ],
+  "note": "1280 日报与图鉴（2×）"
+ }
+}

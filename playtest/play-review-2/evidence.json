@@ -1,0 +1,8897 @@
+{
+  "startedAt": "2026-12-01T08:58:46.261Z",
+  "url": "http://127.0.0.1:5173/",
+  "version": "1.0.6",
+  "shots": [
+    {
+      "file": "A01-main-newbie-390.png",
+      "kind": "scene",
+      "label": "390 新手首屏",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "A02-main-tap-combo-390.png",
+      "kind": "scene",
+      "label": "连点飘字",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "A03-panel-cards-390.png",
+      "kind": "panel",
+      "panel": "cards",
+      "label": "今日摸鱼卡",
+      "modals": {
+        "cards": true,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A04-main-after-3upgrades-390.png",
+      "kind": "scene",
+      "label": "买完 3 次升级",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "A05-panel-arcade-390.png",
+      "kind": "panel",
+      "panel": "arcade",
+      "label": "摸鱼站",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": true,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A06-panel-team-colleagues-390.png",
+      "kind": "panel",
+      "panel": "team",
+      "label": "摸鱼小队-同事",
+      "modals": {
+        "cards": false,
+        "team": true,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A07-panel-team-decor-390.png",
+      "kind": "panel",
+      "panel": "team",
+      "label": "摸鱼小队-工位",
+      "modals": {
+        "cards": false,
+        "team": true,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A08-panel-team-decor-all8-390.png",
+      "kind": "panel",
+      "panel": "team",
+      "label": "工位家具 8/8",
+      "modals": {
+        "cards": false,
+        "team": true,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A09-panel-journal-390.png",
+      "kind": "panel",
+      "panel": "journal",
+      "label": "日报与图鉴",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": true,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A10-main-decorated-390.png",
+      "kind": "scene",
+      "label": "390 装修后主画面",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "A11-panel-boss-choice-390.png",
+      "kind": "panel",
+      "panel": "boss-choice",
+      "label": "回合制老板-选项",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": true
+      }
+    },
+    {
+      "file": "A12-panel-boss-result-390.png",
+      "kind": "panel",
+      "panel": "boss-choice",
+      "label": "老板-结果",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": true
+      }
+    },
+    {
+      "file": "A13-main-after-boss-390.png",
+      "kind": "scene",
+      "label": "老板结算后主画面",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "A14-panel-boss-timeout-390.png",
+      "kind": "panel",
+      "panel": "boss-choice",
+      "label": "老板超时前",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": true
+      }
+    },
+    {
+      "file": "A15-main-after-boss-timeout-390.png",
+      "kind": "scene",
+      "label": "老板超时后主画面",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "A16-panel-welcome-390.png",
+      "kind": "panel",
+      "panel": "welcome",
+      "label": "欢迎回来",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": true,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "A17-main-after-reload-390.png",
+      "kind": "scene",
+      "label": "390 刷新后（装修保留）",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "B01-main-375.png",
+      "kind": "scene",
+      "label": "375 主画面（装修后）",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "B02-panel-arcade-375.png",
+      "kind": "panel",
+      "panel": "arcade",
+      "label": "摸鱼站-375",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": true,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "B03-main-375-after.png",
+      "kind": "scene",
+      "label": "375 操作后主画面",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "C01-main-1280.png",
+      "kind": "scene",
+      "label": "1280 主画面（装修后）",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "C02-panel-journal-1280.png",
+      "kind": "panel",
+      "panel": "journal",
+      "label": "日报与图鉴-1280",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": true,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "C03-main-1280-after.png",
+      "kind": "scene",
+      "label": "1280 操作后主画面",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      },
+      "toast": false
+    },
+    {
+      "file": "E01-online-main-390.png",
+      "kind": "scene",
+      "label": "线上主画面-390",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": false,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    },
+    {
+      "file": "E02-online-journal-390.png",
+      "kind": "panel",
+      "panel": "journal",
+      "label": "线上日报-版本",
+      "modals": {
+        "cards": false,
+        "team": false,
+        "journal": true,
+        "arcade": false,
+        "welcome": false,
+        "boss-choice": false
+      }
+    }
+  ],
+  "clicks": [
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 17
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 17
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 3
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 6
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 3
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 3
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 3
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 6
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 19
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 3
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 5
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 163.8,
+      "y": 434.6,
+      "dispatchMs": 3
+    },
+    {
+      "label": "戳屏幕",
+      "x": 195,
+      "y": 484.3,
+      "dispatchMs": 4
+    },
+    {
+      "label": "戳屏幕",
+      "x": 226.2,
+      "y": 517.4,
+      "dispatchMs": 4
+    },
+    {
+      "label": "关闭今日摸鱼卡(今天先不选)",
+      "sel": "#cards-skip",
+      "x": 195,
+      "y": 595.5,
+      "hitOk": false
+    },
+    {
+      "label": "买升级:coffee",
+      "sel": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+      "x": 78,
+      "y": 755.4,
+      "hitOk": true
+    },
+    {
+      "label": "买升级:phone",
+      "sel": "#shop-cards .shop-card[data-upgrade=\"phone\"]",
+      "x": 226,
+      "y": 747.3,
+      "hitOk": true
+    },
+    {
+      "label": "买升级:water",
+      "sel": "#shop-cards .shop-card[data-upgrade=\"water\"]",
+      "x": 374,
+      "y": 747.3,
+      "hitOk": true
+    },
+    {
+      "label": "打开摸鱼站",
+      "sel": "#btn-arcade",
+      "x": 358,
+      "y": 479,
+      "hitOk": false
+    },
+    {
+      "label": "关闭摸鱼站",
+      "sel": "#arcade-close",
+      "x": 345.4,
+      "y": 191,
+      "hitOk": false
+    },
+    {
+      "label": "打开摸鱼小队",
+      "sel": "#btn-team",
+      "x": 358,
+      "y": 531,
+      "hitOk": false
+    },
+    {
+      "label": "切到工位 tab",
+      "sel": "#tab-decor",
+      "x": 180.6,
+      "y": 318.8,
+      "hitOk": false
+    },
+    {
+      "label": "买家具:绿萝",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"plant\"]",
+      "x": 320.4,
+      "y": 694.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:护眼台灯",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"lamp\"]",
+      "x": 320.4,
+      "y": 528.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 1,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:毛绒地毯",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"rug\"]",
+      "x": 320,
+      "y": 582.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:迷你冰箱",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"fridge\"]",
+      "x": 318.9,
+      "y": 636.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:按摩椅",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"chair\"]",
+      "x": 315.1,
+      "y": 690.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:鱼缸",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"aquarium\"]",
+      "x": 311.4,
+      "y": 635.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 1,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:投影仪",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"projector\"]",
+      "x": 320.4,
+      "y": 689.6,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "label": "买家具:工位猫窝",
+      "sel": "#team-body button[data-act=\"decor\"][data-id=\"catbed\"]",
+      "x": 319.1,
+      "y": 744.1,
+      "hitOk": false,
+      "scroll": {
+        "scrolled": 18,
+        "fallback": true
+      }
+    },
+    {
+      "label": "关闭摸鱼小队",
+      "sel": "#team-close",
+      "x": 345.4,
+      "y": 89.6,
+      "hitOk": false
+    },
+    {
+      "label": "打开日报与图鉴",
+      "sel": "#btn-journal",
+      "x": 358,
+      "y": 635,
+      "hitOk": false
+    },
+    {
+      "label": "关闭日报与图鉴",
+      "sel": "#journal-close",
+      "x": 334,
+      "y": 108.5,
+      "hitOk": false
+    },
+    {
+      "label": "老板-切到工作界面",
+      "sel": "#boss-opts button[data-choice=\"switch-screen\"]",
+      "x": 195,
+      "y": 547,
+      "hitOk": false
+    },
+    {
+      "label": "继续摸鱼",
+      "sel": "#welcome-ok",
+      "x": 195,
+      "y": 499,
+      "hitOk": false
+    },
+    {
+      "label": "打开摸鱼站375",
+      "sel": "#btn-arcade",
+      "x": 343,
+      "y": 319,
+      "hitOk": false
+    },
+    {
+      "label": "关闭摸鱼站375",
+      "sel": "#arcade-close",
+      "x": 331,
+      "y": 102.5,
+      "hitOk": false
+    },
+    {
+      "label": "打开日报1280",
+      "sel": "#btn-journal",
+      "x": 1058,
+      "y": 591,
+      "hitOk": false
+    },
+    {
+      "label": "关闭日报1280",
+      "sel": "#journal-close",
+      "x": 779,
+      "y": 104.5,
+      "hitOk": false
+    },
+    {
+      "label": "线上打开日报",
+      "sel": "#btn-journal",
+      "x": 358,
+      "y": 649,
+      "hitOk": false
+    }
+  ],
+  "states": {
+    "boot": {
+      "at": 2467,
+      "state": {
+        "moyu": 0.10331999999999998,
+        "totalEarned": 0.10331999999999998,
+        "totalClicks": 0,
+        "levels": {},
+        "decor": [],
+        "energy": {
+          "date": "2026-12-01",
+          "left": 100,
+          "used": [],
+          "boosted": {
+            "idleMult": 1,
+            "patrolRewardMult": 1,
+            "clickMult": 1
+          }
+        },
+        "talentsPoints": 1,
+        "talentsUnlocked": [],
+        "prestige": 0,
+        "colleagues": [],
+        "cards": {
+          "chosenDate": "",
+          "offers": [
+            "team_bond",
+            "ac_broken",
+            "early_leave"
+          ]
+        },
+        "arcadePlayed": 0
+      }
+    },
+    "tap30": {
+      "before": 0,
+      "after": 30,
+      "moyu": 35.74994000000006
+    },
+    "cardsSkipped": {
+      "moyu": 46.00994000000025,
+      "totalEarned": 46.00994000000025,
+      "totalClicks": 38,
+      "levels": {},
+      "decor": [],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 1,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0
+    },
+    "afterGrant": {
+      "moyu": 1000000000046.0938,
+      "totalEarned": 1000000000046.0938,
+      "totalClicks": 38,
+      "levels": {},
+      "decor": [],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0
+    },
+    "after3buy": {
+      "moyu": 999999999884.2496,
+      "totalEarned": 1000000000049.2496,
+      "totalClicks": 38,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0
+    },
+    "afterDecor": {
+      "moyu": 997765256908.315,
+      "totalEarned": 1000000000073.315,
+      "totalClicks": 38,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0
+    },
+    "afterReload": {
+      "moyu": 997765269327.2036,
+      "totalEarned": 1000000012492.2036,
+      "totalClicks": 38,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0,
+      "streak": 0
+    },
+    "tap375": {
+      "moyu": 997765269358.8309,
+      "totalEarned": 1000000012523.8309,
+      "totalClicks": 43,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0,
+      "streak": 0
+    },
+    "tap1280": {
+      "moyu": 997765269391.5654,
+      "totalEarned": 1000000012556.5654,
+      "totalClicks": 48,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0,
+      "streak": 0
+    }
+  },
+  "timings": {
+    "panels": {
+      "cards": {
+        "openAt": 7274.5,
+        "closeMs": 0.5,
+        "closeAt": 7343.89999961853
+      },
+      "arcade": {
+        "openMs": 1,
+        "downAt": 3530.699999809265,
+        "openAt": 3531.699999809265,
+        "closeMs": 0.4,
+        "closeAt": 3613.5999994277954
+      },
+      "team": {
+        "openMs": 1.1,
+        "downAt": 12877.099999427795,
+        "openAt": 12878.199999809265,
+        "closeMs": 0.7,
+        "closeAt": 27810.099999427795
+      },
+      "journal": {
+        "openMs": 5.1,
+        "downAt": 6615,
+        "openAt": 6620.099999427795,
+        "closeMs": 0.3,
+        "closeAt": 6763.699999809265
+      },
+      "welcome": {
+        "closeMs": 0.7
+      }
+    }
+  },
+  "boss": {
+    "tell": "有人过来了——他一路盯着别人的屏幕走过来",
+    "options": [
+      {
+        "choice": "act-busy",
+        "label": "立刻装忙",
+        "rect": {
+          "x": 28.6,
+          "y": 465,
+          "w": 332.8,
+          "h": 48
+        }
+      },
+      {
+        "choice": "switch-screen",
+        "label": "切到工作界面",
+        "rect": {
+          "x": 28.6,
+          "y": 523,
+          "w": 332.8,
+          "h": 48
+        }
+      },
+      {
+        "choice": "keep-slacking",
+        "label": "继续摸鱼",
+        "rect": {
+          "x": 28.6,
+          "y": 581,
+          "w": 332.8,
+          "h": 48
+        }
+      }
+    ],
+    "moyuBeforeClick": 997765256911.5992,
+    "resultText": "王总：屏幕挺干净啊。 +90",
+    "picked": [
+      "switch-screen"
+    ],
+    "clickDeltaMs": 468.2,
+    "windowClickMs": 730.1,
+    "resultVisibleMs": 261.9,
+    "stateAfter": {
+      "moyu": 997765257003.6292,
+      "totalEarned": 1000000000168.6292,
+      "totalClicks": 38,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0
+    },
+    "delta": {
+      "moyu": 92.03
+    },
+    "timeoutTimerAt2350": "<i style=\"width:54.0%\"></i>",
+    "timeoutWindowMs": 4966.3,
+    "timeoutState": {
+      "moyu": 997765257019.0182,
+      "totalEarned": 1000000000184.0182,
+      "totalClicks": 38,
+      "levels": {
+        "coffee": 1,
+        "phone": 1,
+        "water": 1
+      },
+      "decor": [
+        "plant",
+        "lamp",
+        "rug",
+        "fridge",
+        "chair",
+        "aquarium",
+        "projector",
+        "catbed"
+      ],
+      "energy": {
+        "date": "2026-12-01",
+        "left": 100,
+        "used": [],
+        "boosted": {
+          "idleMult": 1,
+          "patrolRewardMult": 1,
+          "clickMult": 1
+        }
+      },
+      "talentsPoints": 7,
+      "talentsUnlocked": [],
+      "prestige": 0,
+      "colleagues": [],
+      "cards": {
+        "chosenDate": "",
+        "offers": [
+          "team_bond",
+          "ac_broken",
+          "early_leave"
+        ]
+      },
+      "arcadePlayed": 0
+    }
+  },
+  "dom": {
+    "375": {
+      "vp": {
+        "w": 375,
+        "h": 667,
+        "dpr": 2
+      },
+      "app": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 667,
+        "right": 375,
+        "bottom": 667
+      },
+      "hud": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 55.2,
+        "right": 375,
+        "bottom": 55.2
+      },
+      "shop": {
+        "x": 0,
+        "y": 509,
+        "w": 375,
+        "h": 158,
+        "right": 375,
+        "bottom": 667
+      },
+      "stage": {
+        "x": 0,
+        "y": 55.2,
+        "w": 375,
+        "h": 454,
+        "right": 375,
+        "bottom": 509.2
+      },
+      "fabs": {
+        "x": 321,
+        "y": 297,
+        "w": 44,
+        "h": 200,
+        "right": 365,
+        "bottom": 497
+      },
+      "fabList": [
+        {
+          "id": "btn-arcade",
+          "rect": {
+            "x": 321,
+            "y": 297,
+            "w": 44,
+            "h": 44,
+            "right": 365,
+            "bottom": 341
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "🎮3",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-arcade",
+            "cls": "fab"
+          },
+          "badges": [
+            {
+              "cls": "arcade-badge",
+              "text": "3",
+              "rect": {
+                "x": 351,
+                "y": 295,
+                "w": 16,
+                "h": 16,
+                "right": 367,
+                "bottom": 311
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(126, 200, 255)",
+              "overflowX": false,
+              "scrollW": 16,
+              "clientW": 16
+            }
+          ]
+        },
+        {
+          "id": "btn-team",
+          "rect": {
+            "x": 321,
+            "y": 349,
+            "w": 44,
+            "h": 44,
+            "right": 365,
+            "bottom": 393
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "👥天",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-team",
+            "cls": "fab"
+          },
+          "badges": [
+            {
+              "cls": "talent-badge",
+              "text": "天赋",
+              "rect": {
+                "x": 339,
+                "y": 347,
+                "w": 28,
+                "h": 16,
+                "right": 367,
+                "bottom": 363
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(255, 215, 110)",
+              "overflowX": false,
+              "scrollW": 28,
+              "clientW": 28
+            },
+            {
+              "cls": "energy-badge",
+              "text": "精力 100",
+              "rect": {
+                "x": 319,
+                "y": 379,
+                "w": 49.9,
+                "h": 16,
+                "right": 368.9,
+                "bottom": 395
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(139, 226, 139)",
+              "overflowX": false,
+              "scrollW": 50,
+              "clientW": 50
+            }
+          ]
+        },
+        {
+          "id": "btn-mute",
+          "rect": {
+            "x": 321,
+            "y": 401,
+            "w": 44,
+            "h": 44,
+            "right": 365,
+            "bottom": 445
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "🔊",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-mute",
+            "cls": "fab"
+          },
+          "badges": []
+        },
+        {
+          "id": "btn-journal",
+          "rect": {
+            "x": 321,
+            "y": 453,
+            "w": 44,
+            "h": 44,
+            "right": 365,
+            "bottom": 497
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "📔",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-journal",
+            "cls": "fab"
+          },
+          "badges": []
+        }
+      ],
+      "badgePairs": [
+        {
+          "a": "btn-arcade.arcade-badge",
+          "b": "btn-team.talent-badge",
+          "w": 16,
+          "h": -36,
+          "overlap": false
+        },
+        {
+          "a": "btn-arcade.arcade-badge",
+          "b": "btn-team.energy-badge",
+          "w": 16,
+          "h": -68,
+          "overlap": false
+        }
+      ],
+      "btns": {
+        "#btn-arcade": {
+          "x": 321,
+          "y": 297,
+          "w": 44,
+          "h": 44,
+          "right": 365,
+          "bottom": 341,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-team": {
+          "x": 321,
+          "y": 349,
+          "w": 44,
+          "h": 44,
+          "right": 365,
+          "bottom": 393,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-mute": {
+          "x": 321,
+          "y": 401,
+          "w": 44,
+          "h": 44,
+          "right": 365,
+          "bottom": 445,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-journal": {
+          "x": 321,
+          "y": 453,
+          "w": 44,
+          "h": 44,
+          "right": 365,
+          "bottom": 497,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "5px",
+          "fontSize": "14px"
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "16px"
+        },
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#boss-opts button": null,
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "13px"
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "13px"
+        }
+      },
+      "shopCards": [
+        {
+          "id": "coffee",
+          "rect": {
+            "x": 6,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 146,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "18"
+        },
+        {
+          "id": "phone",
+          "rect": {
+            "x": 154,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 294,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "58"
+        },
+        {
+          "id": "water",
+          "rect": {
+            "x": 302,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 442,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "115"
+        },
+        {
+          "id": "toilet",
+          "rect": {
+            "x": 450,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 590,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "600"
+        },
+        {
+          "id": "chair",
+          "rect": {
+            "x": 598,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 738,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "800"
+        },
+        {
+          "id": "group",
+          "rect": {
+            "x": 746,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 886,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "4000"
+        },
+        {
+          "id": "meeting",
+          "rect": {
+            "x": 894,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 1034,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "2.50万"
+        },
+        {
+          "id": "deep",
+          "rect": {
+            "x": 1042,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 1182,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "15.00万"
+        },
+        {
+          "id": "retire",
+          "rect": {
+            "x": 1190,
+            "y": 516,
+            "w": 140,
+            "h": 125,
+            "right": 1330,
+            "bottom": 641
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "100.00万"
+        }
+      ],
+      "onboarding": false,
+      "hudText": {
+        "moyu": "9977.65亿",
+        "rank": "宇宙尽头·终",
+        "combo": {
+          "x": 320.7,
+          "y": 44,
+          "w": 44.3,
+          "h": 22,
+          "right": 365,
+          "bottom": 66
+        },
+        "comboText": "连×4"
+      }
+    },
+    "390": {
+      "vp": {
+        "w": 390,
+        "h": 844,
+        "dpr": 2
+      },
+      "app": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844,
+        "right": 390,
+        "bottom": 844
+      },
+      "hud": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "right": 390,
+        "bottom": 75
+      },
+      "shop": {
+        "x": 0,
+        "y": 669.5,
+        "w": 390,
+        "h": 174.5,
+        "right": 390,
+        "bottom": 844
+      },
+      "stage": {
+        "x": 0,
+        "y": 75,
+        "w": 390,
+        "h": 595,
+        "right": 390,
+        "bottom": 670
+      },
+      "fabs": {
+        "x": 336,
+        "y": 457,
+        "w": 44,
+        "h": 200,
+        "right": 380,
+        "bottom": 657
+      },
+      "fabList": [
+        {
+          "id": "btn-arcade",
+          "rect": {
+            "x": 336,
+            "y": 457,
+            "w": 44,
+            "h": 44,
+            "right": 380,
+            "bottom": 501
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "🎮3",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-arcade",
+            "cls": "fab"
+          },
+          "badges": [
+            {
+              "cls": "arcade-badge",
+              "text": "3",
+              "rect": {
+                "x": 366,
+                "y": 455,
+                "w": 16,
+                "h": 16,
+                "right": 382,
+                "bottom": 471
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(126, 200, 255)",
+              "overflowX": false,
+              "scrollW": 16,
+              "clientW": 16
+            }
+          ]
+        },
+        {
+          "id": "btn-team",
+          "rect": {
+            "x": 336,
+            "y": 509,
+            "w": 44,
+            "h": 44,
+            "right": 380,
+            "bottom": 553
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "👥精",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-team",
+            "cls": "fab"
+          },
+          "badges": [
+            {
+              "cls": "energy-badge",
+              "text": "精力 100",
+              "rect": {
+                "x": 334,
+                "y": 539,
+                "w": 49.9,
+                "h": 16,
+                "right": 383.9,
+                "bottom": 555
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(139, 226, 139)",
+              "overflowX": false,
+              "scrollW": 50,
+              "clientW": 50
+            },
+            {
+              "cls": "talent-badge",
+              "text": "天赋",
+              "rect": {
+                "x": 354,
+                "y": 507,
+                "w": 28,
+                "h": 16,
+                "right": 382,
+                "bottom": 523
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(255, 215, 110)",
+              "overflowX": false,
+              "scrollW": 28,
+              "clientW": 28
+            }
+          ]
+        },
+        {
+          "id": "btn-mute",
+          "rect": {
+            "x": 336,
+            "y": 561,
+            "w": 44,
+            "h": 44,
+            "right": 380,
+            "bottom": 605
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "🔊",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-mute",
+            "cls": "fab"
+          },
+          "badges": []
+        },
+        {
+          "id": "btn-journal",
+          "rect": {
+            "x": 336,
+            "y": 613,
+            "w": 44,
+            "h": 44,
+            "right": 380,
+            "bottom": 657
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "📔",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-journal",
+            "cls": "fab"
+          },
+          "badges": []
+        }
+      ],
+      "badgePairs": [
+        {
+          "a": "btn-arcade.arcade-badge",
+          "b": "btn-team.energy-badge",
+          "w": 16,
+          "h": -68,
+          "overlap": false
+        },
+        {
+          "a": "btn-arcade.arcade-badge",
+          "b": "btn-team.talent-badge",
+          "w": 16,
+          "h": -36,
+          "overlap": false
+        }
+      ],
+      "btns": {
+        "#btn-arcade": {
+          "x": 336,
+          "y": 457,
+          "w": 44,
+          "h": 44,
+          "right": 380,
+          "bottom": 501,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-team": {
+          "x": 336,
+          "y": 509,
+          "w": 44,
+          "h": 44,
+          "right": 380,
+          "bottom": 553,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-mute": {
+          "x": 336,
+          "y": 561,
+          "w": 44,
+          "h": 44,
+          "right": 380,
+          "bottom": 605,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-journal": {
+          "x": 336,
+          "y": 613,
+          "w": 44,
+          "h": 44,
+          "right": 380,
+          "bottom": 657,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "5px",
+          "fontSize": "14px"
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "16px"
+        },
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#boss-opts button": null,
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "13px"
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "13px"
+        }
+      },
+      "shopCards": [
+        {
+          "id": "coffee",
+          "rect": {
+            "x": 8,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 148,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "18"
+        },
+        {
+          "id": "phone",
+          "rect": {
+            "x": 156,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 296,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "58"
+        },
+        {
+          "id": "water",
+          "rect": {
+            "x": 304,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 444,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "115"
+        },
+        {
+          "id": "toilet",
+          "rect": {
+            "x": 452,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 592,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "600"
+        },
+        {
+          "id": "chair",
+          "rect": {
+            "x": 600,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 740,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "800"
+        },
+        {
+          "id": "group",
+          "rect": {
+            "x": 748,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 888,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "4000"
+        },
+        {
+          "id": "meeting",
+          "rect": {
+            "x": 896,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1036,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "2.50万"
+        },
+        {
+          "id": "deep",
+          "rect": {
+            "x": 1044,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1184,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "15.00万"
+        },
+        {
+          "id": "retire",
+          "rect": {
+            "x": 1192,
+            "y": 679.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1332,
+            "bottom": 815
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "100.00万"
+        }
+      ],
+      "onboarding": false,
+      "hudText": {
+        "moyu": "9977.65亿",
+        "rank": "宇宙尽头·终",
+        "combo": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0
+        },
+        "comboText": "连×20"
+      }
+    },
+    "1280": {
+      "vp": {
+        "w": 1280,
+        "h": 800,
+        "dpr": 2
+      },
+      "app": {
+        "x": 190,
+        "y": 0,
+        "w": 900,
+        "h": 800,
+        "right": 1090,
+        "bottom": 800
+      },
+      "hud": {
+        "x": 190,
+        "y": 0,
+        "w": 900,
+        "h": 75,
+        "right": 1090,
+        "bottom": 75
+      },
+      "shop": {
+        "x": 190,
+        "y": 625.5,
+        "w": 900,
+        "h": 174.5,
+        "right": 1090,
+        "bottom": 800
+      },
+      "stage": {
+        "x": 190,
+        "y": 75,
+        "w": 900,
+        "h": 551,
+        "right": 1090,
+        "bottom": 626
+      },
+      "fabs": {
+        "x": 1036,
+        "y": 413,
+        "w": 44,
+        "h": 200,
+        "right": 1080,
+        "bottom": 613
+      },
+      "fabList": [
+        {
+          "id": "btn-arcade",
+          "rect": {
+            "x": 1036,
+            "y": 413,
+            "w": 44,
+            "h": 44,
+            "right": 1080,
+            "bottom": 457
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "🎮3",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-arcade",
+            "cls": "fab"
+          },
+          "badges": [
+            {
+              "cls": "arcade-badge",
+              "text": "3",
+              "rect": {
+                "x": 1066,
+                "y": 411,
+                "w": 16,
+                "h": 16,
+                "right": 1082,
+                "bottom": 427
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(126, 200, 255)",
+              "overflowX": false,
+              "scrollW": 16,
+              "clientW": 16
+            }
+          ]
+        },
+        {
+          "id": "btn-team",
+          "rect": {
+            "x": 1036,
+            "y": 465,
+            "w": 44,
+            "h": 44,
+            "right": 1080,
+            "bottom": 509
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "👥天",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-team",
+            "cls": "fab"
+          },
+          "badges": [
+            {
+              "cls": "talent-badge",
+              "text": "天赋",
+              "rect": {
+                "x": 1054,
+                "y": 463,
+                "w": 28,
+                "h": 16,
+                "right": 1082,
+                "bottom": 479
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(255, 215, 110)",
+              "overflowX": false,
+              "scrollW": 28,
+              "clientW": 28
+            },
+            {
+              "cls": "energy-badge",
+              "text": "精力 100",
+              "rect": {
+                "x": 1034,
+                "y": 495,
+                "w": 49.9,
+                "h": 16,
+                "right": 1083.9,
+                "bottom": 511
+              },
+              "fontSize": "10px",
+              "lineHeight": "16px",
+              "color": "rgb(16, 36, 26)",
+              "bg": "rgb(139, 226, 139)",
+              "overflowX": false,
+              "scrollW": 50,
+              "clientW": 50
+            }
+          ]
+        },
+        {
+          "id": "btn-mute",
+          "rect": {
+            "x": 1036,
+            "y": 517,
+            "w": 44,
+            "h": 44,
+            "right": 1080,
+            "bottom": 561
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "🔊",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-mute",
+            "cls": "fab"
+          },
+          "badges": []
+        },
+        {
+          "id": "btn-journal",
+          "rect": {
+            "x": 1036,
+            "y": 569,
+            "w": 44,
+            "h": 44,
+            "right": 1080,
+            "bottom": 613
+          },
+          "radius": "50%",
+          "fontSize": "20px",
+          "text": "📔",
+          "hit": {
+            "tag": "BUTTON",
+            "id": "btn-journal",
+            "cls": "fab"
+          },
+          "badges": []
+        }
+      ],
+      "badgePairs": [
+        {
+          "a": "btn-arcade.arcade-badge",
+          "b": "btn-team.talent-badge",
+          "w": 16,
+          "h": -36,
+          "overlap": false
+        },
+        {
+          "a": "btn-arcade.arcade-badge",
+          "b": "btn-team.energy-badge",
+          "w": 16,
+          "h": -68,
+          "overlap": false
+        }
+      ],
+      "btns": {
+        "#btn-arcade": {
+          "x": 1036,
+          "y": 413,
+          "w": 44,
+          "h": 44,
+          "right": 1080,
+          "bottom": 457,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-team": {
+          "x": 1036,
+          "y": 465,
+          "w": 44,
+          "h": 44,
+          "right": 1080,
+          "bottom": 509,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-mute": {
+          "x": 1036,
+          "y": 517,
+          "w": 44,
+          "h": 44,
+          "right": 1080,
+          "bottom": 561,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#btn-journal": {
+          "x": 1036,
+          "y": 569,
+          "w": 44,
+          "h": 44,
+          "right": 1080,
+          "bottom": 613,
+          "radius": "50%",
+          "fontSize": "20px"
+        },
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "5px",
+          "fontSize": "14px"
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "16px"
+        },
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "0px",
+          "fontSize": "18px"
+        },
+        "#boss-opts button": null,
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "13px"
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "right": 0,
+          "bottom": 0,
+          "radius": "4px",
+          "fontSize": "13px"
+        }
+      },
+      "shopCards": [
+        {
+          "id": "coffee",
+          "rect": {
+            "x": 198,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 338,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "18"
+        },
+        {
+          "id": "phone",
+          "rect": {
+            "x": 346,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 486,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "58"
+        },
+        {
+          "id": "water",
+          "rect": {
+            "x": 494,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 634,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "Lv.1",
+          "cost": "115"
+        },
+        {
+          "id": "toilet",
+          "rect": {
+            "x": 642,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 782,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "600"
+        },
+        {
+          "id": "chair",
+          "rect": {
+            "x": 790,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 930,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "800"
+        },
+        {
+          "id": "group",
+          "rect": {
+            "x": 938,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1078,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "4000"
+        },
+        {
+          "id": "meeting",
+          "rect": {
+            "x": 1086,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1226,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "2.50万"
+        },
+        {
+          "id": "deep",
+          "rect": {
+            "x": 1234,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1374,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "15.00万"
+        },
+        {
+          "id": "retire",
+          "rect": {
+            "x": 1382,
+            "y": 635.5,
+            "w": 140,
+            "h": 135.5,
+            "right": 1522,
+            "bottom": 771
+          },
+          "disabled": false,
+          "level": "",
+          "cost": "100.00万"
+        }
+      ],
+      "onboarding": false,
+      "hudText": {
+        "moyu": "9977.65亿",
+        "rank": "宇宙尽头·终",
+        "combo": {
+          "x": 1035.7,
+          "y": 44,
+          "w": 44.3,
+          "h": 22,
+          "right": 1080,
+          "bottom": 66
+        },
+        "comboText": "连×4"
+      }
+    },
+    "panelBoxes": {
+      "cards": {
+        "#cards-skip": {
+          "x": 33.6,
+          "y": 574.5,
+          "w": 322.8,
+          "h": 42,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(74, 74, 102)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#cards-body .card": {
+          "x": 33.6,
+          "y": 281.5,
+          "w": 322.8,
+          "h": 87,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#arcade-body .mini-card": null,
+        "#arcade-body button": null,
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-talents": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent button": null,
+        "#team-body .talent": null,
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-claim": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#stats-export": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#boss-opts button": null,
+        "#boss-timer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(38, 38, 54)",
+          "radius": "3px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card": {
+          "x": 8,
+          "y": 692.8,
+          "w": 140,
+          "h": 122.3,
+          "fontSize": "13.3333px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(61, 74, 107)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-next": {
+          "x": 19,
+          "y": 724.8,
+          "w": 118,
+          "h": 16.3,
+          "fontSize": "13px",
+          "lineHeight": "16.25px",
+          "color": "rgb(184, 224, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-cost": {
+          "x": 19,
+          "y": 768,
+          "w": 118,
+          "h": 21,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#hud-moyu": {
+          "x": 12,
+          "y": 7,
+          "w": 67.9,
+          "h": 35,
+          "fontSize": "30px",
+          "lineHeight": "33px",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        ".hud-sub": {
+          "x": 12,
+          "y": 45,
+          "w": 366,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#quest": {
+          "x": 12,
+          "y": 75,
+          "w": 366,
+          "h": 46,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(47, 61, 52)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#dom-toast": {
+          "x": 97.5,
+          "y": 142,
+          "w": 195,
+          "h": 60.6,
+          "fontSize": "14px",
+          "lineHeight": "20.3px",
+          "color": "rgb(255, 248, 225)",
+          "bg": "rgba(24, 24, 38, 0.94)",
+          "radius": "8px",
+          "overflowX": false
+        }
+      },
+      "arcade": {
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(74, 74, 102)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#cards-body .card": null,
+        "#arcade-close": {
+          "x": 309,
+          "y": 80.5,
+          "w": 44,
+          "h": 44,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#arcade-body .mini-card": null,
+        "#arcade-body button": {
+          "x": 45,
+          "y": 227,
+          "w": 285,
+          "h": 44,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-talents": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent button": null,
+        "#team-body .talent": null,
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-claim": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#stats-export": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#boss-opts button": null,
+        "#boss-timer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(38, 38, 54)",
+          "radius": "3px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card": {
+          "x": 6,
+          "y": 516,
+          "w": 140,
+          "h": 125,
+          "fontSize": "13.3333px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(61, 74, 107)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-next": {
+          "x": 15,
+          "y": 545,
+          "w": 122,
+          "h": 12.5,
+          "fontSize": "10px",
+          "lineHeight": "12.5px",
+          "color": "rgb(184, 224, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-cost": {
+          "x": 15,
+          "y": 594,
+          "w": 122,
+          "h": 21,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#hud-moyu": {
+          "x": 10,
+          "y": 3,
+          "w": 109.3,
+          "h": 26,
+          "fontSize": "22px",
+          "lineHeight": "24.2px",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        ".hud-sub": {
+          "x": 10,
+          "y": 32.2,
+          "w": 355,
+          "h": 17,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#quest": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(47, 61, 52)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#dom-toast": {
+          "x": 171.5,
+          "y": 142,
+          "w": 32,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "20.3px",
+          "color": "rgb(255, 248, 225)",
+          "bg": "rgba(24, 24, 38, 0.94)",
+          "radius": "8px",
+          "overflowX": false
+        }
+      },
+      "team": {
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(74, 74, 102)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#cards-body .card": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#arcade-body .mini-card": null,
+        "#arcade-body button": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#team-close": {
+          "x": 323.4,
+          "y": 254.3,
+          "w": 44,
+          "h": 44,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#tab-colleagues": {
+          "x": 33.6,
+          "y": 296.8,
+          "w": 54,
+          "h": 44,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-talents": {
+          "x": 93.6,
+          "y": 296.8,
+          "w": 54,
+          "h": 44,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-decor": {
+          "x": 153.6,
+          "y": 296.8,
+          "w": 54,
+          "h": 44,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent button": null,
+        "#team-body .talent": null,
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-claim": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#stats-export": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#boss-opts button": null,
+        "#boss-timer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(38, 38, 54)",
+          "radius": "3px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card": {
+          "x": 8,
+          "y": 679.5,
+          "w": 140,
+          "h": 135.5,
+          "fontSize": "13.3333px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(61, 74, 107)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-next": {
+          "x": 19,
+          "y": 711.5,
+          "w": 118,
+          "h": 32.5,
+          "fontSize": "13px",
+          "lineHeight": "16.25px",
+          "color": "rgb(184, 224, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-cost": {
+          "x": 19,
+          "y": 768,
+          "w": 118,
+          "h": 21,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#hud-moyu": {
+          "x": 12,
+          "y": 7,
+          "w": 175.1,
+          "h": 35,
+          "fontSize": "30px",
+          "lineHeight": "33px",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        ".hud-sub": {
+          "x": 12,
+          "y": 45,
+          "w": 366,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#quest": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(47, 61, 52)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#dom-toast": {
+          "x": 127.9,
+          "y": 142,
+          "w": 134.3,
+          "h": 40.3,
+          "fontSize": "14px",
+          "lineHeight": "20.3px",
+          "color": "rgb(255, 248, 225)",
+          "bg": "rgba(24, 24, 38, 0.94)",
+          "radius": "8px",
+          "overflowX": false
+        }
+      },
+      "journal": {
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(74, 74, 102)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#cards-body .card": null,
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#arcade-body .mini-card": null,
+        "#arcade-body button": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-talents": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent button": null,
+        "#team-body .talent": null,
+        "#journal-close": {
+          "x": 757,
+          "y": 82.5,
+          "w": 44,
+          "h": 44,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-claim": {
+          "x": 490,
+          "y": 295,
+          "w": 300,
+          "h": 47,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(85, 85, 122)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#stats-export": {
+          "x": 490,
+          "y": 754,
+          "w": 300,
+          "h": 37,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#boss-opts button": null,
+        "#boss-timer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(38, 38, 54)",
+          "radius": "3px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card": {
+          "x": 198,
+          "y": 635.5,
+          "w": 140,
+          "h": 135.5,
+          "fontSize": "13.3333px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(61, 74, 107)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-next": {
+          "x": 209,
+          "y": 667.5,
+          "w": 118,
+          "h": 32.5,
+          "fontSize": "13px",
+          "lineHeight": "16.25px",
+          "color": "rgb(184, 224, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-cost": {
+          "x": 209,
+          "y": 724,
+          "w": 118,
+          "h": 21,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#hud-moyu": {
+          "x": 202,
+          "y": 7,
+          "w": 150.1,
+          "h": 35,
+          "fontSize": "30px",
+          "lineHeight": "33px",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        ".hud-sub": {
+          "x": 202,
+          "y": 45,
+          "w": 876,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#quest": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(47, 61, 52)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#dom-toast": {
+          "x": 624,
+          "y": 142,
+          "w": 32,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "20.3px",
+          "color": "rgb(255, 248, 225)",
+          "bg": "rgba(24, 24, 38, 0.94)",
+          "radius": "8px",
+          "overflowX": false
+        }
+      },
+      "boss-choice": {
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(74, 74, 102)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#cards-body .card": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#arcade-body .mini-card": null,
+        "#arcade-body button": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-talents": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent button": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(255, 215, 110)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-claim": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#stats-export": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#welcome-ok": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#boss-opts button": {
+          "x": 28.6,
+          "y": 465,
+          "w": 332.8,
+          "h": 48,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(255, 215, 110)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#boss-timer": {
+          "x": 28.6,
+          "y": 635,
+          "w": 332.8,
+          "h": 5,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(38, 38, 54)",
+          "radius": "3px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card": {
+          "x": 8,
+          "y": 679.5,
+          "w": 140,
+          "h": 135.5,
+          "fontSize": "13.3333px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(61, 74, 107)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-next": {
+          "x": 19,
+          "y": 711.5,
+          "w": 118,
+          "h": 32.5,
+          "fontSize": "13px",
+          "lineHeight": "16.25px",
+          "color": "rgb(184, 224, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-cost": {
+          "x": 19,
+          "y": 768,
+          "w": 118,
+          "h": 21,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#hud-moyu": {
+          "x": 12,
+          "y": 7,
+          "w": 150.1,
+          "h": 35,
+          "fontSize": "30px",
+          "lineHeight": "33px",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        ".hud-sub": {
+          "x": 12,
+          "y": 45,
+          "w": 366,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#quest": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(47, 61, 52)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#dom-toast": {
+          "x": 105.1,
+          "y": 142,
+          "w": 179.8,
+          "h": 40.3,
+          "fontSize": "14px",
+          "lineHeight": "20.3px",
+          "color": "rgb(255, 248, 225)",
+          "bg": "rgba(24, 24, 38, 0.94)",
+          "radius": "8px",
+          "overflowX": false
+        }
+      },
+      "welcome": {
+        "#cards-skip": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(232, 226, 208)",
+          "bg": "rgb(74, 74, 102)",
+          "radius": "5px",
+          "overflowX": false
+        },
+        "#cards-body .card": null,
+        "#arcade-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#arcade-body .mini-card": null,
+        "#arcade-body button": null,
+        "#team-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#tab-colleagues": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-talents": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#tab-decor": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "13px",
+          "lineHeight": "normal",
+          "color": "rgb(184, 179, 156)",
+          "bg": "rgb(58, 58, 82)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#team-body .talent button": null,
+        "#team-body .talent": null,
+        "#journal-close": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "18px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#journal-claim": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#stats-export": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(126, 200, 255)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#welcome-ok": {
+          "x": 59,
+          "y": 475,
+          "w": 272,
+          "h": 48,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(16, 36, 26)",
+          "bg": "rgb(139, 226, 139)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#boss-opts button": null,
+        "#boss-timer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(38, 38, 54)",
+          "radius": "3px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card": {
+          "x": 6.8,
+          "y": 678.3,
+          "w": 142.5,
+          "h": 137.9,
+          "fontSize": "13.3333px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(61, 74, 107)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-next": {
+          "x": 17.9,
+          "y": 710.9,
+          "w": 120.1,
+          "h": 33.1,
+          "fontSize": "13px",
+          "lineHeight": "16.25px",
+          "color": "rgb(184, 224, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#shop-cards .shop-card .shop-cost": {
+          "x": 17.9,
+          "y": 768.4,
+          "w": 120.1,
+          "h": 21.4,
+          "fontSize": "15px",
+          "lineHeight": "normal",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#hud-moyu": {
+          "x": 12,
+          "y": 7,
+          "w": 150.1,
+          "h": 35,
+          "fontSize": "30px",
+          "lineHeight": "33px",
+          "color": "rgb(255, 215, 110)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        ".hud-sub": {
+          "x": 12,
+          "y": 45,
+          "w": 366,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "color": "rgb(168, 164, 147)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "overflowX": false
+        },
+        "#quest": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(244, 241, 232)",
+          "bg": "rgb(47, 61, 52)",
+          "radius": "4px",
+          "overflowX": false
+        },
+        "#dom-toast": {
+          "x": 179,
+          "y": 142,
+          "w": 32,
+          "h": 20,
+          "fontSize": "14px",
+          "lineHeight": "20.3px",
+          "color": "rgb(255, 248, 225)",
+          "bg": "rgba(24, 24, 38, 0.94)",
+          "radius": "8px",
+          "overflowX": false
+        }
+      }
+    }
+  },
+  "geometry": {
+    "375": {
+      "canvasW": 375,
+      "canvasH": 454,
+      "wallH": 318,
+      "groundY": 318,
+      "floorH": 136,
+      "deskTop": {
+        "color": "#8a6a4a",
+        "x": 106,
+        "y": 222,
+        "w": 163,
+        "h": 12,
+        "a": 1
+      },
+      "deskEdge": {
+        "color": "#4a3021",
+        "x": 106,
+        "y": 234,
+        "w": 163,
+        "h": 3,
+        "a": 1
+      },
+      "rects": [
+        {
+          "color": "#454c6e",
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 318,
+          "a": 1
+        },
+        {
+          "color": "#ffffff",
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 318,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 96,
+          "y": 0,
+          "w": 48,
+          "h": 318,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 192,
+          "y": 0,
+          "w": 48,
+          "h": 318,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 288,
+          "y": 0,
+          "w": 48,
+          "h": 318,
+          "a": 0.05
+        },
+        {
+          "color": "#3f4665",
+          "x": 0,
+          "y": 155,
+          "w": 375,
+          "h": 163,
+          "a": 1
+        },
+        {
+          "color": "#586084",
+          "x": 0,
+          "y": 155,
+          "w": 375,
+          "h": 12,
+          "a": 1
+        },
+        {
+          "color": "#2e334d",
+          "x": 0,
+          "y": 294,
+          "w": 375,
+          "h": 24,
+          "a": 1
+        },
+        {
+          "color": "#6a584a",
+          "x": 0,
+          "y": 318,
+          "w": 375,
+          "h": 136,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 318,
+          "w": 375,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 0,
+          "y": 318,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 96,
+          "y": 318,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 192,
+          "y": 318,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 288,
+          "y": 318,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 366,
+          "w": 375,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -14,
+          "y": 366,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 82,
+          "y": 366,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 178,
+          "y": 366,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 274,
+          "y": 366,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 370,
+          "y": 366,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 414,
+          "w": 375,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -29,
+          "y": 414,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 67,
+          "y": 414,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 163,
+          "y": 414,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 259,
+          "y": 414,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 355,
+          "y": 414,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 462,
+          "w": 375,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -43,
+          "y": 462,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 53,
+          "y": 462,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 149,
+          "y": 462,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 245,
+          "y": 462,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 341,
+          "y": 462,
+          "w": 48,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 55,
+          "y": 55,
+          "w": 187,
+          "h": 135,
+          "a": 1
+        },
+        {
+          "color": "#5fa9d6",
+          "x": 72,
+          "y": 72,
+          "w": 154,
+          "h": 101,
+          "a": 1
+        },
+        {
+          "color": "#8ec4e8",
+          "x": 72,
+          "y": 72,
+          "w": 154,
+          "h": 42,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 91,
+          "y": 96,
+          "w": 53,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 108,
+          "y": 87,
+          "w": 34,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#dff2ff",
+          "x": 178,
+          "y": 137,
+          "w": 45,
+          "h": 14,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 144,
+          "y": 72,
+          "w": 10,
+          "h": 101,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 72,
+          "y": 118,
+          "w": 154,
+          "h": 9,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 36,
+          "y": 48,
+          "w": 34,
+          "h": 144,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 228,
+          "y": 48,
+          "w": 34,
+          "h": 144,
+          "a": 1
+        },
+        {
+          "color": "#8a5f4a",
+          "x": 77,
+          "y": 344,
+          "w": 221,
+          "h": 77,
+          "a": 0.82
+        },
+        {
+          "color": "#a97556",
+          "x": 94,
+          "y": 351,
+          "w": 187,
+          "h": 63,
+          "a": 0.82
+        },
+        {
+          "color": "#c08a63",
+          "x": 106,
+          "y": 361,
+          "w": 163,
+          "h": 8,
+          "a": 0.82
+        },
+        {
+          "color": "#262b42",
+          "x": 184,
+          "y": 0,
+          "w": 7,
+          "h": 48,
+          "a": 1
+        },
+        {
+          "color": "#4b5271",
+          "x": 144,
+          "y": 48,
+          "w": 87,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#8a8f9c",
+          "x": 243,
+          "y": 167,
+          "w": 8,
+          "h": 57,
+          "a": 1
+        },
+        {
+          "color": "#ffd76e",
+          "x": 231,
+          "y": 152,
+          "w": 34,
+          "h": 16,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 12,
+          "y": 313,
+          "w": 49,
+          "h": 12,
+          "a": 0.26
+        },
+        {
+          "color": "#262b42",
+          "x": 8,
+          "y": 217,
+          "w": 51,
+          "h": 103,
+          "a": 1
+        },
+        {
+          "color": "#d8e3ea",
+          "x": 11,
+          "y": 219,
+          "w": 45,
+          "h": 99,
+          "a": 1
+        },
+        {
+          "color": "#9fb0bb",
+          "x": 11,
+          "y": 260,
+          "w": 45,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 48,
+          "y": 234,
+          "w": 5,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 48,
+          "y": 270,
+          "w": 5,
+          "h": 21,
+          "a": 1
+        },
+        {
+          "color": "#4a3b52",
+          "x": 140,
+          "y": 138,
+          "w": 96,
+          "h": 84,
+          "a": 1
+        },
+        {
+          "color": "#5d4a66",
+          "x": 140,
+          "y": 150,
+          "w": 10,
+          "h": 72,
+          "a": 1
+        },
+        {
+          "color": "#6b5680",
+          "x": 225,
+          "y": 150,
+          "w": 11,
+          "h": 72,
+          "a": 1
+        },
+        {
+          "color": "#6b5680",
+          "x": 152,
+          "y": 127,
+          "w": 72,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#7d6a94",
+          "x": 154,
+          "y": 130,
+          "w": 67,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 178,
+          "y": 325,
+          "w": 73,
+          "h": 11,
+          "a": 0.24
+        },
+        {
+          "color": "#262b42",
+          "x": 178,
+          "y": 278,
+          "w": 72,
+          "h": 38,
+          "a": 1
+        },
+        {
+          "color": "#a4643f",
+          "x": 180,
+          "y": 297,
+          "w": 68,
+          "h": 19,
+          "a": 1
+        },
+        {
+          "color": "#c47a4f",
+          "x": 183,
+          "y": 280,
+          "w": 62,
+          "h": 22,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 195,
+          "y": 283,
+          "w": 36,
+          "h": 16,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 221,
+          "y": 279,
+          "w": 16,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#3a3020",
+          "x": 224,
+          "y": 283,
+          "w": 4,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 183,
+          "y": 287,
+          "w": 17,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 65,
+          "y": 314,
+          "w": 41,
+          "h": 10,
+          "a": 0.24
+        },
+        {
+          "color": "#262b42",
+          "x": 65,
+          "y": 287,
+          "w": 41,
+          "h": 33,
+          "a": 1
+        },
+        {
+          "color": "#a4643f",
+          "x": 67,
+          "y": 289,
+          "w": 36,
+          "h": 29,
+          "a": 1
+        },
+        {
+          "color": "#8a4f2f",
+          "x": 64,
+          "y": 284,
+          "w": 42,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 72,
+          "y": 291,
+          "w": 26,
+          "h": 4,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 279,
+          "y": 312,
+          "w": 65,
+          "h": 13,
+          "a": 0.28
+        },
+        {
+          "color": "#262b42",
+          "x": 111,
+          "y": 320,
+          "w": 153,
+          "h": 17,
+          "a": 0.22
+        },
+        {
+          "color": "#262b42",
+          "x": 103,
+          "y": 219,
+          "w": 169,
+          "h": 18,
+          "a": 1
+        },
+        {
+          "color": "#8a6a4a",
+          "x": 106,
+          "y": 222,
+          "w": 163,
+          "h": 12,
+          "a": 1
+        },
+        {
+          "color": "#a5825c",
+          "x": 106,
+          "y": 222,
+          "w": 163,
+          "h": 4,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 106,
+          "y": 234,
+          "w": 163,
+          "h": 3,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 116,
+          "y": 237,
+          "w": 11,
+          "h": 102,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 248,
+          "y": 237,
+          "w": 11,
+          "h": 102,
+          "a": 1
+        },
+        {
+          "color": "#5d4630",
+          "x": 116,
+          "y": 323,
+          "w": 144,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#ddd6c6",
+          "x": 239,
+          "y": 201,
+          "w": 18,
+          "h": 21,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 243,
+          "y": 206,
+          "w": 9,
+          "h": 9,
+          "a": 1
+        },
+        {
+          "color": "#cfd6e6",
+          "x": 116,
+          "y": 209,
+          "w": 30,
+          "h": 13,
+          "a": 1
+        },
+        {
+          "color": "#e8eefc",
+          "x": 119,
+          "y": 204,
+          "w": 24,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 240,
+          "y": 232,
+          "w": 17,
+          "h": 3,
+          "a": 0.2
+        },
+        {
+          "color": "#4a3021",
+          "x": 117,
+          "y": 231,
+          "w": 29,
+          "h": 3,
+          "a": 0.2
+        }
+      ],
+      "images": [
+        {
+          "name": "watercooler.png",
+          "x": 272,
+          "y": 238,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "name": "worker-1.png",
+          "x": 140,
+          "y": 149,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "name": "computer.png",
+          "x": 197,
+          "y": 164,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "arcs": [
+        {
+          "x": 283.8,
+          "y": 96,
+          "r": 21.6,
+          "fill": "#e8e2d0",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 283.8,
+          "y": 96,
+          "r": 21.6,
+          "fill": "#e8e2d0",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 85.44,
+          "y": 269.8,
+          "r": 10.08,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 75.36,
+          "y": 259.24,
+          "r": 9.12,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 95.52,
+          "y": 259.24,
+          "r": 9.12,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 80.64,
+          "y": 248.68,
+          "r": 8.64,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 91.68,
+          "y": 249.64,
+          "r": 8.64,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 85.92,
+          "y": 239.56,
+          "r": 7.68,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        }
+      ],
+      "texts": [],
+      "worker": {
+        "name": "worker-1.png",
+        "x": 140,
+        "y": 149,
+        "w": 80,
+        "h": 80
+      },
+      "pc": {
+        "name": "computer.png",
+        "x": 197,
+        "y": 164,
+        "w": 64,
+        "h": 64
+      },
+      "cooler": {
+        "name": "watercooler.png",
+        "x": 272,
+        "y": 238,
+        "w": 80,
+        "h": 80
+      },
+      "canvasRect": {
+        "x": 0,
+        "y": 55.1875,
+        "w": 375,
+        "h": 454,
+        "cx": 187.5,
+        "cy": 282.1875
+      }
+    },
+    "390": {
+      "canvasW": 390,
+      "canvasH": 595,
+      "wallH": 417,
+      "groundY": 417,
+      "floorH": 178,
+      "deskTop": {
+        "color": "#8a6a4a",
+        "x": 113,
+        "y": 321,
+        "w": 164,
+        "h": 12,
+        "a": 1
+      },
+      "deskOutline": {
+        "color": "#262b42",
+        "x": 111,
+        "y": 318,
+        "w": 168,
+        "h": 18,
+        "a": 1
+      },
+      "deskEdge": {
+        "color": "#4a3021",
+        "x": 113,
+        "y": 333,
+        "w": 164,
+        "h": 3,
+        "a": 1
+      },
+      "rects": [
+        {
+          "color": "#454c6e",
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 417,
+          "a": 1
+        },
+        {
+          "color": "#ffffff",
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 96,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 192,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 288,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 384,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#3f4665",
+          "x": 0,
+          "y": 253,
+          "w": 390,
+          "h": 164,
+          "a": 1
+        },
+        {
+          "color": "#586084",
+          "x": 0,
+          "y": 253,
+          "w": 390,
+          "h": 12,
+          "a": 1
+        },
+        {
+          "color": "#2e334d",
+          "x": 0,
+          "y": 393,
+          "w": 390,
+          "h": 24,
+          "a": 1
+        },
+        {
+          "color": "#6a584a",
+          "x": 0,
+          "y": 417,
+          "w": 390,
+          "h": 178,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 417,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 0,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 96,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 192,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 288,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 384,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 465,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -14,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 82,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 178,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 274,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 370,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 513,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -29,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 67,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 163,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 259,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 355,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 561,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -43,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 53,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 149,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 245,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 341,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 609,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -58,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 38,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 134,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 230,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 326,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 55,
+          "y": 55,
+          "w": 187,
+          "h": 135,
+          "a": 1
+        },
+        {
+          "color": "#5fa9d6",
+          "x": 72,
+          "y": 72,
+          "w": 154,
+          "h": 101,
+          "a": 1
+        },
+        {
+          "color": "#8ec4e8",
+          "x": 72,
+          "y": 72,
+          "w": 154,
+          "h": 42,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 91,
+          "y": 96,
+          "w": 53,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 108,
+          "y": 87,
+          "w": 34,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#dff2ff",
+          "x": 178,
+          "y": 137,
+          "w": 45,
+          "h": 14,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 144,
+          "y": 72,
+          "w": 10,
+          "h": 101,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 72,
+          "y": 118,
+          "w": 154,
+          "h": 9,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 36,
+          "y": 48,
+          "w": 34,
+          "h": 144,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 228,
+          "y": 48,
+          "w": 34,
+          "h": 144,
+          "a": 1
+        },
+        {
+          "color": "#8a5f4a",
+          "x": 85,
+          "y": 443,
+          "w": 220,
+          "h": 77,
+          "a": 0.82
+        },
+        {
+          "color": "#a97556",
+          "x": 101,
+          "y": 450,
+          "w": 188,
+          "h": 63,
+          "a": 0.82
+        },
+        {
+          "color": "#c08a63",
+          "x": 113,
+          "y": 460,
+          "w": 164,
+          "h": 7,
+          "a": 0.82
+        },
+        {
+          "color": "#262b42",
+          "x": 200,
+          "y": 202,
+          "w": 111,
+          "h": 73,
+          "a": 1
+        },
+        {
+          "color": "#5f4529",
+          "x": 203,
+          "y": 205,
+          "w": 105,
+          "h": 68,
+          "a": 1
+        },
+        {
+          "color": "#b8a982",
+          "x": 208,
+          "y": 210,
+          "w": 96,
+          "h": 58,
+          "a": 1
+        },
+        {
+          "color": "#c05a4a",
+          "x": 215,
+          "y": 219,
+          "w": 36,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#8a7a58",
+          "x": 215,
+          "y": 234,
+          "w": 62,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#8a7a58",
+          "x": 215,
+          "y": 244,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#f3e27a",
+          "x": 277,
+          "y": 220,
+          "w": 36,
+          "h": 26,
+          "a": 1
+        },
+        {
+          "color": "#9fe0a0",
+          "x": 281,
+          "y": 246,
+          "w": 19,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 192,
+          "y": 0,
+          "w": 6,
+          "h": 48,
+          "a": 1
+        },
+        {
+          "color": "#4b5271",
+          "x": 152,
+          "y": 48,
+          "w": 86,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#8a8f9c",
+          "x": 125,
+          "y": 265,
+          "w": 9,
+          "h": 58,
+          "a": 1
+        },
+        {
+          "color": "#ffd76e",
+          "x": 113,
+          "y": 251,
+          "w": 35,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 12,
+          "y": 412,
+          "w": 49,
+          "h": 12,
+          "a": 0.26
+        },
+        {
+          "color": "#262b42",
+          "x": 8,
+          "y": 316,
+          "w": 51,
+          "h": 103,
+          "a": 1
+        },
+        {
+          "color": "#d8e3ea",
+          "x": 11,
+          "y": 318,
+          "w": 45,
+          "h": 99,
+          "a": 1
+        },
+        {
+          "color": "#9fb0bb",
+          "x": 11,
+          "y": 359,
+          "w": 45,
+          "h": 4,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 48,
+          "y": 333,
+          "w": 5,
+          "h": 16,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 48,
+          "y": 369,
+          "w": 5,
+          "h": 21,
+          "a": 1
+        },
+        {
+          "color": "#4a3b52",
+          "x": 147,
+          "y": 237,
+          "w": 96,
+          "h": 84,
+          "a": 1
+        },
+        {
+          "color": "#5d4a66",
+          "x": 147,
+          "y": 249,
+          "w": 11,
+          "h": 72,
+          "a": 1
+        },
+        {
+          "color": "#6b5680",
+          "x": 232,
+          "y": 249,
+          "w": 11,
+          "h": 72,
+          "a": 1
+        },
+        {
+          "color": "#6b5680",
+          "x": 159,
+          "y": 226,
+          "w": 72,
+          "h": 14,
+          "a": 1
+        },
+        {
+          "color": "#7d6a94",
+          "x": 161,
+          "y": 229,
+          "w": 68,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 302,
+          "y": 132,
+          "w": 80,
+          "h": 65,
+          "a": 1
+        },
+        {
+          "color": "#3f6f8a",
+          "x": 306,
+          "y": 139,
+          "w": 77,
+          "h": 58,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 303,
+          "y": 134,
+          "w": 83,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#6b7880",
+          "x": 303,
+          "y": 195,
+          "w": 83,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#ffd76e",
+          "x": 326,
+          "y": 156,
+          "w": 14,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#ff9e9e",
+          "x": 346,
+          "y": 173,
+          "w": 13,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 318,
+          "y": 12,
+          "w": 18,
+          "h": 43,
+          "a": 1
+        },
+        {
+          "color": "#55596b",
+          "x": 320,
+          "y": 12,
+          "w": 14,
+          "h": 43,
+          "a": 1
+        },
+        {
+          "color": "#6f7488",
+          "x": 293,
+          "y": 50,
+          "w": 58,
+          "h": 24,
+          "a": 1
+        },
+        {
+          "color": "#9fe0ff",
+          "x": 349,
+          "y": 56,
+          "w": 12,
+          "h": 13,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 185,
+          "y": 424,
+          "w": 73,
+          "h": 11,
+          "a": 0.24
+        },
+        {
+          "color": "#262b42",
+          "x": 185,
+          "y": 377,
+          "w": 72,
+          "h": 38,
+          "a": 1
+        },
+        {
+          "color": "#a4643f",
+          "x": 188,
+          "y": 396,
+          "w": 67,
+          "h": 19,
+          "a": 1
+        },
+        {
+          "color": "#c47a4f",
+          "x": 190,
+          "y": 379,
+          "w": 63,
+          "h": 22,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 202,
+          "y": 382,
+          "w": 36,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 229,
+          "y": 378,
+          "w": 16,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#3a3020",
+          "x": 232,
+          "y": 382,
+          "w": 3,
+          "h": 4,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 191,
+          "y": 385,
+          "w": 16,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 65,
+          "y": 413,
+          "w": 41,
+          "h": 9,
+          "a": 0.24
+        },
+        {
+          "color": "#262b42",
+          "x": 65,
+          "y": 385,
+          "w": 41,
+          "h": 34,
+          "a": 1
+        },
+        {
+          "color": "#a4643f",
+          "x": 67,
+          "y": 388,
+          "w": 36,
+          "h": 29,
+          "a": 1
+        },
+        {
+          "color": "#8a4f2f",
+          "x": 64,
+          "y": 383,
+          "w": 42,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 72,
+          "y": 390,
+          "w": 26,
+          "h": 4,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 294,
+          "y": 411,
+          "w": 65,
+          "h": 13,
+          "a": 0.28
+        },
+        {
+          "color": "#262b42",
+          "x": 118,
+          "y": 419,
+          "w": 154,
+          "h": 17,
+          "a": 0.22
+        },
+        {
+          "color": "#262b42",
+          "x": 111,
+          "y": 318,
+          "w": 168,
+          "h": 18,
+          "a": 1
+        },
+        {
+          "color": "#8a6a4a",
+          "x": 113,
+          "y": 321,
+          "w": 164,
+          "h": 12,
+          "a": 1
+        },
+        {
+          "color": "#a5825c",
+          "x": 113,
+          "y": 321,
+          "w": 164,
+          "h": 3,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 113,
+          "y": 333,
+          "w": 164,
+          "h": 3,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 123,
+          "y": 336,
+          "w": 12,
+          "h": 102,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 255,
+          "y": 336,
+          "w": 12,
+          "h": 102,
+          "a": 1
+        },
+        {
+          "color": "#5d4630",
+          "x": 123,
+          "y": 421,
+          "w": 144,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#ddd6c6",
+          "x": 247,
+          "y": 299,
+          "w": 17,
+          "h": 22,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 251,
+          "y": 305,
+          "w": 8,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#cfd6e6",
+          "x": 124,
+          "y": 308,
+          "w": 30,
+          "h": 13,
+          "a": 1
+        },
+        {
+          "color": "#e8eefc",
+          "x": 127,
+          "y": 302,
+          "w": 24,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 248,
+          "y": 331,
+          "w": 16,
+          "h": 3,
+          "a": 0.2
+        },
+        {
+          "color": "#4a3021",
+          "x": 125,
+          "y": 330,
+          "w": 29,
+          "h": 3,
+          "a": 0.2
+        }
+      ],
+      "images": [
+        {
+          "name": "watercooler.png",
+          "x": 287,
+          "y": 337,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "name": "worker-1.png",
+          "x": 148,
+          "y": 248,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "name": "computer.png",
+          "x": 205,
+          "y": 263,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "arcs": [
+        {
+          "x": 298.8,
+          "y": 96,
+          "r": 21.6,
+          "fill": "#e8e2d0",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 298.8,
+          "y": 96,
+          "r": 21.6,
+          "fill": "#e8e2d0",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 85.44,
+          "y": 368.5,
+          "r": 10.08,
+          "fill": "#4f8f53",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 75.36,
+          "y": 357.94,
+          "r": 9.12,
+          "fill": "#4f8f53",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 95.52,
+          "y": 357.94,
+          "r": 9.12,
+          "fill": "#4f8f53",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 80.64,
+          "y": 347.38,
+          "r": 8.64,
+          "fill": "#4f8f53",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 91.68,
+          "y": 348.34,
+          "r": 8.64,
+          "fill": "#4f8f53",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 85.92,
+          "y": 338.26,
+          "r": 7.68,
+          "fill": "#4f8f53",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        }
+      ],
+      "texts": [
+        {
+          "text": "顶层 ·",
+          "x": 281,
+          "y": 225,
+          "color": "#3a3020",
+          "font": "bold 8px system-ui"
+        }
+      ],
+      "worker": {
+        "name": "worker-1.png",
+        "x": 148,
+        "y": 248,
+        "w": 80,
+        "h": 80
+      },
+      "pc": {
+        "name": "computer.png",
+        "x": 205,
+        "y": 263,
+        "w": 64,
+        "h": 64
+      },
+      "cooler": {
+        "name": "watercooler.png",
+        "x": 287,
+        "y": 337,
+        "w": 80,
+        "h": 80
+      },
+      "canvasRect": {
+        "x": 0,
+        "y": 75,
+        "w": 390,
+        "h": 595,
+        "cx": 195,
+        "cy": 372.5
+      }
+    },
+    "1280": {
+      "canvasW": 900,
+      "canvasH": 551,
+      "wallH": 386,
+      "groundY": 386,
+      "floorH": 165,
+      "deskTop": {
+        "color": "#8a6a4a",
+        "x": 341,
+        "y": 258,
+        "w": 218,
+        "h": 16,
+        "a": 1
+      },
+      "deskEdge": {
+        "color": "#4a3021",
+        "x": 341,
+        "y": 274,
+        "w": 218,
+        "h": 4,
+        "a": 1
+      },
+      "rects": [
+        {
+          "color": "#454c6e",
+          "x": 0,
+          "y": 0,
+          "w": 900,
+          "h": 386,
+          "a": 1
+        },
+        {
+          "color": "#ffffff",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 384,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 512,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 640,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 768,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 896,
+          "y": 0,
+          "w": 64,
+          "h": 386,
+          "a": 0.05
+        },
+        {
+          "color": "#3f4665",
+          "x": 0,
+          "y": 168,
+          "w": 900,
+          "h": 218,
+          "a": 1
+        },
+        {
+          "color": "#586084",
+          "x": 0,
+          "y": 168,
+          "w": 900,
+          "h": 16,
+          "a": 1
+        },
+        {
+          "color": "#2e334d",
+          "x": 0,
+          "y": 354,
+          "w": 900,
+          "h": 32,
+          "a": 1
+        },
+        {
+          "color": "#6a584a",
+          "x": 0,
+          "y": 386,
+          "w": 900,
+          "h": 165,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 386,
+          "w": 900,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 0,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 128,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 256,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 384,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 512,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 640,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 768,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 896,
+          "y": 386,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 450,
+          "w": 900,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -19,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 109,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 237,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 365,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 493,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 621,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 749,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 877,
+          "y": 450,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 514,
+          "w": 900,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -38,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 90,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 218,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 346,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 474,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 602,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 730,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 858,
+          "y": 514,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 578,
+          "w": 900,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -58,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 70,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 198,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 326,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 454,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 582,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 710,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 838,
+          "y": 578,
+          "w": 64,
+          "h": 7,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 74,
+          "y": 74,
+          "w": 249,
+          "h": 179,
+          "a": 1
+        },
+        {
+          "color": "#5fa9d6",
+          "x": 96,
+          "y": 96,
+          "w": 205,
+          "h": 134,
+          "a": 1
+        },
+        {
+          "color": "#8ec4e8",
+          "x": 96,
+          "y": 96,
+          "w": 205,
+          "h": 56,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 122,
+          "y": 128,
+          "w": 70,
+          "h": 22,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 144,
+          "y": 116,
+          "w": 45,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#dff2ff",
+          "x": 237,
+          "y": 182,
+          "w": 61,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 192,
+          "y": 96,
+          "w": 13,
+          "h": 134,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 96,
+          "y": 157,
+          "w": 205,
+          "h": 13,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 48,
+          "y": 64,
+          "w": 45,
+          "h": 192,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 304,
+          "y": 64,
+          "w": 45,
+          "h": 192,
+          "a": 1
+        },
+        {
+          "color": "#8a5f4a",
+          "x": 303,
+          "y": 421,
+          "w": 294,
+          "h": 102,
+          "a": 0.82
+        },
+        {
+          "color": "#a97556",
+          "x": 325,
+          "y": 431,
+          "w": 250,
+          "h": 83,
+          "a": 0.82
+        },
+        {
+          "color": "#c08a63",
+          "x": 341,
+          "y": 443,
+          "w": 218,
+          "h": 11,
+          "a": 0.82
+        },
+        {
+          "color": "#262b42",
+          "x": 446,
+          "y": 0,
+          "w": 8,
+          "h": 64,
+          "a": 1
+        },
+        {
+          "color": "#4b5271",
+          "x": 392,
+          "y": 64,
+          "w": 116,
+          "h": 27,
+          "a": 1
+        },
+        {
+          "color": "#8a8f9c",
+          "x": 524,
+          "y": 184,
+          "w": 11,
+          "h": 77,
+          "a": 1
+        },
+        {
+          "color": "#ffd76e",
+          "x": 508,
+          "y": 165,
+          "w": 46,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 17,
+          "y": 379,
+          "w": 65,
+          "h": 17,
+          "a": 0.26
+        },
+        {
+          "color": "#262b42",
+          "x": 11,
+          "y": 251,
+          "w": 67,
+          "h": 138,
+          "a": 1
+        },
+        {
+          "color": "#d8e3ea",
+          "x": 14,
+          "y": 255,
+          "w": 61,
+          "h": 131,
+          "a": 1
+        },
+        {
+          "color": "#9fb0bb",
+          "x": 14,
+          "y": 309,
+          "w": 61,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 64,
+          "y": 274,
+          "w": 6,
+          "h": 22,
+          "a": 1
+        },
+        {
+          "color": "#8a9aa5",
+          "x": 64,
+          "y": 322,
+          "w": 6,
+          "h": 29,
+          "a": 1
+        },
+        {
+          "color": "#4a3b52",
+          "x": 386,
+          "y": 146,
+          "w": 128,
+          "h": 112,
+          "a": 1
+        },
+        {
+          "color": "#5d4a66",
+          "x": 386,
+          "y": 162,
+          "w": 14,
+          "h": 96,
+          "a": 1
+        },
+        {
+          "color": "#6b5680",
+          "x": 500,
+          "y": 162,
+          "w": 14,
+          "h": 96,
+          "a": 1
+        },
+        {
+          "color": "#6b5680",
+          "x": 402,
+          "y": 132,
+          "w": 96,
+          "h": 19,
+          "a": 1
+        },
+        {
+          "color": "#7d6a94",
+          "x": 405,
+          "y": 135,
+          "w": 90,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 437,
+          "y": 396,
+          "w": 97,
+          "h": 14,
+          "a": 0.24
+        },
+        {
+          "color": "#262b42",
+          "x": 437,
+          "y": 333,
+          "w": 96,
+          "h": 51,
+          "a": 1
+        },
+        {
+          "color": "#a4643f",
+          "x": 440,
+          "y": 358,
+          "w": 90,
+          "h": 26,
+          "a": 1
+        },
+        {
+          "color": "#c47a4f",
+          "x": 444,
+          "y": 336,
+          "w": 83,
+          "h": 29,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 460,
+          "y": 340,
+          "w": 48,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 495,
+          "y": 335,
+          "w": 22,
+          "h": 19,
+          "a": 1
+        },
+        {
+          "color": "#3a3020",
+          "x": 499,
+          "y": 340,
+          "w": 5,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#f0d8b8",
+          "x": 444,
+          "y": 349,
+          "w": 22,
+          "h": 6,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 86,
+          "y": 381,
+          "w": 55,
+          "h": 12,
+          "a": 0.24
+        },
+        {
+          "color": "#262b42",
+          "x": 86,
+          "y": 344,
+          "w": 55,
+          "h": 45,
+          "a": 1
+        },
+        {
+          "color": "#a4643f",
+          "x": 90,
+          "y": 347,
+          "w": 48,
+          "h": 39,
+          "a": 1
+        },
+        {
+          "color": "#8a4f2f",
+          "x": 86,
+          "y": 341,
+          "w": 55,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 96,
+          "y": 351,
+          "w": 35,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 772,
+          "y": 378,
+          "w": 86,
+          "h": 18,
+          "a": 0.28
+        },
+        {
+          "color": "#262b42",
+          "x": 348,
+          "y": 389,
+          "w": 204,
+          "h": 22,
+          "a": 0.22
+        },
+        {
+          "color": "#262b42",
+          "x": 337,
+          "y": 254,
+          "w": 226,
+          "h": 24,
+          "a": 1
+        },
+        {
+          "color": "#8a6a4a",
+          "x": 341,
+          "y": 258,
+          "w": 218,
+          "h": 16,
+          "a": 1
+        },
+        {
+          "color": "#a5825c",
+          "x": 341,
+          "y": 258,
+          "w": 218,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 341,
+          "y": 274,
+          "w": 218,
+          "h": 4,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 354,
+          "y": 278,
+          "w": 15,
+          "h": 136,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 531,
+          "y": 278,
+          "w": 15,
+          "h": 136,
+          "a": 1
+        },
+        {
+          "color": "#5d4630",
+          "x": 354,
+          "y": 392,
+          "w": 192,
+          "h": 10,
+          "a": 1
+        },
+        {
+          "color": "#ddd6c6",
+          "x": 519,
+          "y": 230,
+          "w": 23,
+          "h": 28,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 524,
+          "y": 237,
+          "w": 12,
+          "h": 11,
+          "a": 1
+        },
+        {
+          "color": "#cfd6e6",
+          "x": 355,
+          "y": 241,
+          "w": 40,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#e8eefc",
+          "x": 359,
+          "y": 233,
+          "w": 32,
+          "h": 11,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 520,
+          "y": 272,
+          "w": 22,
+          "h": 4,
+          "a": 0.2
+        },
+        {
+          "color": "#4a3021",
+          "x": 357,
+          "y": 271,
+          "w": 38,
+          "h": 3,
+          "a": 0.2
+        }
+      ],
+      "images": [
+        {
+          "name": "watercooler.png",
+          "x": 762,
+          "y": 274,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "name": "worker-1.png",
+          "x": 387,
+          "y": 172,
+          "w": 96,
+          "h": 96
+        },
+        {
+          "name": "computer.png",
+          "x": 463,
+          "y": 181,
+          "w": 80,
+          "h": 80
+        }
+      ],
+      "arcs": [
+        {
+          "x": 778.4,
+          "y": 128,
+          "r": 28.8,
+          "fill": "#e8e2d0",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 778.4,
+          "y": 128,
+          "r": 28.8,
+          "fill": "#e8e2d0",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 113.92,
+          "y": 321.7,
+          "r": 13.44,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 100.48,
+          "y": 307.62,
+          "r": 12.16,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 127.36,
+          "y": 307.62,
+          "r": 12.16,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 107.52,
+          "y": 293.54,
+          "r": 11.52,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 122.24,
+          "y": 294.82,
+          "r": 11.52,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        },
+        {
+          "x": 114.56,
+          "y": 281.38,
+          "r": 10.24,
+          "fill": "#4f8f53",
+          "stroke": "#262b42"
+        }
+      ],
+      "texts": [],
+      "worker": {
+        "name": "worker-1.png",
+        "x": 387,
+        "y": 172,
+        "w": 96,
+        "h": 96
+      },
+      "pc": {
+        "name": "computer.png",
+        "x": 463,
+        "y": 181,
+        "w": 80,
+        "h": 80
+      },
+      "cooler": {
+        "name": "watercooler.png",
+        "x": 762,
+        "y": 274,
+        "w": 112,
+        "h": 112
+      },
+      "canvasRect": {
+        "x": 190,
+        "y": 75,
+        "w": 900,
+        "h": 551,
+        "cx": 640,
+        "cy": 350.5
+      }
+    },
+    "390-nodecor": {
+      "canvasW": 390,
+      "canvasH": 595,
+      "wallH": 417,
+      "groundY": 417,
+      "floorH": 178,
+      "deskTop": {
+        "color": "#8a6a4a",
+        "x": 113,
+        "y": 321,
+        "w": 164,
+        "h": 12,
+        "a": 1
+      },
+      "deskOutline": {
+        "color": "#262b42",
+        "x": 111,
+        "y": 318,
+        "w": 168,
+        "h": 18,
+        "a": 1
+      },
+      "deskEdge": {
+        "color": "#4a3021",
+        "x": 113,
+        "y": 333,
+        "w": 164,
+        "h": 3,
+        "a": 1
+      },
+      "rects": [
+        {
+          "color": "#454c6e",
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 417,
+          "a": 1
+        },
+        {
+          "color": "#ffffff",
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 96,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 192,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 288,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#ffffff",
+          "x": 384,
+          "y": 0,
+          "w": 48,
+          "h": 417,
+          "a": 0.05
+        },
+        {
+          "color": "#3f4665",
+          "x": 0,
+          "y": 253,
+          "w": 390,
+          "h": 164,
+          "a": 1
+        },
+        {
+          "color": "#586084",
+          "x": 0,
+          "y": 253,
+          "w": 390,
+          "h": 12,
+          "a": 1
+        },
+        {
+          "color": "#2e334d",
+          "x": 0,
+          "y": 393,
+          "w": 390,
+          "h": 24,
+          "a": 1
+        },
+        {
+          "color": "#6a584a",
+          "x": 0,
+          "y": 417,
+          "w": 390,
+          "h": 178,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 417,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 0,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 96,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 192,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 288,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 384,
+          "y": 417,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 465,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -14,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 82,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 178,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 274,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 370,
+          "y": 465,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 513,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -29,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 67,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 163,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 259,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 355,
+          "y": 513,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 561,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -43,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 53,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 149,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 245,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 341,
+          "y": 561,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#7a6656",
+          "x": 0,
+          "y": 609,
+          "w": 390,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": -58,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 38,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 134,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 230,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#4c3f37",
+          "x": 326,
+          "y": 609,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 55,
+          "y": 55,
+          "w": 187,
+          "h": 135,
+          "a": 1
+        },
+        {
+          "color": "#5fa9d6",
+          "x": 72,
+          "y": 72,
+          "w": 154,
+          "h": 101,
+          "a": 1
+        },
+        {
+          "color": "#8ec4e8",
+          "x": 72,
+          "y": 72,
+          "w": 154,
+          "h": 42,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 91,
+          "y": 96,
+          "w": 53,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#eef8ff",
+          "x": 108,
+          "y": 87,
+          "w": 34,
+          "h": 15,
+          "a": 1
+        },
+        {
+          "color": "#dff2ff",
+          "x": 178,
+          "y": 137,
+          "w": 45,
+          "h": 14,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 144,
+          "y": 72,
+          "w": 10,
+          "h": 101,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 72,
+          "y": 118,
+          "w": 154,
+          "h": 9,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 36,
+          "y": 48,
+          "w": 34,
+          "h": 144,
+          "a": 1
+        },
+        {
+          "color": "#9d4e4b",
+          "x": 228,
+          "y": 48,
+          "w": 34,
+          "h": 144,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 200,
+          "y": 202,
+          "w": 111,
+          "h": 73,
+          "a": 1
+        },
+        {
+          "color": "#5f4529",
+          "x": 203,
+          "y": 205,
+          "w": 105,
+          "h": 68,
+          "a": 1
+        },
+        {
+          "color": "#b8a982",
+          "x": 208,
+          "y": 210,
+          "w": 96,
+          "h": 58,
+          "a": 1
+        },
+        {
+          "color": "#c05a4a",
+          "x": 215,
+          "y": 219,
+          "w": 36,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#8a7a58",
+          "x": 215,
+          "y": 234,
+          "w": 62,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#8a7a58",
+          "x": 215,
+          "y": 244,
+          "w": 48,
+          "h": 5,
+          "a": 1
+        },
+        {
+          "color": "#f3e27a",
+          "x": 277,
+          "y": 220,
+          "w": 36,
+          "h": 26,
+          "a": 1
+        },
+        {
+          "color": "#9fe0a0",
+          "x": 281,
+          "y": 246,
+          "w": 19,
+          "h": 17,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 192,
+          "y": 0,
+          "w": 6,
+          "h": 48,
+          "a": 1
+        },
+        {
+          "color": "#4b5271",
+          "x": 152,
+          "y": 48,
+          "w": 86,
+          "h": 20,
+          "a": 1
+        },
+        {
+          "color": "#262b42",
+          "x": 294,
+          "y": 411,
+          "w": 65,
+          "h": 13,
+          "a": 0.28
+        },
+        {
+          "color": "#262b42",
+          "x": 118,
+          "y": 419,
+          "w": 154,
+          "h": 17,
+          "a": 0.22
+        },
+        {
+          "color": "#262b42",
+          "x": 111,
+          "y": 318,
+          "w": 168,
+          "h": 18,
+          "a": 1
+        },
+        {
+          "color": "#8a6a4a",
+          "x": 113,
+          "y": 321,
+          "w": 164,
+          "h": 12,
+          "a": 1
+        },
+        {
+          "color": "#a5825c",
+          "x": 113,
+          "y": 321,
+          "w": 164,
+          "h": 3,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 113,
+          "y": 333,
+          "w": 164,
+          "h": 3,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 123,
+          "y": 336,
+          "w": 12,
+          "h": 102,
+          "a": 1
+        },
+        {
+          "color": "#6d5238",
+          "x": 255,
+          "y": 336,
+          "w": 12,
+          "h": 102,
+          "a": 1
+        },
+        {
+          "color": "#5d4630",
+          "x": 123,
+          "y": 421,
+          "w": 144,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#ddd6c6",
+          "x": 247,
+          "y": 299,
+          "w": 17,
+          "h": 22,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 251,
+          "y": 305,
+          "w": 8,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#cfd6e6",
+          "x": 124,
+          "y": 308,
+          "w": 30,
+          "h": 13,
+          "a": 1
+        },
+        {
+          "color": "#e8eefc",
+          "x": 127,
+          "y": 302,
+          "w": 24,
+          "h": 8,
+          "a": 1
+        },
+        {
+          "color": "#4a3021",
+          "x": 248,
+          "y": 331,
+          "w": 16,
+          "h": 3,
+          "a": 0.2
+        },
+        {
+          "color": "#4a3021",
+          "x": 125,
+          "y": 330,
+          "w": 29,
+          "h": 3,
+          "a": 0.2
+        }
+      ],
+      "images": [
+        {
+          "name": "watercooler.png",
+          "x": 287,
+          "y": 337,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "name": "worker-1.png",
+          "x": 148,
+          "y": 248,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "name": "computer.png",
+          "x": 205,
+          "y": 263,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "arcs": [
+        {
+          "x": 298.8,
+          "y": 96,
+          "r": 21.6,
+          "fill": "#e8e2d0",
+          "stroke": "rgba(58, 48, 32, 0.55)"
+        },
+        {
+          "x": 298.8,
+          "y": 96,
+          "r": 21.6,
+          "fill": "#e8e2d0",
+          "stroke": "#262b42"
+        }
+      ],
+      "texts": [
+        {
+          "text": "顶层 ·",
+          "x": 281,
+          "y": 225,
+          "color": "#3a3020",
+          "font": "bold 8px system-ui"
+        }
+      ],
+      "worker": {
+        "name": "worker-1.png",
+        "x": 148,
+        "y": 248,
+        "w": 80,
+        "h": 80
+      },
+      "pc": {
+        "name": "computer.png",
+        "x": 205,
+        "y": 263,
+        "w": 64,
+        "h": 64
+      },
+      "cooler": {
+        "name": "watercooler.png",
+        "x": 287,
+        "y": 337,
+        "w": 80,
+        "h": 80
+      },
+      "canvasRect": {
+        "x": 0,
+        "y": 75,
+        "w": 390,
+        "h": 595,
+        "cx": 195,
+        "cy": 372.5
+      }
+    }
+  },
+  "canvas": {
+    "375": {
+      "file": "/Users/p/Desktop/workspace/code/moyu/playtest/play-review-2/D02-canvas-375.png",
+      "w": 750,
+      "h": 908,
+      "cssW": 375,
+      "cssH": 454,
+      "dpr": 2
+    },
+    "390": {
+      "file": "/Users/p/Desktop/workspace/code/moyu/playtest/play-review-2/D01-canvas-390.png",
+      "w": 780,
+      "h": 1190,
+      "cssW": 390,
+      "cssH": 595,
+      "dpr": 2
+    },
+    "1280": {
+      "file": "/Users/p/Desktop/workspace/code/moyu/playtest/play-review-2/D03-canvas-1280.png",
+      "w": 1800,
+      "h": 1102,
+      "cssW": 900,
+      "cssH": 551,
+      "dpr": 2
+    },
+    "390-nodecor": {
+      "file": "/Users/p/Desktop/workspace/code/moyu/playtest/play-review-2/D00-canvas-390-nodecor.png",
+      "w": 780,
+      "h": 1190,
+      "cssW": 390,
+      "cssH": 595,
+      "dpr": 2
+    }
+  },
+  "latency": {
+    "tap30": {
+      "downs": 30,
+      "frame": {
+        "n": 30,
+        "median": 13.9,
+        "p90": 14.6,
+        "max": 15.1,
+        "samples": [
+          11.5,
+          13.6,
+          13.7,
+          13.7,
+          13.7,
+          13.7,
+          13.8,
+          13.8,
+          13.9,
+          13.9,
+          13.9,
+          13.9,
+          13.9,
+          13.9,
+          13.9,
+          13.9,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "hud": {
+        "n": 21,
+        "median": 49.6,
+        "p90": 82.9,
+        "max": 165.7
+      }
+    }
+  },
+  "notes": [
+    {
+      "floatsBefore": [
+        {
+          "x": 219,
+          "y": 308,
+          "text": "连点×20 +1"
+        },
+        {
+          "x": 161,
+          "y": 261,
+          "text": "连点×20 +1"
+        },
+        {
+          "x": 219,
+          "y": 349,
+          "text": "连点×20 +1"
+        }
+      ],
+      "floatsAfter": [
+        {
+          "x": 219,
+          "y": 322,
+          "text": "连点×20 +1"
+        }
+      ],
+      "tapTotal": 38
+    }
+  ],
+  "errors": [],
+  "meta": {
+    "vp0": {
+      "w": 390,
+      "h": 844,
+      "dpr": 2
+    },
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+  },
+  "decorBuy": [
+    {
+      "id": "plant",
+      "name": "绿萝",
+      "ok": true,
+      "decorCount": 1,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "id": "lamp",
+      "name": "护眼台灯",
+      "ok": true,
+      "decorCount": 2,
+      "scroll": {
+        "scrolled": 1,
+        "fallback": false
+      }
+    },
+    {
+      "id": "rug",
+      "name": "毛绒地毯",
+      "ok": true,
+      "decorCount": 3,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "id": "fridge",
+      "name": "迷你冰箱",
+      "ok": true,
+      "decorCount": 4,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "id": "chair",
+      "name": "按摩椅",
+      "ok": true,
+      "decorCount": 5,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "id": "aquarium",
+      "name": "鱼缸",
+      "ok": true,
+      "decorCount": 6,
+      "scroll": {
+        "scrolled": 1,
+        "fallback": false
+      }
+    },
+    {
+      "id": "projector",
+      "name": "投影仪",
+      "ok": true,
+      "decorCount": 7,
+      "scroll": {
+        "scrolled": 0,
+        "fallback": false
+      }
+    },
+    {
+      "id": "catbed",
+      "name": "工位猫窝",
+      "ok": true,
+      "decorCount": 8,
+      "scroll": {
+        "scrolled": 18,
+        "fallback": true
+      }
+    }
+  ],
+  "journalAbout": "",
+  "welcome": {
+    "time": "1 小时 0 分",
+    "gain": "1.23万",
+    "rule": "离线效率 95%｜12 小时封顶"
+  },
+  "online": {
+    "version": "1.0.6",
+    "hasDevHook": false,
+    "title": "摸鱼工位",
+    "about": "v1.0.6 · 2026-11-27"
+  },
+  "perf": {
+    "downs": 0
+  },
+  "inputLog": [
+    {
+      "seq": 1,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115530413,
+      "dispatchMs": 17,
+      "downMs": 4,
+      "upMs": 1
+    },
+    {
+      "seq": 2,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115530526,
+      "dispatchMs": 17,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 3,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115530625,
+      "dispatchMs": 3,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 4,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115530727,
+      "dispatchMs": 6,
+      "downMs": 2,
+      "upMs": 1
+    },
+    {
+      "seq": 5,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115530827,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 1
+    },
+    {
+      "seq": 6,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115530926,
+      "dispatchMs": 3,
+      "downMs": 1,
+      "upMs": 0
+    },
+    {
+      "seq": 7,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115531026,
+      "dispatchMs": 3,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 8,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115531126,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 9,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115531226,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 10,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115531326,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 11,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115531426,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 12,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115531526,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 13,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115531626,
+      "dispatchMs": 3,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 14,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115531726,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 15,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115531829,
+      "dispatchMs": 6,
+      "downMs": 4,
+      "upMs": 0
+    },
+    {
+      "seq": 16,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115531943,
+      "dispatchMs": 19,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 17,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115532043,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 18,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115532143,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 19,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115532243,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 20,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115532343,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 21,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115532443,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 22,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115532543,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 23,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115532643,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 24,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115532742,
+      "dispatchMs": 3,
+      "downMs": 1,
+      "upMs": 0
+    },
+    {
+      "seq": 25,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115532843,
+      "dispatchMs": 5,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 26,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115532943,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 27,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115533043,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 28,
+      "kind": "click",
+      "x": 163.8,
+      "y": 434.6,
+      "label": "戳屏幕",
+      "t": 1796115533143,
+      "dispatchMs": 3,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 29,
+      "kind": "click",
+      "x": 195,
+      "y": 484.3,
+      "label": "戳屏幕",
+      "t": 1796115533243,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 30,
+      "kind": "click",
+      "x": 226.2,
+      "y": 517.4,
+      "label": "戳屏幕",
+      "t": 1796115533343,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 31,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115533577,
+      "dispatchMs": 13,
+      "downMs": 2,
+      "upMs": 1
+    },
+    {
+      "seq": 32,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115533675,
+      "dispatchMs": 2,
+      "downMs": 1,
+      "upMs": 0
+    },
+    {
+      "seq": 33,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115533776,
+      "dispatchMs": 5,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 34,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115533876,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 35,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115533976,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 36,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115534076,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 37,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115534176,
+      "dispatchMs": 4,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 38,
+      "kind": "click",
+      "x": 195,
+      "y": 462.2,
+      "label": "戳屏幕(飘字)",
+      "t": 1796115534277,
+      "dispatchMs": 5,
+      "downMs": 3,
+      "upMs": 0
+    },
+    {
+      "seq": 39,
+      "kind": "click",
+      "x": 195,
+      "y": 595.5,
+      "label": "关闭今日摸鱼卡(今天先不选)",
+      "t": 1796115535258,
+      "dispatchMs": 11,
+      "downMs": 0,
+      "upMs": 1
+    },
+    {
+      "seq": 40,
+      "kind": "click",
+      "x": 78,
+      "y": 755.4,
+      "label": "买升级:coffee",
+      "t": 1796115537161,
+      "dispatchMs": 18,
+      "downMs": 1,
+      "upMs": 2
+    },
+    {
+      "seq": 41,
+      "kind": "click",
+      "x": 226,
+      "y": 747.3,
+      "label": "买升级:phone",
+      "t": 1796115537395,
+      "dispatchMs": 10,
+      "downMs": 1,
+      "upMs": 3
+    },
+    {
+      "seq": 42,
+      "kind": "click",
+      "x": 374,
+      "y": 747.3,
+      "label": "买升级:water",
+      "t": 1796115539343,
+      "dispatchMs": 7,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 43,
+      "kind": "click",
+      "x": 358,
+      "y": 479,
+      "label": "打开摸鱼站",
+      "t": 1796115540696,
+      "dispatchMs": 17,
+      "downMs": 1,
+      "upMs": 4
+    },
+    {
+      "seq": 44,
+      "kind": "click",
+      "x": 345.4,
+      "y": 191,
+      "label": "关闭摸鱼站",
+      "t": 1796115540775,
+      "dispatchMs": 12,
+      "downMs": 1,
+      "upMs": 0
+    },
+    {
+      "seq": 45,
+      "kind": "click",
+      "x": 358,
+      "y": 531,
+      "label": "打开摸鱼小队",
+      "t": 1796115540793,
+      "dispatchMs": 17,
+      "downMs": 1,
+      "upMs": 2
+    },
+    {
+      "seq": 46,
+      "kind": "click",
+      "x": 180.6,
+      "y": 318.8,
+      "label": "切到工位 tab",
+      "t": 1796115540862,
+      "dispatchMs": 8,
+      "downMs": 1,
+      "upMs": 5
+    },
+    {
+      "seq": 47,
+      "kind": "click",
+      "x": 320.4,
+      "y": 694.6,
+      "label": "买家具:绿萝",
+      "t": 1796115541143,
+      "dispatchMs": 11,
+      "downMs": 1,
+      "upMs": 2
+    },
+    {
+      "seq": 48,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮护眼台灯",
+      "t": 1796115542558,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 49,
+      "kind": "click",
+      "x": 320.4,
+      "y": 528.6,
+      "label": "买家具:护眼台灯",
+      "t": 1796115542661,
+      "dispatchMs": 10,
+      "downMs": 1,
+      "upMs": 3
+    },
+    {
+      "seq": 50,
+      "kind": "click",
+      "x": 320,
+      "y": 582.6,
+      "label": "买家具:毛绒地毯",
+      "t": 1796115544079,
+      "dispatchMs": 21,
+      "downMs": 1,
+      "upMs": 4
+    },
+    {
+      "seq": 51,
+      "kind": "click",
+      "x": 318.9,
+      "y": 636.6,
+      "label": "买家具:迷你冰箱",
+      "t": 1796115545476,
+      "dispatchMs": 5,
+      "downMs": 0,
+      "upMs": 2
+    },
+    {
+      "seq": 52,
+      "kind": "click",
+      "x": 315.1,
+      "y": 690.6,
+      "label": "买家具:按摩椅",
+      "t": 1796115546877,
+      "dispatchMs": 9,
+      "downMs": 1,
+      "upMs": 2
+    },
+    {
+      "seq": 53,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮鱼缸",
+      "t": 1796115548324,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 54,
+      "kind": "click",
+      "x": 311.4,
+      "y": 635.6,
+      "label": "买家具:鱼缸",
+      "t": 1796115548426,
+      "dispatchMs": 10,
+      "downMs": 0,
+      "upMs": 2
+    },
+    {
+      "seq": 55,
+      "kind": "click",
+      "x": 320.4,
+      "y": 689.6,
+      "label": "买家具:投影仪",
+      "t": 1796115549827,
+      "dispatchMs": 6,
+      "downMs": 1,
+      "upMs": 3
+    },
+    {
+      "seq": 56,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115551257,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 57,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115551391,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 58,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115551524,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 59,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115551658,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 60,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115551791,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 61,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115551924,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 62,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552057,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 63,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552190,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 64,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552323,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 65,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552457,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 66,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552590,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 67,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552724,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 68,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552857,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 69,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115552990,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 70,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115553124,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 71,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115553257,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 72,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115553391,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 73,
+      "kind": "wheel",
+      "x": 195,
+      "y": 465.5,
+      "label": "滚轮工位猫窝",
+      "t": 1796115553524,
+      "deltaX": 0,
+      "deltaY": 220
+    },
+    {
+      "seq": 74,
+      "kind": "click",
+      "x": 319.1,
+      "y": 744.1,
+      "label": "买家具:工位猫窝",
+      "t": 1796115553744,
+      "dispatchMs": 6,
+      "downMs": 1,
+      "upMs": 3
+    },
+    {
+      "seq": 75,
+      "kind": "click",
+      "x": 345.4,
+      "y": 89.6,
+      "label": "关闭摸鱼小队",
+      "t": 1796115555724,
+      "dispatchMs": 12,
+      "downMs": 0,
+      "upMs": 1
+    },
+    {
+      "seq": 76,
+      "kind": "click",
+      "x": 358,
+      "y": 635,
+      "label": "打开日报与图鉴",
+      "t": 1796115555745,
+      "dispatchMs": 20,
+      "downMs": 2,
+      "upMs": 3
+    },
+    {
+      "seq": 77,
+      "kind": "click",
+      "x": 334,
+      "y": 108.5,
+      "label": "关闭日报与图鉴",
+      "t": 1796115556175,
+      "dispatchMs": 16,
+      "downMs": 0,
+      "upMs": 1
+    },
+    {
+      "seq": 78,
+      "kind": "click",
+      "x": 195,
+      "y": 547,
+      "label": "老板-切到工作界面",
+      "t": 1796115557044,
+      "dispatchMs": 17,
+      "downMs": 4,
+      "upMs": 0
+    },
+    {
+      "seq": 79,
+      "kind": "click",
+      "x": 195,
+      "y": 499,
+      "label": "继续摸鱼",
+      "t": 1796115570792,
+      "dispatchMs": 18,
+      "downMs": 2,
+      "upMs": 1
+    },
+    {
+      "seq": 80,
+      "kind": "click",
+      "x": 187.5,
+      "y": 336.7,
+      "label": "戳屏幕375",
+      "t": 1796115573291,
+      "dispatchMs": 9,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 81,
+      "kind": "click",
+      "x": 187.5,
+      "y": 336.7,
+      "label": "戳屏幕375",
+      "t": 1796115573391,
+      "dispatchMs": 4,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 82,
+      "kind": "click",
+      "x": 187.5,
+      "y": 336.7,
+      "label": "戳屏幕375",
+      "t": 1796115573490,
+      "dispatchMs": 3,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 83,
+      "kind": "click",
+      "x": 187.5,
+      "y": 336.7,
+      "label": "戳屏幕375",
+      "t": 1796115573591,
+      "dispatchMs": 5,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 84,
+      "kind": "click",
+      "x": 187.5,
+      "y": 336.7,
+      "label": "戳屏幕375",
+      "t": 1796115573691,
+      "dispatchMs": 5,
+      "downMs": 1,
+      "upMs": 1
+    },
+    {
+      "seq": 85,
+      "kind": "click",
+      "x": 343,
+      "y": 319,
+      "label": "打开摸鱼站375",
+      "t": 1796115573809,
+      "dispatchMs": 20,
+      "downMs": 1,
+      "upMs": 2
+    },
+    {
+      "seq": 86,
+      "kind": "click",
+      "x": 331,
+      "y": 102.5,
+      "label": "关闭摸鱼站375",
+      "t": 1796115573890,
+      "dispatchMs": 19,
+      "downMs": 1,
+      "upMs": 0
+    },
+    {
+      "seq": 87,
+      "kind": "click",
+      "x": 640,
+      "y": 416.6,
+      "label": "戳屏幕1280",
+      "t": 1796115576374,
+      "dispatchMs": 16,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 88,
+      "kind": "click",
+      "x": 640,
+      "y": 416.6,
+      "label": "戳屏幕1280",
+      "t": 1796115576474,
+      "dispatchMs": 3,
+      "downMs": 2,
+      "upMs": 0
+    },
+    {
+      "seq": 89,
+      "kind": "click",
+      "x": 640,
+      "y": 416.6,
+      "label": "戳屏幕1280",
+      "t": 1796115576575,
+      "dispatchMs": 5,
+      "downMs": 2,
+      "upMs": 1
+    },
+    {
+      "seq": 90,
+      "kind": "click",
+      "x": 640,
+      "y": 416.6,
+      "label": "戳屏幕1280",
+      "t": 1796115576675,
+      "dispatchMs": 4,
+      "downMs": 3,
+      "upMs": 0
+    },
+    {
+      "seq": 91,
+      "kind": "click",
+      "x": 640,
+      "y": 416.6,
+      "label": "戳屏幕1280",
+      "t": 1796115576775,
+      "dispatchMs": 5,
+      "downMs": 2,
+      "upMs": 1
+    },
+    {
+      "seq": 92,
+      "kind": "click",
+      "x": 1058,
+      "y": 591,
+      "label": "打开日报1280",
+      "t": 1796115576898,
+      "dispatchMs": 24,
+      "downMs": 3,
+      "upMs": 6
+    },
+    {
+      "seq": 93,
+      "kind": "click",
+      "x": 779,
+      "y": 104.5,
+      "label": "关闭日报1280",
+      "t": 1796115577040,
+      "dispatchMs": 17,
+      "downMs": 1,
+      "upMs": 0
+    },
+    {
+      "seq": 94,
+      "kind": "click",
+      "x": 358,
+      "y": 649,
+      "label": "线上打开日报",
+      "t": 1796115581770,
+      "dispatchMs": 79,
+      "downMs": 42,
+      "upMs": 22
+    },
+    {
+      "seq": 95,
+      "kind": "click",
+      "x": 334,
+      "y": 108.5,
+      "label": "线上关日报",
+      "t": 1796115582273,
+      "dispatchMs": 10,
+      "downMs": 1,
+      "upMs": 0
+    }
+  ],
+  "clickCount": 75,
+  "wheelCount": 20,
+  "inputKinds": {
+    "click": 75,
+    "wheel": 20
+  },
+  "durationMs": 56385
+}
