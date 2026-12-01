@@ -1,0 +1,18 @@
+  390 coffee Lv1: canvas 594→594 (Δ0); maxCard 136→136; maxNextH 33→33; 行数 2.03→2.03
+  [warn] 命中不符 #shop-cards .shop-card[data-upgrade="coffee"]
+  390 coffee Lv1: canvas 594→594 (Δ0); maxCard 136→136; maxNextH 33→33; 行数 2.03→2.03
+  390 coffee Lv2: canvas 594→594 (Δ0); maxCard 136→136; maxNextH 33→33; 行数 2.03→2.03
+  390 coffee Lv3: canvas 594→594 (Δ0); maxCard 136→136; maxNextH 33→33; 行数 2.03→2.03
+file:///Users/p/Desktop/workspace/code/moyu/playtest/play-review-5/lib.mjs:126
+  if (r.x < 0 || r.y < 0 || r.cx > vp.w || r.cy > vp.h) throw new Error(`clickSelector: 元素超出视口 ${selector} ${JSON.stringify(r)} vp=${JSON.stringify(vp)}`);
+                                                              ^
+
+Error: clickSelector: 元素超出视口 #shop-cards .shop-card[data-upgrade="coffee"] {"x":-288,"y":679,"w":140,"h":136,"cx":-218,"cy":747} vp={"w":390,"h":844}
+    at clickSelector (file:///Users/p/Desktop/workspace/code/moyu/playtest/play-review-5/lib.mjs:126:63)
+    at async buyN (file:///Users/p/Desktop/workspace/code/moyu/playtest/play-review-5/probe-levels.mjs:71:17)
+    at async runChrome.timeoutMs (file:///Users/p/Desktop/workspace/code/moyu/playtest/play-review-5/probe-levels.mjs:102:30)
+    at async runChrome (file:///Users/p/Desktop/workspace/code/moyu/playtest/lib/chrome.mjs:53:12)
+    at async run (file:///Users/p/Desktop/workspace/code/moyu/playtest/play-review-5/probe-levels.mjs:95:3)
+    at async file:///Users/p/Desktop/workspace/code/moyu/playtest/play-review-5/probe-levels.mjs:128:1
+
+Node.js v22.23.2

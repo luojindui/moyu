@@ -33,7 +33,8 @@ export const UPGRADE_FLAVOR: Record<string, [string, string, string, string, str
 /** 等级对应的彩蛋文案（不足里程碑返回 null） */
 export function flavorFor(id: string, level: number): string | null {
   const lines = UPGRADE_FLAVOR[id];
-  if (!lines || level < 1) return null;
+  // Lv0 也展示第一句：卡片文案两行恒满（否则防跳变预留的第二行会是空白），同时给玩家"买了会怎样"的暗示
+  if (!lines || level < 0) return null;
   if (level >= 50) return lines[4]!;
   if (level >= 20) return lines[3]!;
   if (level >= 10) return lines[2]!;

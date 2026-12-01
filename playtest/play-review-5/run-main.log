@@ -1,0 +1,16 @@
+版本 {"viaFetch":{"version":"1.0.9","date":"2026-11-27"},"devHook":"object"} 视口 {"iw":390,"ih":844,"dpr":2}
+  [v390-boot] canvas={"h":591,"y":75} hud.h=75 shop.h=178 fabs={"x":284,"y":558,"w":96,"h":96}
+任务条覆盖带：{"pe":"none","taps":[1,1,1,1,1],"below":1}
+30 戳完成：{"moyu":43.543288000076465,"totalEarned":43.543288000076465,"levels":{},"decor":[],"totalClicks":36,"cards":{"date":"2026-12-01","offers":["canteen_gift","early_leave","hr_talk"],"chosen":null,"until":0,"nextDayGuaranteed":null,"dismissed":false,"chosenDate":""},"dailyCardChoices":"","rankIndex":1,"onboarding":true} 延迟={"downs":30,"hudSamples":25,"hudMedian":68.7,"hudP90":131.3,"hudMax":132,"rafSamples":30,"rafMedian":14.2,"rafP90":15.9,"rafMax":17} 命中率=30/30
+摸鱼卡自动弹出 → 真实关闭 {"sinceDown":0.6000003814697266,"downTarget":"cards-skip","downX":194.9921875,"downY":595.5,"t":9703.89999961853}
+首购：canvas 591→591；shop 178→178；card 139→139；coffeeNext [{"text":"+1 点击力","h":33,"lh":16.25,"numLines":2.03,"minH":"33px"},{"text":"+1 点击力 · 第一杯，回魂","h":33,"lh":16.25,"numLines":2.03,"minH":"33px"}]
+首购逐帧：{"hud":{"before":[0,0,390,75],"after":[0,0,390,75],"delta":[0,0]},"shop":{"before":[0,666,390,178],"after":[0,666,390,178],"delta":[0,0]},"canvas":{"before":[0,75,390,591],"after":[0,75,390,591],"delta":[0,0]},"fabs":{"before":[284,558,96,96],"after":[284,558,96,96],"delta":[0,0]},"quest":{"before":[8,75,374,46],"after":[8,75,374,46],"delta":[0,0]}} jumps={"hudH":0,"shopH":0,"canvasY":0,"canvasH":0,"fabsY":0,"questH":0,"cardH":0} worst=null
+后续购买布局：[["phone",594,594,{"hudH":0,"shopH":0,"canvasY":0,"canvasH":0,"fabsY":0,"questH":0,"cardH":0}],["water",594,594,{"hudH":0,"shopH":0,"canvasY":0,"canvasH":0,"fabsY":0,"questH":0,"cardH":0}]]
+  [v390] canvas={"h":594,"y":75} hud.h=75 shop.h=175 fabs={"x":284,"y":561,"w":96,"h":96}
+老板 r1：正确应为「1/suspicious/切到工作界面」实际点「立刻装忙」结果「王总：切得真快。（新手保护，这次不扣钱）」可见 852.9ms
+老板 r2：正确「1/suspicious/切到工作界面」实际点「切到工作界面」结果「王总：屏幕挺干净啊。 +90」可见 849.9ms
+  [v390-after-boss] canvas={"h":594,"y":75} hud.h=75 shop.h=175 fabs={"x":284,"y":561,"w":96,"h":96}
+
+=== DONE ===
+shots: 17 retakes: 0
+input kinds: { click: 58, wheel: 24 }

@@ -1,0 +1,5662 @@
+{
+ "probe390": {
+  "before": {
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 139,
+     "nextText": "+1 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚咖啡续命",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 点击最优",
+       "h": 18,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "再戳 15 下",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "phone",
+     "h": 139,
+     "nextText": "+1/秒 · ×2差5级",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚刷手机",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1/秒 · ×2差5级",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 挂机最优",
+       "h": 18,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "50 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 10 秒 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "water",
+     "h": 139,
+     "nextText": "+2 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚带薪喝水",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+2 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "100 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "再戳 100 下",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "toilet",
+     "h": 139,
+     "nextText": "+5/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚带薪蹲坑",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "600 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 2 分钟 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "chair",
+     "h": 139,
+     "nextText": "+5 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚人体工学椅",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "800 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 3 分钟 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "group",
+     "h": 139,
+     "nextText": "+15/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚摸鱼群聊",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+15/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "4000 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 13 分钟 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "h": 139,
+     "nextText": "+50/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚无用会议",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+50/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "2.50万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 1.3 小时 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "deep",
+     "h": 139,
+     "nextText": "+180/秒 · ×2差5级",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚深度摸鱼",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+180/秒 · ×2差5级",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15.00万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 8.0 小时 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "retire",
+     "h": 139,
+     "nextText": "+700/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": false,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚退休式躺平",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+700/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "100.00万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "约 2.2 天 可买",
+       "h": 17,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    }
+   ],
+   "canvasH": 591,
+   "shopH": 178,
+   "hudH": 75,
+   "fabsY": 558,
+   "hint": {
+    "h": 21,
+    "cls": "",
+    "display": "block",
+    "opacity": "0.9",
+    "y": 815
+   },
+   "hintH": 21,
+   "cardsBox": {
+    "y": 676,
+    "h": 139
+   },
+   "shopInnerH": 178,
+   "bodyClass": "onboarding"
+  },
+  "afterGrant": {
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 136,
+     "nextText": "+1 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚咖啡续命",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 点击最优",
+       "h": 18,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "phone",
+     "h": 136,
+     "nextText": "+1/秒 · ×2差5级",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚刷手机",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1/秒 · ×2差5级",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 挂机最优",
+       "h": 18,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "50 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "water",
+     "h": 136,
+     "nextText": "+2 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚带薪喝水",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+2 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "100 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "toilet",
+     "h": 136,
+     "nextText": "+5/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚带薪蹲坑",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "600 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "chair",
+     "h": 136,
+     "nextText": "+5 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚人体工学椅",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "800 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "group",
+     "h": 136,
+     "nextText": "+15/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚摸鱼群聊",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+15/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "4000 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "h": 136,
+     "nextText": "+50/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚无用会议",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+50/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "2.50万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "deep",
+     "h": 136,
+     "nextText": "+180/秒 · ×2差5级",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚深度摸鱼",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+180/秒 · ×2差5级",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15.00万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "retire",
+     "h": 136,
+     "nextText": "+700/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚退休式躺平",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+700/秒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "100.00万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    }
+   ],
+   "canvasH": 594,
+   "shopH": 175,
+   "hudH": 75,
+   "fabsY": 561,
+   "hint": {
+    "h": 21,
+    "cls": "",
+    "display": "block",
+    "opacity": "0.9",
+    "y": 815
+   },
+   "hintH": 21,
+   "cardsBox": {
+    "y": 679,
+    "h": 136
+   },
+   "shopInnerH": 175,
+   "bodyClass": ""
+  },
+  "cardDeltasGrant": [
+   {
+    "id": "coffee",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "phone",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "water",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "toilet",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "chair",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "group",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "meeting",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "deep",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   },
+   {
+    "id": "retire",
+    "before": 139,
+    "after": 136,
+    "delta": -3
+   }
+  ],
+  "childDeltasGrant": [
+   {
+    "card": "coffee",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "再戳 15 下",
+    "textAfter": ""
+   },
+   {
+    "card": "phone",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 10 秒 可买",
+    "textAfter": ""
+   },
+   {
+    "card": "water",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "再戳 100 下",
+    "textAfter": ""
+   },
+   {
+    "card": "toilet",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 2 分钟 可买",
+    "textAfter": ""
+   },
+   {
+    "card": "chair",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 3 分钟 可买",
+    "textAfter": ""
+   },
+   {
+    "card": "group",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 13 分钟 可买",
+    "textAfter": ""
+   },
+   {
+    "card": "meeting",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 1.3 小时 可买",
+    "textAfter": ""
+   },
+   {
+    "card": "deep",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 8.0 小时 可买",
+    "textAfter": ""
+   },
+   {
+    "card": "retire",
+    "child": "shop-remain",
+    "before": 17,
+    "after": 14,
+    "delta": -3,
+    "textBefore": "约 2.2 天 可买",
+    "textAfter": ""
+   }
+  ],
+  "purchases": [
+   {
+    "id": "coffee",
+    "wheels": -2,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 74,
+    "worst": null
+   },
+   {
+    "id": "phone",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "water",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "toilet",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "chair",
+    "wheels": -2,
+    "clickOk": false,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "group",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "meeting",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "deep",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "retire",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 594,
+    "afterCanvas": 594,
+    "beforeShop": 175,
+    "afterShop": 175,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   }
+  ],
+  "after": {
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 136,
+     "nextText": "+1 点击力 · 第一杯，回魂",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚咖啡续命",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1 点击力 · 第一杯，回魂",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 点击最优",
+       "h": 18,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "18 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "phone",
+     "h": 136,
+     "nextText": "+1/秒 · ×2差4级 · 屏幕亮度调到最低",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚刷手机",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1/秒 · ×2差4级 · 屏幕亮度调到最低",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 挂机最优",
+       "h": 18,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "58 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "water",
+     "h": 136,
+     "nextText": "+2 点击力 · 工位饮水机守望者",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚带薪喝水",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+2 点击力 · 工位饮水机守望者",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "115 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "toilet",
+     "h": 136,
+     "nextText": "+5/秒 · 带薪蹲坑，人间清醒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚带薪蹲坑",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5/秒 · 带薪蹲坑，人间清醒",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "690 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "chair",
+     "h": 136,
+     "nextText": "+5 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚人体工学椅",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5 点击力",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "800 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "group",
+     "h": 136,
+     "nextText": "+15/秒 · 群里正在斗图",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚摸鱼群聊",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+15/秒 · 群里正在斗图",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "4600 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "h": 136,
+     "nextText": "+50/秒 · 会议纪念品：一堆 TODO",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚无用会议",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+50/秒 · 会议纪念品：一堆 TODO",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "2.88万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "deep",
+     "h": 136,
+     "nextText": "+180/秒 · ×2差4级 · 心流状态，勿扰",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚深度摸鱼",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+180/秒 · ×2差4级 · 心流状态，勿扰",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "17.25万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "retire",
+     "h": 136,
+     "nextText": "+700/秒 · 工资？那是副业",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚退休式躺平",
+       "h": 18,
+       "w": 118,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+700/秒 · 工资？那是副业",
+       "h": 33,
+       "w": 118,
+       "fs": "13px",
+       "lh": "16.25px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 118,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "115.00万 摸鱼值",
+       "h": 21,
+       "w": 118,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 118,
+       "fs": "12px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    }
+   ],
+   "canvasH": 594,
+   "shopH": 175,
+   "hudH": 75,
+   "fabsY": 561,
+   "hint": {
+    "h": 21,
+    "cls": "hidden",
+    "display": "block",
+    "opacity": "0",
+    "y": 815
+   },
+   "hintH": 21,
+   "cardsBox": {
+    "y": 679,
+    "h": 136
+   },
+   "shopInnerH": 175,
+   "bodyClass": ""
+  }
+ },
+ "probe375": {
+  "before": {
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 133,
+     "nextText": "+1 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚咖啡续命",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1 点击力",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 点击最优",
+       "h": 18,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "phone",
+     "h": 133,
+     "nextText": "+1/秒 · ×2差5级",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚刷手机",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1/秒 · ×2差5级",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 挂机最优",
+       "h": 18,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "50 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "water",
+     "h": 133,
+     "nextText": "+2 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚带薪喝水",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+2 点击力",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "100 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "toilet",
+     "h": 133,
+     "nextText": "+5/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚带薪蹲坑",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5/秒",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "600 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "chair",
+     "h": 133,
+     "nextText": "+5 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚人体工学椅",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5 点击力",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "800 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "group",
+     "h": 133,
+     "nextText": "+15/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚摸鱼群聊",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+15/秒",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "4000 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "h": 133,
+     "nextText": "+50/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚无用会议",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+50/秒",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "2.50万 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "deep",
+     "h": 133,
+     "nextText": "+180/秒 · ×2差5级",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚深度摸鱼",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+180/秒 · ×2差5级",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15.00万 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "retire",
+     "h": 133,
+     "nextText": "+700/秒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚退休式躺平",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+700/秒",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "100.00万 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    }
+   ],
+   "canvasH": 446,
+   "shopH": 166,
+   "hudH": 55.1875,
+   "fabsY": 393,
+   "hint": {
+    "h": 21,
+    "cls": "hidden",
+    "display": "block",
+    "opacity": "0",
+    "y": 641
+   },
+   "hintH": 21,
+   "cardsBox": {
+    "y": 508,
+    "h": 133
+   },
+   "shopInnerH": 166,
+   "bodyClass": ""
+  },
+  "canvasHBefore": 446,
+  "purchases": [
+   {
+    "id": "coffee",
+    "wheels": -2,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 74,
+    "worst": null
+   },
+   {
+    "id": "phone",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "water",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "toilet",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "chair",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "group",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "meeting",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "deep",
+    "wheels": 0,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   },
+   {
+    "id": "retire",
+    "wheels": 1,
+    "clickOk": true,
+    "beforeCanvas": 446,
+    "afterCanvas": 446,
+    "beforeShop": 166,
+    "afterShop": 166,
+    "cardDelta": [],
+    "childDeltas": [],
+    "maxNextH": 33,
+    "jumpFrames": {
+     "hudH": 0,
+     "shopH": 0,
+     "canvasY": 0,
+     "canvasH": 0,
+     "fabsY": 0,
+     "questH": 0,
+     "cardH": 0
+    },
+    "frames": 73,
+    "worst": null
+   }
+  ],
+  "after": {
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 133,
+     "nextText": "+1 点击力",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚咖啡续命",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1 点击力",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 点击最优",
+       "h": 18,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "15 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "",
+       "h": 13,
+       "w": 0,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "phone",
+     "h": 133,
+     "nextText": "+1/秒 · ×2差4级 · 屏幕亮度调到最低",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚刷手机",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+1/秒 · ×2差4级 · 屏幕亮度调到最低",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "★ 挂机最优",
+       "h": 18,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "58 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "water",
+     "h": 133,
+     "nextText": "+2 点击力 · 工位饮水机守望者",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚带薪喝水",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+2 点击力 · 工位饮水机守望者",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "115 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "toilet",
+     "h": 133,
+     "nextText": "+5/秒 · 带薪蹲坑，人间清醒",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚带薪蹲坑",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5/秒 · 带薪蹲坑，人间清醒",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "690 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "chair",
+     "h": 133,
+     "nextText": "+5 点击力 · 腰不酸了，腿不麻了",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "点了才赚人体工学椅",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+5 点击力 · 腰不酸了，腿不麻了",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "920 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "group",
+     "h": 133,
+     "nextText": "+15/秒 · 群里正在斗图",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚摸鱼群聊",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+15/秒 · 群里正在斗图",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "4600 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "h": 133,
+     "nextText": "+50/秒 · 会议纪念品：一堆 TODO",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚无用会议",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+50/秒 · 会议纪念品：一堆 TODO",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "2.88万 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "deep",
+     "h": 133,
+     "nextText": "+180/秒 · ×2差4级 · 心流状态，勿扰",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚深度摸鱼",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+180/秒 · ×2差4级 · 心流状态，勿扰",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "17.25万 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    },
+    {
+     "id": "retire",
+     "h": 133,
+     "nextText": "+700/秒 · 工资？那是副业",
+     "nextH": 33,
+     "nextScrollH": 33,
+     "nextMinH": "33px",
+     "affordable": true,
+     "children": [
+      {
+       "cls": "shop-top",
+       "text": "会自动赚退休式躺平",
+       "h": 17,
+       "w": 122,
+       "fs": "13.3333px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "flex",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-next",
+       "text": "+700/秒 · 工资？那是副业",
+       "h": 33,
+       "w": 122,
+       "fs": "10px",
+       "lh": "12.5px",
+       "pos": "static",
+       "disp": "block",
+       "minH": "33px"
+      },
+      {
+       "cls": "shop-value",
+       "text": "",
+       "h": 0,
+       "w": 122,
+       "fs": "13px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-cost",
+       "text": "115.00万 摸鱼值",
+       "h": 21,
+       "w": 122,
+       "fs": "15px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "auto"
+      },
+      {
+       "cls": "shop-remain",
+       "text": "",
+       "h": 14,
+       "w": 122,
+       "fs": "10px",
+       "lh": "normal",
+       "pos": "static",
+       "disp": "block",
+       "minH": "14px"
+      },
+      {
+       "cls": "shop-level",
+       "text": "Lv.1",
+       "h": 13,
+       "w": 17.47,
+       "fs": "10px",
+       "lh": "13px",
+       "pos": "absolute",
+       "disp": "block",
+       "minH": "13px"
+      }
+     ]
+    }
+   ],
+   "canvasH": 446,
+   "shopH": 166,
+   "hudH": 55.1875,
+   "fabsY": 393,
+   "hint": {
+    "h": 21,
+    "cls": "hidden",
+    "display": "block",
+    "opacity": "0",
+    "y": 641
+   },
+   "hintH": 21,
+   "cardsBox": {
+    "y": 508,
+    "h": 133
+   },
+   "shopInnerH": 166,
+   "bodyClass": ""
+  },
+  "totalCanvasDelta": 0
+ },
+ "errors": {
+  "cdp": [],
+  "page": []
+ },
+ "notes": [],
+ "version": {
+  "viaFetch": {
+   "version": "1.0.9",
+   "date": "2026-11-27"
+  },
+  "devHook": "object"
+ },
+ "finishedAt": "2026-12-01T11:18:52.003Z",
+ "inputLog": [
+  {
+   "seq": 1,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel1",
+   "t": 1796123887719,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 2,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel2",
+   "t": 1796123887918,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 3,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel3",
+   "t": 1796123888118,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 4,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel4",
+   "t": 1796123888319,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 5,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel5",
+   "t": 1796123888519,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 6,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel6",
+   "t": 1796123888718,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 7,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel7",
+   "t": 1796123888919,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 8,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel8",
+   "t": 1796123889118,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 9,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel9",
+   "t": 1796123889316,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 10,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel10",
+   "t": 1796123889518,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 11,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel11",
+   "t": 1796123889719,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 12,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel12",
+   "t": 1796123889921,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 13,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel13",
+   "t": 1796123890121,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 14,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel14",
+   "t": 1796123890319,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 15,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel15",
+   "t": 1796123890521,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 16,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel16",
+   "t": 1796123890719,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 17,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel17",
+   "t": 1796123890919,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 18,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel18",
+   "t": 1796123891119,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 19,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel19",
+   "t": 1796123891319,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 20,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel20",
+   "t": 1796123891521,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 21,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel21",
+   "t": 1796123891721,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 22,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel22",
+   "t": 1796123891919,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 23,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel23",
+   "t": 1796123892117,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 24,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel24",
+   "t": 1796123892319,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 25,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel25",
+   "t": 1796123892519,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 26,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买coffee-wheel26",
+   "t": 1796123892718,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 27,
+   "kind": "click",
+   "x": 78,
+   "y": 747,
+   "label": "真实点击买 coffee(390)",
+   "t": 1796123893027,
+   "dispatchMs": 28,
+   "downMs": 23,
+   "upMs": 5,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+   "rect": {
+    "x": 8,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 78,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 19,
+     "y": 747,
+     "w": 118,
+     "h": 18
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 28,
+   "kind": "click",
+   "x": 226,
+   "y": 747,
+   "label": "真实点击买 phone(390)",
+   "t": 1796123894389,
+   "dispatchMs": 9,
+   "downMs": 7,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"phone\"]",
+   "rect": {
+    "x": 156,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 226,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 167,
+     "y": 747,
+     "w": 118,
+     "h": 18
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 29,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买water-wheel1",
+   "t": 1796123895785,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 30,
+   "kind": "click",
+   "x": 83,
+   "y": 747,
+   "label": "真实点击买 water(390)",
+   "t": 1796123895959,
+   "dispatchMs": 16,
+   "downMs": 12,
+   "upMs": 4,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"water\"]",
+   "rect": {
+    "x": 13,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 83,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 10,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 31,
+   "kind": "click",
+   "x": 226,
+   "y": 747,
+   "label": "真实点击买 toilet(390)",
+   "t": 1796123897323,
+   "dispatchMs": 15,
+   "downMs": 11,
+   "upMs": 4,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"toilet\"]",
+   "rect": {
+    "x": 156,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 226,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 156,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 32,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel1",
+   "t": 1796123898701,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 33,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel2",
+   "t": 1796123898900,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 34,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel3",
+   "t": 1796123899101,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 35,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel4",
+   "t": 1796123899298,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 36,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel5",
+   "t": 1796123899500,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 37,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel6",
+   "t": 1796123899700,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 38,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel7",
+   "t": 1796123899900,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 39,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel8",
+   "t": 1796123900100,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 40,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel9",
+   "t": 1796123900302,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 41,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel10",
+   "t": 1796123900500,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 42,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel11",
+   "t": 1796123900703,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 43,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel12",
+   "t": 1796123900902,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 44,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel13",
+   "t": 1796123901100,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 45,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel14",
+   "t": 1796123901302,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 46,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel15",
+   "t": 1796123901502,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 47,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel16",
+   "t": 1796123901701,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 48,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel17",
+   "t": 1796123901901,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 49,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel18",
+   "t": 1796123902100,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 50,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel19",
+   "t": 1796123902300,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 51,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel20",
+   "t": 1796123902501,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 52,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel21",
+   "t": 1796123902702,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 53,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel22",
+   "t": 1796123902900,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 54,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel23",
+   "t": 1796123903102,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 55,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel24",
+   "t": 1796123903300,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 56,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel25",
+   "t": 1796123903501,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 57,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买chair-wheel26",
+   "t": 1796123903701,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 58,
+   "kind": "click",
+   "x": 226,
+   "y": 747,
+   "label": "真实点击买 chair(390)",
+   "t": 1796123903986,
+   "dispatchMs": 5,
+   "downMs": 3,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"chair\"]",
+   "rect": {
+    "x": 156,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 226,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 156,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": false
+  },
+  {
+   "seq": 59,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买group-wheel1",
+   "t": 1796123905367,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 60,
+   "kind": "click",
+   "x": 83,
+   "y": 747,
+   "label": "真实点击买 group(390)",
+   "t": 1796123905541,
+   "dispatchMs": 11,
+   "downMs": 8,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"group\"]",
+   "rect": {
+    "x": 13,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 83,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 10,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 61,
+   "kind": "click",
+   "x": 226,
+   "y": 747,
+   "label": "真实点击买 meeting(390)",
+   "t": 1796123906904,
+   "dispatchMs": 9,
+   "downMs": 7,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"meeting\"]",
+   "rect": {
+    "x": 156,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 226,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 156,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 62,
+   "kind": "wheel",
+   "x": 195,
+   "y": 747,
+   "label": "买deep-wheel1",
+   "t": 1796123908285,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 63,
+   "kind": "click",
+   "x": 156,
+   "y": 747,
+   "label": "真实点击买 deep(390)",
+   "t": 1796123908458,
+   "dispatchMs": 16,
+   "downMs": 13,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"deep\"]",
+   "rect": {
+    "x": 86,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 156,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 86,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 64,
+   "kind": "click",
+   "x": 304,
+   "y": 747,
+   "label": "真实点击买 retire(390)",
+   "t": 1796123909824,
+   "dispatchMs": 13,
+   "downMs": 11,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"retire\"]",
+   "rect": {
+    "x": 234,
+    "y": 679,
+    "w": 140,
+    "h": 136,
+    "cx": 304,
+    "cy": 747
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 234,
+     "y": 679,
+     "w": 140,
+     "h": 136
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 65,
+   "kind": "click",
+   "x": 187.5,
+   "y": 507,
+   "label": "关掉今日摸鱼卡(375)",
+   "t": 1796123912468,
+   "dispatchMs": 13,
+   "downMs": 12,
+   "upMs": 1,
+   "selector": "#cards-skip",
+   "rect": {
+    "x": 33,
+    "y": 486,
+    "w": 309,
+    "h": 42,
+    "cx": 187.5,
+    "cy": 507
+   },
+   "hit": {
+    "tag": "FOOTER",
+    "id": "shop",
+    "cls": "",
+    "rect": {
+     "x": 0,
+     "y": 501,
+     "w": 375,
+     "h": 166
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 66,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel1",
+   "t": 1796123913417,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 67,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel2",
+   "t": 1796123913617,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 68,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel3",
+   "t": 1796123913817,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 69,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel4",
+   "t": 1796123914017,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 70,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel5",
+   "t": 1796123914216,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 71,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel6",
+   "t": 1796123914415,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 72,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel7",
+   "t": 1796123914618,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 73,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel8",
+   "t": 1796123914818,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 74,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel9",
+   "t": 1796123915017,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 75,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel10",
+   "t": 1796123915218,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 76,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel11",
+   "t": 1796123915418,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 77,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel12",
+   "t": 1796123915617,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 78,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel13",
+   "t": 1796123915817,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 79,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel14",
+   "t": 1796123916017,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 80,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel15",
+   "t": 1796123916216,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 81,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel16",
+   "t": 1796123916418,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 82,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel17",
+   "t": 1796123916618,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 83,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel18",
+   "t": 1796123916818,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 84,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel19",
+   "t": 1796123917017,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 85,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel20",
+   "t": 1796123917218,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 86,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel21",
+   "t": 1796123917416,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 87,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel22",
+   "t": 1796123917617,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 88,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel23",
+   "t": 1796123917820,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 89,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel24",
+   "t": 1796123918019,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 90,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel25",
+   "t": 1796123918218,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 91,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买coffee-wheel26",
+   "t": 1796123918417,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 92,
+   "kind": "click",
+   "x": 71,
+   "y": 574.5,
+   "label": "真实点击买 coffee(375)",
+   "t": 1796123918718,
+   "dispatchMs": 14,
+   "downMs": 13,
+   "upMs": 1,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+   "rect": {
+    "x": 1,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 71,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 6,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 93,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买phone-wheel1",
+   "t": 1796123920099,
+   "deltaX": -260,
+   "deltaY": 0
+  },
+  {
+   "seq": 94,
+   "kind": "click",
+   "x": 219,
+   "y": 574.5,
+   "label": "真实点击买 phone(375)",
+   "t": 1796123920272,
+   "dispatchMs": 15,
+   "downMs": 12,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"phone\"]",
+   "rect": {
+    "x": 149,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 219,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 161,
+     "y": 573,
+     "w": 122,
+     "h": 18
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 95,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买water-wheel1",
+   "t": 1796123921667,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 96,
+   "kind": "click",
+   "x": 81,
+   "y": 574.5,
+   "label": "真实点击买 water(375)",
+   "t": 1796123921837,
+   "dispatchMs": 11,
+   "downMs": 9,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"water\"]",
+   "rect": {
+    "x": 11,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 81,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 8,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 97,
+   "kind": "click",
+   "x": 224,
+   "y": 574.5,
+   "label": "真实点击买 toilet(375)",
+   "t": 1796123923206,
+   "dispatchMs": 18,
+   "downMs": 16,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"toilet\"]",
+   "rect": {
+    "x": 154,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 224,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 154,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 98,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买chair-wheel1",
+   "t": 1796123924600,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 99,
+   "kind": "click",
+   "x": 81,
+   "y": 574.5,
+   "label": "真实点击买 chair(375)",
+   "t": 1796123924771,
+   "dispatchMs": 14,
+   "downMs": 11,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"chair\"]",
+   "rect": {
+    "x": 11,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 81,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 8,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 100,
+   "kind": "click",
+   "x": 224,
+   "y": 574.5,
+   "label": "真实点击买 group(375)",
+   "t": 1796123926119,
+   "dispatchMs": 4,
+   "downMs": 2,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"group\"]",
+   "rect": {
+    "x": 154,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 224,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 154,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 101,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买meeting-wheel1",
+   "t": 1796123927500,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 102,
+   "kind": "click",
+   "x": 81,
+   "y": 574.5,
+   "label": "真实点击买 meeting(375)",
+   "t": 1796123927675,
+   "dispatchMs": 17,
+   "downMs": 14,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"meeting\"]",
+   "rect": {
+    "x": 11,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 81,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 8,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 103,
+   "kind": "click",
+   "x": 224,
+   "y": 574.5,
+   "label": "真实点击买 deep(375)",
+   "t": 1796123929038,
+   "dispatchMs": 14,
+   "downMs": 11,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"deep\"]",
+   "rect": {
+    "x": 154,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 224,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 154,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 104,
+   "kind": "wheel",
+   "x": 187.5,
+   "y": 574.5,
+   "label": "买retire-wheel1",
+   "t": 1796123930417,
+   "deltaX": 260,
+   "deltaY": 0
+  },
+  {
+   "seq": 105,
+   "kind": "click",
+   "x": 291,
+   "y": 574.5,
+   "label": "真实点击买 retire(375)",
+   "t": 1796123930588,
+   "dispatchMs": 13,
+   "downMs": 9,
+   "upMs": 4,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"retire\"]",
+   "rect": {
+    "x": 221,
+    "y": 508,
+    "w": 140,
+    "h": 133,
+    "cx": 291,
+    "cy": 574.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable",
+    "rect": {
+     "x": 221,
+     "y": 508,
+     "w": 140,
+     "h": 133
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  }
+ ],
+ "shots": []
+}

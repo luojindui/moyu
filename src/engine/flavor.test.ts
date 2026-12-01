@@ -12,8 +12,8 @@ describe("文案池", () => {
     }
   });
 
-  it("未购买（level 0）与未知 id 无文案", () => {
-    expect(flavorFor("coffee", 0)).toBeNull();
+  it("Lv0 也展示第一句彩蛋（商店卡片两行恒满，不留空白）；未知 id 无文案", () => {
+    expect(flavorFor("coffee", 0)).toBe(flavorFor("coffee", 1));
     expect(flavorFor("nope", 5)).toBeNull();
   });
 
