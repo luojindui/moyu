@@ -1,0 +1,117 @@
+  家具 plant: owned=true
+  家具 lamp: owned=true
+  家具 rug: owned=true
+  家具 fridge: owned=true
+  家具 chair: owned=true
+  家具 aquarium: owned=true
+  家具 projector: owned=true
+  家具 catbed: owned=true
+390 量测完成 fabs=[["btn-arcade",284,561,44,44],["btn-team",336,561,44,44],["btn-mute",284,613,44,44],["btn-journal",336,613,44,44]]
+375 量测完成 canvas={"x":0,"y":55.2,"w":375,"h":454,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":375,"clientW":375,"scrollH":454,"clientH":454}
+1280 量测完成 canvas={"x":190,"y":75,"w":900,"h":551,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":900,"clientW":900,"scrollH":551,"clientH":551}
+老板结果可见 850.8ms；文本「王总：屏幕挺干净啊。 +90」
+{
+ "boss": {
+  "tell": "有人过来了——他一路盯着别人的屏幕走过来",
+  "box": {
+   "x": 15.59375,
+   "y": 426,
+   "w": 358.796875,
+   "h": 227
+  },
+  "options": [
+   {
+    "choice": "act-busy",
+    "label": "立刻装忙",
+    "rect": {
+     "x": 28.59375,
+     "y": 465,
+     "w": 332.796875,
+     "h": 48
+    }
+   },
+   {
+    "choice": "switch-screen",
+    "label": "切到工作界面",
+    "rect": {
+     "x": 28.59375,
+     "y": 523,
+     "w": 332.796875,
+     "h": 48
+    }
+   },
+   {
+    "choice": "keep-slacking",
+    "label": "继续摸鱼",
+    "rect": {
+     "x": 28.59375,
+     "y": 581,
+     "w": 332.796875,
+     "h": 48
+    }
+   }
+  ],
+  "picked": "switch-screen",
+  "resultText": "王总：屏幕挺干净啊。 +90",
+  "visibleMs": 850.8,
+  "moyuDelta": 93.21
+ },
+ "version": {
+  "aboutVersion": "v1.0.7 · 2026-11-27"
+ },
+ "decor": {
+  "bought": [
+   {
+    "id": "plant",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "lamp",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "rug",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "fridge",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "chair",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "aquarium",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "projector",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "catbed",
+    "ok": true,
+    "hitOk": true
+   }
+  ],
+  "owned": [
+   "plant",
+   "lamp",
+   "rug",
+   "fridge",
+   "chair",
+   "aquarium",
+   "projector",
+   "catbed"
+  ]
+ },
+ "errors": []
+}

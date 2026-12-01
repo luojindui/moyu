@@ -31,6 +31,16 @@ export const SCENE_METRICS = {
   workerSeatOverlapU: 0.16, // 必须 < 桌板厚度 0.26：底边藏在桌板内，超出就会把脚露到桌下
 } as const;
 
+/**
+ * 精灵按 16px 整数倍吸附后的实际绘制高度（虚拟像素，和 u 同网格）。
+ * SpriteGrid.draw 会把目标边长吸附到 16 的整数倍；定位时用这个真实高度做“底边锚定”，
+ * 否则“名义高度-实际高度”的差值会露在目标线外（曾导致人物脚/饮水机悬空）。
+ */
+export function snappedSpriteHeightU(sizeU: number, scale: number): number {
+  const k = Math.max(1, Math.round((sizeU * 16 * scale) / 16));
+  return (16 * k) / scale;
+}
+
 export const SPRITE_MAP = {
   worker: { typingRow: 2, drinkingRow: 5, walkRow: 0 },
   computer: { screenRow: 0 },
@@ -142,6 +152,9 @@ export class Scene {
       ctx.fillRect(x0, y0, Math.max(0, x1 - x0), Math.max(0, y1 - y0));
     };
 
+    // 矮屏判定（按墙高）：窗户/墙饰/台灯/鱼缸共用同一判定
+    const shortView = groundY < 7 * 16;
+
     // ================= 背景 =================
     // 墙面 + 竖条纹 + 护墙板
     R(0, 0, vw, groundY, "#454c6e");
@@ -163,9 +176,11 @@ export class Scene {
 
     // 窗户（左）
     const winX = 1.5 * u;
-    const winY = 1.5 * u;
+    // 矮屏：窗户上移 0.7u、缩高 0.2u —— 让窗与窗帘底边高于台灯罩顶，
+    // 避免 375/1280 台灯罩压住右窗帘（P2 回归项），同时给工位留出墙面
+    const winY = (shortView ? 0.8 : 1.5) * u;
     const winW = 3.2 * u; // 原 3.6u：画面最大最亮物体，缩小降抢戏
-    const winH = 2.1 * u;
+    const winH = (shortView ? 1.9 : 2.1) * u;
     R(winX - 0.35 * u, winY - 0.35 * u, winW + 0.7 * u, winH + 0.7 * u, "#262b42");
     R(winX, winY, winW, winH, "#5fa9d6");
     R(winX, winY, winW, winH * 0.42, "#8ec4e8");
@@ -179,7 +194,8 @@ export class Scene {
 
     // 挂钟（右上）
     const clockX = vw - 1.9 * u;
-    const clockY = (this.w / this.scale < 120 ? 1.2 : 2) * u;
+    // 2.1u：与吊装投影仪机身（body bottom = 1.55u）留 0.1u 余量，避免相切（P3）
+    const clockY = (this.w / this.scale < 120 ? 1.3 : 2.1) * u;
     ctx.fillStyle = "#e8e2d0";
     ctx.beginPath();
     ctx.arc(clockX * s, clockY * s, 0.45 * u * s, 0, Math.PI * 2);
@@ -212,7 +228,6 @@ export class Scene {
     }
 
     // 公告板（右墙中部，避开饮水机）
-    const shortView = groundY < 7 * 16;
     // 矮屏（桌面/平板横屏）：墙饰整体上移，把墙面下半区让给家具，避免墙饰与家具互压
     const boardX = shortView ? vw - 5.7 * u : vw - 3.9 * u;
     const boardY = shortView ? 2.2 * u : Math.min(4.6 * u, groundY - 4.4 * u);
@@ -224,11 +239,12 @@ export class Scene {
     R(boardX + 0.25 * u * bws, boardY + 0.28 * u * bws, 0.75 * u * bws, 0.18 * u * bws, "#c05a4a");
     R(boardX + 0.25 * u * bws, boardY + 0.6 * u * bws, 1.3 * u * bws, 0.11 * u * bws, "#8a7a58");
     R(boardX + 0.25 * u * bws, boardY + 0.8 * u * bws, 1 * u * bws, 0.11 * u * bws, "#8a7a58");
-    R(boardX + 1.55 * u * bws, boardY + 0.3 * u * bws, 0.75 * u * bws, 0.55 * u * bws, "#f3e27a");
+    // 便签左移 0.05u：右缘不再超板框 2px（P3）
+    R(boardX + 1.5 * u * bws, boardY + 0.3 * u * bws, 0.75 * u * bws, 0.55 * u * bws, "#f3e27a");
     R(boardX + 1.62 * u * bws, boardY + 0.85 * u * bws, 0.4 * u * bws, 0.36 * u * bws, "#9fe0a0");
     if (this.note) {
       // 便签文字按便签内宽截断（原来固定 8 字会溢出 25px、压到深色墙上读不清）
-      const noteMaxW = 0.7 * u * bws * s - 4 * s;
+      const noteMaxW = 0.67 * u * bws * s - 2 * s;
       ctx.font = `bold ${Math.max(8, Math.round(1.1 * s))}px system-ui`;
       ctx.textAlign = "left";
       let txt = "";
@@ -236,8 +252,9 @@ export class Scene {
         if (ctx.measureText(txt + ch).width > noteMaxW) break;
         txt += ch;
       }
-      const nx = Math.round((boardX + 1.62 * u * bws) * s);
-      const ny = Math.round((boardY + 0.42 * u * bws) * s);
+      // nx/ny：文字上沿落在便签内、右侧不越板框（P3，实测原来上沿高出 1.5px）
+      const nx = Math.round((boardX + 1.58 * u * bws) * s);
+      const ny = Math.round((boardY + 0.52 * u * bws) * s);
       ctx.lineWidth = Math.max(1, s * 0.4);
       ctx.strokeStyle = "rgba(58,48,32,0.55)";
       ctx.strokeText(txt, nx, ny);
@@ -304,9 +321,7 @@ export class Scene {
     // 饮水机（右墙脚，桌子右侧）：2u 高、底边贴地（用户反馈：之前太小）
     const COOLER_SIZE = SCENE_METRICS.coolerSizeU * u;
     const coolerX = vw - 2.15 * u;
-    const coolerSnapK = Math.max(1, Math.round((COOLER_SIZE * s) / 16));
-    const coolerDrawnH = (16 * coolerSnapK) / s;
-    const coolerY = groundY - coolerDrawnH; // 精确贴地（原来会浮 4-7px）
+    const coolerY = groundY - snappedSpriteHeightU(SCENE_METRICS.coolerSizeU, s); // 精确贴地（原来会浮 4-7px）
     // 接触阴影
     ctx.globalAlpha = 0.28;
     R(coolerX + 0.15 * u, groundY - 0.12 * u, COOLER_SIZE * 0.75, 0.28 * u, "#262b42");
@@ -323,9 +338,7 @@ export class Scene {
     // 人物略偏左，显示器偏右：形成"坐在桌前偏一侧"的自然构图，互不遮挡太多
     const wkrX = vw / 2 - WORKER_SIZE / 2 - 0.18 * u;
     // 坐姿锚定：按"整数吸附后的真实高度"算 y，保证底边精确落在桌板厚度之内（不会露出脚）
-    const wkrSnapK = Math.max(1, Math.round((WORKER_SIZE * s) / 16));
-    const wkrDrawnH = (16 * wkrSnapK) / s; // 实际绘制高度（虚拟单位）
-    const wkrY = deskY + SCENE_METRICS.workerSeatOverlapU * u - wkrDrawnH;
+    const wkrY = deskY + SCENE_METRICS.workerSeatOverlapU * u - snappedSpriteHeightU(SCENE_METRICS.workerSizeU, s);
     const activeWorker = this.sprites.workers?.[this.palette % (this.sprites.workers.length || 1)] ?? worker;
     if (activeWorker) {
       activeWorker.draw(ctx, this.workerCol, row, wkrX, wkrY, s, WORKER_SIZE);
@@ -356,17 +369,17 @@ export class Scene {
 
     // 键盘由人物/显示器精灵自带，不再手绘（避免双键盘重叠）
 
-    // 桌面小物：马克杯 + 文件堆
-    R(deskX + deskW - 0.62 * u, deskY - 0.44 * u, 0.36 * u, 0.44 * u, "#ddd6c6");
-    R(deskX + deskW - 0.54 * u, deskY - 0.33 * u, 0.18 * u, 0.18 * u, "#4a3021");
-    R(deskX + 0.22 * u, deskY - 0.26 * u, 0.62 * u, 0.26 * u, "#cfd6e6");
-    R(deskX + 0.28 * u, deskY - 0.38 * u, 0.5 * u, 0.16 * u, "#e8eefc");
+    // 桌面小物：马克杯 + 文件堆（都放在桌面左侧，避开显示器精灵自带的键盘）
+    R(deskX + 0.02 * u, deskY - 0.44 * u, 0.34 * u, 0.44 * u, "#ddd6c6"); // 杯子
+    R(deskX + 0.10 * u, deskY - 0.33 * u, 0.16 * u, 0.18 * u, "#4a3021"); // 咖啡
+    R(deskX + 0.42 * u, deskY - 0.26 * u, 0.40 * u, 0.26 * u, "#cfd6e6"); // 文件堆
+    R(deskX + 0.47 * u, deskY - 0.38 * u, 0.30 * u, 0.16 * u, "#e8eefc"); // 最上面一张
 
     // ===== 前景层（在桌子之后绘制，形成"靠近镜头"的层次）=====
     // 桌面小物接触阴影（让马克杯/文件不"贴"在桌面上）
     ctx.globalAlpha = 0.2;
-    R(deskX + deskW - 0.6 * u, deskY + 0.22 * u, 0.34 * u, 0.06 * u, "#4a3021");
-    R(deskX + 0.24 * u, deskY + 0.2 * u, 0.6 * u, 0.06 * u, "#4a3021");
+    R(deskX + 0.04 * u, deskY + 0.22 * u, 0.32 * u, 0.06 * u, "#4a3021");
+    R(deskX + 0.44 * u, deskY + 0.2 * u, 0.38 * u, 0.06 * u, "#4a3021");
     ctx.globalAlpha = 1;
 
 
@@ -539,8 +552,9 @@ export class Scene {
 
     // 工位猫窝（桌下地面）：窝 + 一只猫
     if (has("catbed")) {
-      const bx = vw / 2 - 0.15 * u; // 中偏右一点，避开桌下横撑
-      const by = groundY - 0.78 * u; // 底边 0.03u 内贴地
+      // bx 左移 0.09u：不再被右侧桌腿压 1.5px；by 抬 0.015u：窝底离地 2px → 0.7px
+      const bx = vw / 2 - 0.24 * u;
+      const by = groundY - 0.765 * u;
       ctx.globalAlpha = 0.24;
       R(bx - 0.05 * u, groundY + 0.16 * u, 1.52 * u, 0.22 * u, "#262b42"); // 接触阴影
       ctx.globalAlpha = 1;
@@ -552,8 +566,15 @@ export class Scene {
       const wobble = reduceMotion ? 0 : Math.sin(performance.now() / 420) * 0.06;
       R(bx + 0.3 * u, by + 0.06 * u, 0.75 * u, 0.32 * u, "#f0d8b8"); // 身体
       R(bx + 0.85 * u, by - 0.02 * u, 0.34 * u, 0.3 * u, "#f0d8b8"); // 头
+      // 耳朵：让“猫”不再是面包/枕头（P3 辨识度）
+      R(bx + 0.88 * u, by - 0.11 * u, 0.1 * u, 0.1 * u, "#f0d8b8");
+      R(bx + 1.04 * u, by - 0.11 * u, 0.1 * u, 0.1 * u, "#f0d8b8");
       R(bx + 0.92 * u, by + 0.06 * u, 0.07 * u, 0.09 * u, "#3a3020"); // 眼
+      // 胡须（1u 内极细两条）
+      R(bx + 0.74 * u, by + 0.1 * u, 0.11 * u, 0.03 * u, "#e2c9a8");
+      R(bx + 1.19 * u, by + 0.1 * u, 0.11 * u, 0.03 * u, "#e2c9a8");
       R(bx + 0.06 * u, by + 0.18 * u + wobble * u, 0.34 * u, 0.1 * u, "#f0d8b8"); // 尾巴
+      R(bx + 0.02 * u, by + 0.10 * u + wobble * u, 0.12 * u, 0.1 * u, "#f0d8b8"); // 尾巴上翘一段
     }
   }
 

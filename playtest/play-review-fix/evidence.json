@@ -1,0 +1,7600 @@
+{
+ "startedAt": "2026-12-01T09:17:03.487Z",
+ "url": "http://127.0.0.1:5173/",
+ "version": {
+  "aboutVersion": "v1.0.7 · 2026-11-27"
+ },
+ "decor": {
+  "bought": [
+   {
+    "id": "plant",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "lamp",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "rug",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "fridge",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "chair",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "aquarium",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "projector",
+    "ok": true,
+    "hitOk": true
+   },
+   {
+    "id": "catbed",
+    "ok": true,
+    "hitOk": true
+   }
+  ],
+  "owned": [
+   "plant",
+   "lamp",
+   "rug",
+   "fridge",
+   "chair",
+   "aquarium",
+   "projector",
+   "catbed"
+  ]
+ },
+ "ui": {
+  "v390": {
+   "vp": {
+    "w": 390,
+    "h": 844,
+    "dpr": 2,
+    "scrollW": 390
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 844,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 844,
+    "clientH": 844
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "canvasScaleGuess": {
+    "byWidth": 3,
+    "byHeight": 4,
+    "scale": 3
+   },
+   "hudSub": {
+    "x": 12,
+    "y": 45,
+    "w": 366,
+    "h": 20,
+    "radius": "0px",
+    "fontSize": "14px",
+    "display": "flex",
+    "overflow": "hidden",
+    "scrollW": 366,
+    "clientW": 366,
+    "scrollH": 20,
+    "clientH": 20
+   },
+   "hudSubOverflow": false,
+   "hudRank": {
+    "x": 178.2,
+    "y": 45,
+    "w": 74,
+    "h": 20,
+    "radius": "0px",
+    "fontSize": "14px",
+    "display": "block",
+    "overflow": "hidden",
+    "scrollW": 74,
+    "clientW": 74,
+    "scrollH": 20,
+    "clientH": 20
+   },
+   "rankClipped": false,
+   "hudCombo": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "radius": "999px",
+    "fontSize": "12px",
+    "display": "none",
+    "overflow": "visible",
+    "scrollW": 0,
+    "clientW": 0,
+    "scrollH": 0,
+    "clientH": 0
+   },
+   "fabBox": {
+    "x": 284,
+    "y": 561,
+    "w": 96,
+    "h": 96,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "grid",
+    "overflow": "visible",
+    "scrollW": 96,
+    "clientW": 96,
+    "scrollH": 96,
+    "clientH": 96
+   },
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "text": "🎮3",
+     "x": 284,
+     "y": 561,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-arcade",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "x": 309,
+       "y": 564,
+       "w": 16,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-team",
+     "text": "👥精力10",
+     "x": 336,
+     "y": 561,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-team",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "energy-badge",
+       "text": "精力100",
+       "x": 339,
+       "y": 586,
+       "w": 39.4,
+       "h": 16,
+       "inside": true
+      },
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "x": 349,
+       "y": 564,
+       "w": 28,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-mute",
+     "text": "🔊",
+     "x": 284,
+     "y": 613,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-mute",
+      "cls": "fab"
+     },
+     "badges": []
+    },
+    {
+     "id": "btn-journal",
+     "text": "📔",
+     "x": 336,
+     "y": 613,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-journal",
+      "cls": "fab has-reward"
+     },
+     "badges": []
+    }
+   ],
+   "shopCards": [
+    {
+     "id": "coffee",
+     "x": 8,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "18"
+    },
+    {
+     "id": "phone",
+     "x": 156,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "58"
+    },
+    {
+     "id": "water",
+     "x": 304,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "115"
+    },
+    {
+     "id": "toilet",
+     "x": 452,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "600"
+    },
+    {
+     "id": "chair",
+     "x": 600,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "800"
+    },
+    {
+     "id": "group",
+     "x": 748,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "4000"
+    },
+    {
+     "id": "meeting",
+     "x": 896,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "2.50万"
+    },
+    {
+     "id": "deep",
+     "x": 1044,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "15.00万"
+    },
+    {
+     "id": "retire",
+     "x": 1192,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "100.00万"
+    }
+   ],
+   "shopHint": {
+    "x": 8,
+    "y": 815,
+    "w": 374,
+    "h": 21,
+    "radius": "0px",
+    "fontSize": "12px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 374,
+    "clientW": 374,
+    "scrollH": 21,
+    "clientH": 21
+   },
+   "toasts": {
+    "y": 150,
+    "h": 40.3,
+    "show": true
+   },
+   "modalRects": {
+    "cards": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "team": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "journal": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "arcade": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "welcome": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "boss-choice": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   },
+   "cardHeightSet": [
+    136
+   ]
+  },
+  "v375": {
+   "vp": {
+    "w": 375,
+    "h": 667,
+    "dpr": 2,
+    "scrollW": 375
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 667,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 667,
+    "clientH": 667
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.2,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 110,
+    "clientH": 53
+   },
+   "shop": {
+    "x": 0,
+    "y": 509,
+    "w": 375,
+    "h": 158,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 156,
+    "clientH": 156
+   },
+   "canvas": {
+    "x": 0,
+    "y": 55.2,
+    "w": 375,
+    "h": 454,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 454,
+    "clientH": 454
+   },
+   "canvasScaleGuess": {
+    "byWidth": 3,
+    "byHeight": 3,
+    "scale": 3
+   },
+   "hudSub": {
+    "x": 10,
+    "y": 32.2,
+    "w": 355,
+    "h": 17,
+    "radius": "0px",
+    "fontSize": "12px",
+    "display": "flex",
+    "overflow": "hidden",
+    "scrollW": 355,
+    "clientW": 355,
+    "scrollH": 17,
+    "clientH": 17
+   },
+   "hudSubOverflow": false,
+   "hudRank": {
+    "x": 152.6,
+    "y": 32.2,
+    "w": 63.6,
+    "h": 17,
+    "radius": "0px",
+    "fontSize": "12px",
+    "display": "block",
+    "overflow": "hidden",
+    "scrollW": 64,
+    "clientW": 64,
+    "scrollH": 17,
+    "clientH": 17
+   },
+   "rankClipped": false,
+   "hudCombo": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "radius": "999px",
+    "fontSize": "12px",
+    "display": "none",
+    "overflow": "visible",
+    "scrollW": 0,
+    "clientW": 0,
+    "scrollH": 0,
+    "clientH": 0
+   },
+   "fabBox": {
+    "x": 269,
+    "y": 401,
+    "w": 96,
+    "h": 96,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "grid",
+    "overflow": "visible",
+    "scrollW": 96,
+    "clientW": 96,
+    "scrollH": 96,
+    "clientH": 96
+   },
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "text": "🎮3",
+     "x": 269,
+     "y": 401,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-arcade",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "x": 294,
+       "y": 404,
+       "w": 16,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-team",
+     "text": "👥精力10",
+     "x": 321,
+     "y": 401,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-team",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "energy-badge",
+       "text": "精力100",
+       "x": 324,
+       "y": 426,
+       "w": 39.4,
+       "h": 16,
+       "inside": true
+      },
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "x": 334,
+       "y": 404,
+       "w": 28,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-mute",
+     "text": "🔊",
+     "x": 269,
+     "y": 453,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-mute",
+      "cls": "fab"
+     },
+     "badges": []
+    },
+    {
+     "id": "btn-journal",
+     "text": "📔",
+     "x": 321,
+     "y": 453,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-journal",
+      "cls": "fab has-reward"
+     },
+     "badges": []
+    }
+   ],
+   "shopCards": [
+    {
+     "id": "coffee",
+     "x": 6,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "18"
+    },
+    {
+     "id": "phone",
+     "x": 154,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "58"
+    },
+    {
+     "id": "water",
+     "x": 302,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "115"
+    },
+    {
+     "id": "toilet",
+     "x": 450,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "600"
+    },
+    {
+     "id": "chair",
+     "x": 598,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "800"
+    },
+    {
+     "id": "group",
+     "x": 746,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "4000"
+    },
+    {
+     "id": "meeting",
+     "x": 894,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "2.50万"
+    },
+    {
+     "id": "deep",
+     "x": 1042,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "15.00万"
+    },
+    {
+     "id": "retire",
+     "x": 1190,
+     "y": 516,
+     "w": 140,
+     "h": 125,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "100.00万"
+    }
+   ],
+   "shopHint": {
+    "x": 6,
+    "y": 641,
+    "w": 363,
+    "h": 21,
+    "radius": "0px",
+    "fontSize": "12px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 363,
+    "clientW": 363,
+    "scrollH": 21,
+    "clientH": 21
+   },
+   "toasts": {
+    "y": 142,
+    "h": 40.3,
+    "show": false
+   },
+   "modalRects": {
+    "cards": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "team": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "journal": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "arcade": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "welcome": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "boss-choice": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   },
+   "cardHeightSet": [
+    125
+   ]
+  },
+  "v1280": {
+   "vp": {
+    "w": 1280,
+    "h": 800,
+    "dpr": 2,
+    "scrollW": 1280
+   },
+   "app": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 800,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 800,
+    "clientH": 800
+   },
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "shop": {
+    "x": 190,
+    "y": 625.5,
+    "w": 900,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   },
+   "canvasScaleGuess": {
+    "byWidth": 7,
+    "byHeight": 4,
+    "scale": 4
+   },
+   "hudSub": {
+    "x": 202,
+    "y": 45,
+    "w": 876,
+    "h": 20,
+    "radius": "0px",
+    "fontSize": "14px",
+    "display": "flex",
+    "overflow": "hidden",
+    "scrollW": 876,
+    "clientW": 876,
+    "scrollH": 20,
+    "clientH": 20
+   },
+   "hudSubOverflow": false,
+   "hudRank": {
+    "x": 368.2,
+    "y": 45,
+    "w": 74,
+    "h": 20,
+    "radius": "0px",
+    "fontSize": "14px",
+    "display": "block",
+    "overflow": "hidden",
+    "scrollW": 74,
+    "clientW": 74,
+    "scrollH": 20,
+    "clientH": 20
+   },
+   "rankClipped": false,
+   "hudCombo": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "radius": "999px",
+    "fontSize": "12px",
+    "display": "none",
+    "overflow": "visible",
+    "scrollW": 0,
+    "clientW": 0,
+    "scrollH": 0,
+    "clientH": 0
+   },
+   "fabBox": {
+    "x": 984,
+    "y": 517,
+    "w": 96,
+    "h": 96,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "grid",
+    "overflow": "visible",
+    "scrollW": 96,
+    "clientW": 96,
+    "scrollH": 96,
+    "clientH": 96
+   },
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "text": "🎮3",
+     "x": 984,
+     "y": 517,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-arcade",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "x": 1009,
+       "y": 520,
+       "w": 16,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-team",
+     "text": "👥精力10",
+     "x": 1036,
+     "y": 517,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-team",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "energy-badge",
+       "text": "精力100",
+       "x": 1039,
+       "y": 542,
+       "w": 39.4,
+       "h": 16,
+       "inside": true
+      },
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "x": 1049,
+       "y": 520,
+       "w": 28,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-mute",
+     "text": "🔊",
+     "x": 984,
+     "y": 569,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-mute",
+      "cls": "fab"
+     },
+     "badges": []
+    },
+    {
+     "id": "btn-journal",
+     "text": "📔",
+     "x": 1036,
+     "y": 569,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-journal",
+      "cls": "fab has-reward"
+     },
+     "badges": []
+    }
+   ],
+   "shopCards": [
+    {
+     "id": "coffee",
+     "x": 198,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "18"
+    },
+    {
+     "id": "phone",
+     "x": 346,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "58"
+    },
+    {
+     "id": "water",
+     "x": 494,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "115"
+    },
+    {
+     "id": "toilet",
+     "x": 642,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "600"
+    },
+    {
+     "id": "chair",
+     "x": 790,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "800"
+    },
+    {
+     "id": "group",
+     "x": 938,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "4000"
+    },
+    {
+     "id": "meeting",
+     "x": 1086,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "2.50万"
+    },
+    {
+     "id": "deep",
+     "x": 1234,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "15.00万"
+    },
+    {
+     "id": "retire",
+     "x": 1382,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "100.00万"
+    }
+   ],
+   "shopHint": {
+    "x": 198,
+    "y": 771,
+    "w": 884,
+    "h": 21,
+    "radius": "0px",
+    "fontSize": "12px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 884,
+    "clientW": 884,
+    "scrollH": 21,
+    "clientH": 21
+   },
+   "toasts": {
+    "y": 142,
+    "h": 40.3,
+    "show": false
+   },
+   "modalRects": {
+    "cards": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "team": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "journal": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "arcade": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "welcome": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "boss-choice": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   },
+   "cardHeightSet": [
+    136
+   ]
+  },
+  "v390dsf1": {
+   "vp": {
+    "w": 390,
+    "h": 844,
+    "dpr": 1,
+    "scrollW": 390
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 844,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 844,
+    "clientH": 844
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "canvasScaleGuess": {
+    "byWidth": 3,
+    "byHeight": 4,
+    "scale": 3
+   },
+   "hudSub": {
+    "x": 12,
+    "y": 45,
+    "w": 366,
+    "h": 20,
+    "radius": "0px",
+    "fontSize": "14px",
+    "display": "flex",
+    "overflow": "hidden",
+    "scrollW": 366,
+    "clientW": 366,
+    "scrollH": 20,
+    "clientH": 20
+   },
+   "hudSubOverflow": false,
+   "hudRank": {
+    "x": 178.2,
+    "y": 45,
+    "w": 74,
+    "h": 20,
+    "radius": "0px",
+    "fontSize": "14px",
+    "display": "block",
+    "overflow": "hidden",
+    "scrollW": 74,
+    "clientW": 74,
+    "scrollH": 20,
+    "clientH": 20
+   },
+   "rankClipped": false,
+   "hudCombo": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "radius": "999px",
+    "fontSize": "12px",
+    "display": "none",
+    "overflow": "visible",
+    "scrollW": 0,
+    "clientW": 0,
+    "scrollH": 0,
+    "clientH": 0
+   },
+   "fabBox": {
+    "x": 284,
+    "y": 561,
+    "w": 96,
+    "h": 96,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "grid",
+    "overflow": "visible",
+    "scrollW": 96,
+    "clientW": 96,
+    "scrollH": 96,
+    "clientH": 96
+   },
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "text": "🎮3",
+     "x": 284,
+     "y": 561,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-arcade",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "arcade-badge",
+       "text": "3",
+       "x": 309,
+       "y": 564,
+       "w": 16,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-team",
+     "text": "👥精力10",
+     "x": 336,
+     "y": 561,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-team",
+      "cls": "fab"
+     },
+     "badges": [
+      {
+       "cls": "energy-badge",
+       "text": "精力100",
+       "x": 339,
+       "y": 586,
+       "w": 39.4,
+       "h": 16,
+       "inside": true
+      },
+      {
+       "cls": "talent-badge",
+       "text": "天赋",
+       "x": 349,
+       "y": 564,
+       "w": 28,
+       "h": 16,
+       "inside": true
+      }
+     ]
+    },
+    {
+     "id": "btn-mute",
+     "text": "🔊",
+     "x": 284,
+     "y": 613,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-mute",
+      "cls": "fab"
+     },
+     "badges": []
+    },
+    {
+     "id": "btn-journal",
+     "text": "📔",
+     "x": 336,
+     "y": 613,
+     "w": 44,
+     "h": 44,
+     "radius": "50%",
+     "fontSize": "20px",
+     "hit": {
+      "tag": "BUTTON",
+      "id": "btn-journal",
+      "cls": "fab has-reward"
+     },
+     "badges": []
+    }
+   ],
+   "shopCards": [
+    {
+     "id": "coffee",
+     "x": 8,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "18"
+    },
+    {
+     "id": "phone",
+     "x": 156,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "58"
+    },
+    {
+     "id": "water",
+     "x": 304,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "Lv.1",
+     "cost": "115"
+    },
+    {
+     "id": "toilet",
+     "x": 452,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "600"
+    },
+    {
+     "id": "chair",
+     "x": 600,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "800"
+    },
+    {
+     "id": "group",
+     "x": 748,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "4000"
+    },
+    {
+     "id": "meeting",
+     "x": 896,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "2.50万"
+    },
+    {
+     "id": "deep",
+     "x": 1044,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "15.00万"
+    },
+    {
+     "id": "retire",
+     "x": 1192,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "affordable": true,
+     "disabled": false,
+     "level": "",
+     "cost": "100.00万"
+    }
+   ],
+   "shopHint": {
+    "x": 8,
+    "y": 815,
+    "w": 374,
+    "h": 21,
+    "radius": "0px",
+    "fontSize": "12px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 374,
+    "clientW": 374,
+    "scrollH": 21,
+    "clientH": 21
+   },
+   "toasts": {
+    "y": 150,
+    "h": 60.6,
+    "show": false
+   },
+   "modalRects": {
+    "cards": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "team": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "journal": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "arcade": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "welcome": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "boss-choice": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   },
+   "cardHeightSet": [
+    136
+   ]
+  }
+ },
+ "geo": {
+  "v390": {
+   "scale": 3,
+   "u": 48,
+   "groundY": 417,
+   "groundYU": 8.688,
+   "canvasW": 390,
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12
+   },
+   "deskHighlight": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 3
+   },
+   "fridge": {
+    "x": 11,
+    "y": 393,
+    "w": 45,
+    "h": 99
+   },
+   "lamp": {
+    "x": 113,
+    "y": 326,
+    "w": 35,
+    "h": 15
+   },
+   "board": {
+    "x": 208,
+    "y": 285,
+    "w": 96,
+    "h": 58
+   },
+   "aquarium": {
+    "x": 306,
+    "y": 214,
+    "w": 77,
+    "h": 58
+   },
+   "catbed": {
+    "x": 186,
+    "y": 455,
+    "w": 62,
+    "h": 21
+   },
+   "plantPot": {
+    "x": 67,
+    "y": 463,
+    "w": 36,
+    "h": 29
+   },
+   "rug": {
+    "x": 101,
+    "y": 525,
+    "w": 188,
+    "h": 63
+   },
+   "projector": {
+    "x": 293,
+    "y": 125,
+    "w": 58,
+    "h": 24
+   },
+   "windowGlass": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101
+   },
+   "clock": {
+    "x": 277.19999999999993,
+    "y": 154.20000000000002,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "worker": {
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80
+   },
+   "drawOrder": {
+    "worker": 115,
+    "desk": 118,
+    "pc": 124,
+    "cooler": 114,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "workerBottomBelowDeskBoard": -5,
+   "workerBottomBelowDeskBoardU": -0.104,
+   "workerSeatOverlapVu": 0.146,
+   "monitorOverlapWorker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.479,
+    "hU": 1.333
+   },
+   "coolerBottomAboveGround": 0,
+   "coolerBottomAboveGroundU": 0,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.333,
+   "plantBottomVsGroundU": 0,
+   "aquariumOnWall": 4.58,
+   "boardOnWall": 3.1,
+   "clockOnWall": 6.14,
+   "overlaps": {
+    "clockAquarium": {
+     "w": 14.4,
+     "h": -16.6,
+     "area": 0,
+     "positive": false
+    },
+    "boardAquarium": {
+     "w": -2,
+     "h": -13,
+     "area": 0,
+     "positive": false
+    },
+    "boardClock": {
+     "w": 26.8,
+     "h": -87.6,
+     "area": 0,
+     "positive": false
+    },
+    "aquariumWindow": {
+     "w": -80,
+     "h": 34,
+     "area": 0,
+     "positive": false
+    },
+    "projectorWindow": {
+     "w": -67,
+     "h": 2,
+     "area": 0,
+     "positive": false
+    },
+    "coolerFridge": {
+     "w": -231,
+     "h": 80,
+     "area": 0,
+     "positive": false
+    },
+    "chairWorker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "lampDesk": {
+     "w": 35,
+     "h": -55,
+     "area": 0,
+     "positive": false
+    },
+    "catbedDeskLegs": null,
+    "plantFridge": {
+     "w": -11,
+     "h": 29,
+     "area": 0,
+     "positive": false
+    },
+    "catbedCooler": {
+     "w": -39,
+     "h": 21,
+     "area": 0,
+     "positive": false
+    }
+   },
+   "contactShadowCount": 3,
+   "contactShadowSample": [
+    {
+     "x": 12,
+     "y": 412,
+     "w": 49,
+     "h": 12,
+     "a": 0.26
+    },
+    {
+     "x": 65,
+     "y": 413,
+     "w": 41,
+     "h": 9,
+     "a": 0.24
+    },
+    {
+     "x": 294,
+     "y": 411,
+     "w": 65,
+     "h": 13,
+     "a": 0.28
+    }
+   ],
+   "textOps": 1,
+   "textSample": [
+    {
+     "text": "顶层 · ",
+     "x": 279,
+     "y": 230,
+     "font": "bold 8px system-ui",
+     "color": "#3a3020"
+    }
+   ]
+  },
+  "v375": {
+   "scale": 3,
+   "u": 48,
+   "groundY": 318,
+   "groundYU": 6.625,
+   "canvasW": 375,
+   "desk": {
+    "x": 106,
+    "y": 277.2,
+    "w": 163,
+    "h": 12
+   },
+   "deskHighlight": {
+    "x": 106,
+    "y": 277.2,
+    "w": 163,
+    "h": 4
+   },
+   "fridge": {
+    "x": 11,
+    "y": 274.2,
+    "w": 45,
+    "h": 99
+   },
+   "lamp": {
+    "x": 231,
+    "y": 207.2,
+    "w": 34,
+    "h": 16
+   },
+   "board": null,
+   "aquarium": null,
+   "catbed": {
+    "x": 178,
+    "y": 336.2,
+    "w": 63,
+    "h": 22
+   },
+   "plantPot": {
+    "x": 67,
+    "y": 344.2,
+    "w": 36,
+    "h": 29
+   },
+   "rug": {
+    "x": 94,
+    "y": 406.2,
+    "w": 187,
+    "h": 63
+   },
+   "projector": null,
+   "windowGlass": {
+    "x": 72,
+    "y": 93.2,
+    "w": 154,
+    "h": 92
+   },
+   "clock": {
+    "x": 262.19999999999993,
+    "y": 134.40000000000003,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "worker": {
+    "x": 140,
+    "y": 204.2,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "x": 197,
+    "y": 219.2,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "x": 272,
+    "y": 293.2,
+    "w": 80,
+    "h": 80
+   },
+   "drawOrder": {
+    "worker": 88,
+    "desk": 91,
+    "pc": 97,
+    "cooler": 87,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "workerBottomBelowDeskBoard": -5,
+   "workerBottomBelowDeskBoardU": -0.104,
+   "workerSeatOverlapVu": 0.146,
+   "monitorOverlapWorker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.479,
+    "hU": 1.333
+   },
+   "coolerBottomAboveGround": 0,
+   "coolerBottomAboveGroundU": 0,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.313,
+   "plantBottomVsGroundU": 0,
+   "aquariumOnWall": null,
+   "boardOnWall": null,
+   "clockOnWall": 4.07,
+   "overlaps": {
+    "clockAquarium": null,
+    "boardAquarium": null,
+    "boardClock": null,
+    "aquariumWindow": null,
+    "projectorWindow": null,
+    "coolerFridge": {
+     "w": -216,
+     "h": 80,
+     "area": 0,
+     "positive": false
+    },
+    "chairWorker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "lampDesk": {
+     "w": 34,
+     "h": -54,
+     "area": 0,
+     "positive": false
+    },
+    "catbedDeskLegs": null,
+    "plantFridge": {
+     "w": -11,
+     "h": 29,
+     "area": 0,
+     "positive": false
+    },
+    "catbedCooler": {
+     "w": -31,
+     "h": 22,
+     "area": 0,
+     "positive": false
+    }
+   },
+   "contactShadowCount": 3,
+   "contactShadowSample": [
+    {
+     "x": 12,
+     "y": 313,
+     "w": 49,
+     "h": 12,
+     "a": 0.26
+    },
+    {
+     "x": 65,
+     "y": 314,
+     "w": 41,
+     "h": 10,
+     "a": 0.24
+    },
+    {
+     "x": 279,
+     "y": 312,
+     "w": 65,
+     "h": 13,
+     "a": 0.28
+    }
+   ],
+   "textOps": 0,
+   "textSample": []
+  },
+  "v1280": {
+   "scale": 4,
+   "u": 64,
+   "groundY": 386,
+   "groundYU": 6.031,
+   "canvasW": 900,
+   "desk": {
+    "x": 531,
+    "y": 333,
+    "w": 218,
+    "h": 16
+   },
+   "deskHighlight": {
+    "x": 531,
+    "y": 333,
+    "w": 218,
+    "h": 5
+   },
+   "fridge": {
+    "x": 204,
+    "y": 330,
+    "w": 61,
+    "h": 131
+   },
+   "lamp": {
+    "x": 698,
+    "y": 240,
+    "w": 46,
+    "h": 20
+   },
+   "board": null,
+   "aquarium": null,
+   "catbed": {
+    "x": 628,
+    "y": 412,
+    "w": 83,
+    "h": 29
+   },
+   "plantPot": {
+    "x": 280,
+    "y": 422,
+    "w": 48,
+    "h": 39
+   },
+   "rug": {
+    "x": 515,
+    "y": 506,
+    "w": 250,
+    "h": 83
+   },
+   "projector": null,
+   "windowGlass": {
+    "x": 286,
+    "y": 126,
+    "w": 205,
+    "h": 122
+   },
+   "clock": {
+    "x": 939.6,
+    "y": 180.60000000000002,
+    "w": 57.6,
+    "h": 57.6
+   },
+   "worker": {
+    "x": 577,
+    "y": 247,
+    "w": 96,
+    "h": 96
+   },
+   "pc": {
+    "x": 653,
+    "y": 256,
+    "w": 80,
+    "h": 80
+   },
+   "cooler": {
+    "x": 952,
+    "y": 349,
+    "w": 112,
+    "h": 112
+   },
+   "drawOrder": {
+    "worker": 105,
+    "desk": 108,
+    "pc": 114,
+    "cooler": 104,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "workerBottomBelowDeskBoard": -6,
+   "workerBottomBelowDeskBoardU": -0.094,
+   "workerSeatOverlapVu": 0.156,
+   "monitorOverlapWorker": {
+    "w": 20,
+    "h": 80,
+    "area": 1600,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.313,
+    "hU": 1.25
+   },
+   "coolerBottomAboveGround": 0,
+   "coolerBottomAboveGroundU": 0,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.313,
+   "plantBottomVsGroundU": 0,
+   "aquariumOnWall": null,
+   "boardOnWall": null,
+   "clockOnWall": 3.48,
+   "overlaps": {
+    "clockAquarium": null,
+    "boardAquarium": null,
+    "boardClock": null,
+    "aquariumWindow": null,
+    "projectorWindow": null,
+    "coolerFridge": {
+     "w": -687,
+     "h": 112,
+     "area": 0,
+     "positive": false
+    },
+    "chairWorker": {
+     "w": 20,
+     "h": 80,
+     "area": 1600,
+     "positive": true
+    },
+    "lampDesk": {
+     "w": 46,
+     "h": -73,
+     "area": 0,
+     "positive": false
+    },
+    "catbedDeskLegs": null,
+    "plantFridge": {
+     "w": -15,
+     "h": 39,
+     "area": 0,
+     "positive": false
+    },
+    "catbedCooler": {
+     "w": -241,
+     "h": 29,
+     "area": 0,
+     "positive": false
+    }
+   },
+   "contactShadowCount": 3,
+   "contactShadowSample": [
+    {
+     "x": 17,
+     "y": 379,
+     "w": 65,
+     "h": 17,
+     "a": 0.26
+    },
+    {
+     "x": 86,
+     "y": 381,
+     "w": 55,
+     "h": 12,
+     "a": 0.24
+    },
+    {
+     "x": 772,
+     "y": 378,
+     "w": 86,
+     "h": 18,
+     "a": 0.28
+    }
+   ],
+   "textOps": 0,
+   "textSample": []
+  },
+  "v390dsf1": {
+   "scale": 3,
+   "u": 48,
+   "groundY": 417,
+   "groundYU": 8.688,
+   "canvasW": 390,
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12
+   },
+   "deskHighlight": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 3
+   },
+   "fridge": {
+    "x": 11,
+    "y": 393,
+    "w": 45,
+    "h": 99
+   },
+   "lamp": {
+    "x": 113,
+    "y": 326,
+    "w": 35,
+    "h": 15
+   },
+   "board": {
+    "x": 208,
+    "y": 285,
+    "w": 96,
+    "h": 58
+   },
+   "aquarium": {
+    "x": 306,
+    "y": 214,
+    "w": 77,
+    "h": 58
+   },
+   "catbed": {
+    "x": 186,
+    "y": 455,
+    "w": 62,
+    "h": 21
+   },
+   "plantPot": {
+    "x": 67,
+    "y": 463,
+    "w": 36,
+    "h": 29
+   },
+   "rug": {
+    "x": 101,
+    "y": 525,
+    "w": 188,
+    "h": 63
+   },
+   "projector": {
+    "x": 293,
+    "y": 125,
+    "w": 58,
+    "h": 24
+   },
+   "windowGlass": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101
+   },
+   "clock": {
+    "x": 277.19999999999993,
+    "y": 154.20000000000002,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "worker": {
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80
+   },
+   "drawOrder": {
+    "worker": 115,
+    "desk": 118,
+    "pc": 124,
+    "cooler": 114,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "workerBottomBelowDeskBoard": -5,
+   "workerBottomBelowDeskBoardU": -0.104,
+   "workerSeatOverlapVu": 0.146,
+   "monitorOverlapWorker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.479,
+    "hU": 1.333
+   },
+   "coolerBottomAboveGround": 0,
+   "coolerBottomAboveGroundU": 0,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.333,
+   "plantBottomVsGroundU": 0,
+   "aquariumOnWall": 4.58,
+   "boardOnWall": 3.1,
+   "clockOnWall": 6.14,
+   "overlaps": {
+    "clockAquarium": {
+     "w": 14.4,
+     "h": -16.6,
+     "area": 0,
+     "positive": false
+    },
+    "boardAquarium": {
+     "w": -2,
+     "h": -13,
+     "area": 0,
+     "positive": false
+    },
+    "boardClock": {
+     "w": 26.8,
+     "h": -87.6,
+     "area": 0,
+     "positive": false
+    },
+    "aquariumWindow": {
+     "w": -80,
+     "h": 34,
+     "area": 0,
+     "positive": false
+    },
+    "projectorWindow": {
+     "w": -67,
+     "h": 2,
+     "area": 0,
+     "positive": false
+    },
+    "coolerFridge": {
+     "w": -231,
+     "h": 80,
+     "area": 0,
+     "positive": false
+    },
+    "chairWorker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "lampDesk": {
+     "w": 35,
+     "h": -55,
+     "area": 0,
+     "positive": false
+    },
+    "catbedDeskLegs": null,
+    "plantFridge": {
+     "w": -11,
+     "h": 29,
+     "area": 0,
+     "positive": false
+    },
+    "catbedCooler": {
+     "w": -39,
+     "h": 21,
+     "area": 0,
+     "positive": false
+    }
+   },
+   "contactShadowCount": 3,
+   "contactShadowSample": [
+    {
+     "x": 12,
+     "y": 412,
+     "w": 49,
+     "h": 12,
+     "a": 0.26
+    },
+    {
+     "x": 65,
+     "y": 413,
+     "w": 41,
+     "h": 9,
+     "a": 0.24
+    },
+    {
+     "x": 294,
+     "y": 411,
+     "w": 65,
+     "h": 13,
+     "a": 0.28
+    }
+   ],
+   "textOps": 1,
+   "textSample": [
+    {
+     "text": "顶层 · ",
+     "x": 279,
+     "y": 230,
+     "font": "bold 8px system-ui",
+     "color": "#3a3020"
+    }
+   ]
+  }
+ },
+ "ops": {
+  "v390": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "frame": [
+    [
+     "r",
+     0,
+     0,
+     390,
+     417,
+     "#454c6e",
+     1
+    ],
+    [
+     "r",
+     0,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     96,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     192,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     288,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     384,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     0,
+     253,
+     390,
+     164,
+     "#3f4665",
+     1
+    ],
+    [
+     "r",
+     0,
+     253,
+     390,
+     12,
+     "#586084",
+     1
+    ],
+    [
+     "r",
+     0,
+     393,
+     390,
+     24,
+     "#2e334d",
+     1
+    ],
+    [
+     "r",
+     0,
+     417,
+     390,
+     178,
+     "#6a584a",
+     1
+    ],
+    [
+     "r",
+     0,
+     417,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     0,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     96,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     192,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     288,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     384,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     465,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -14,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     82,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     178,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     274,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     370,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     513,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -29,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     67,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     163,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     259,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     355,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     561,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -43,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     53,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     149,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     245,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     341,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     609,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -58,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     38,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     134,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     230,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     326,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     55,
+     55,
+     187,
+     135,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     72,
+     72,
+     154,
+     101,
+     "#5fa9d6",
+     1
+    ],
+    [
+     "r",
+     72,
+     72,
+     154,
+     42,
+     "#8ec4e8",
+     1
+    ],
+    [
+     "r",
+     91,
+     96,
+     53,
+     17,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     108,
+     87,
+     34,
+     15,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     178,
+     137,
+     45,
+     14,
+     "#dff2ff",
+     1
+    ],
+    [
+     "r",
+     144,
+     72,
+     10,
+     101,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     72,
+     118,
+     154,
+     9,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     36,
+     48,
+     34,
+     144,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "r",
+     228,
+     48,
+     34,
+     144,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "a",
+     298.79999999999995,
+     100.80000000000001,
+     21.6,
+     "#e8e2d0",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     298.79999999999995,
+     100.80000000000001,
+     21.6,
+     "#e8e2d0",
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     85,
+     443,
+     220,
+     77,
+     "#8a5f4a",
+     0.82
+    ],
+    [
+     "r",
+     101,
+     450,
+     188,
+     63,
+     "#a97556",
+     0.82
+    ],
+    [
+     "r",
+     113,
+     460,
+     164,
+     7,
+     "#c08a63",
+     0.82
+    ],
+    [
+     "r",
+     200,
+     202,
+     111,
+     73,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     203,
+     205,
+     105,
+     68,
+     "#5f4529",
+     1
+    ],
+    [
+     "r",
+     208,
+     210,
+     96,
+     58,
+     "#b8a982",
+     1
+    ],
+    [
+     "r",
+     215,
+     219,
+     36,
+     8,
+     "#c05a4a",
+     1
+    ],
+    [
+     "r",
+     215,
+     234,
+     62,
+     5,
+     "#8a7a58",
+     1
+    ],
+    [
+     "r",
+     215,
+     244,
+     48,
+     5,
+     "#8a7a58",
+     1
+    ],
+    [
+     "r",
+     275,
+     220,
+     36,
+     26,
+     "#f3e27a",
+     1
+    ],
+    [
+     "r",
+     281,
+     246,
+     19,
+     17,
+     "#9fe0a0",
+     1
+    ],
+    [
+     "t",
+     "顶层 · ",
+     279,
+     230,
+     "#3a3020",
+     "bold 8px system-ui",
+     1
+    ],
+    [
+     "r",
+     192,
+     0,
+     6,
+     48,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     152,
+     48,
+     86,
+     20,
+     "#4b5271",
+     1
+    ],
+    [
+     "r",
+     125,
+     265,
+     9,
+     58,
+     "#8a8f9c",
+     1
+    ],
+    [
+     "r",
+     113,
+     251,
+     35,
+     15,
+     "#ffd76e",
+     1
+    ],
+    [
+     "r",
+     12,
+     412,
+     49,
+     12,
+     "#262b42",
+     0.26
+    ],
+    [
+     "r",
+     8,
+     316,
+     51,
+     103,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     11,
+     318,
+     45,
+     99,
+     "#d8e3ea",
+     1
+    ],
+    [
+     "r",
+     11,
+     359,
+     45,
+     4,
+     "#9fb0bb",
+     1
+    ],
+    [
+     "r",
+     48,
+     333,
+     5,
+     16,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     48,
+     369,
+     5,
+     21,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     147,
+     237,
+     96,
+     84,
+     "#4a3b52",
+     1
+    ],
+    [
+     "r",
+     147,
+     249,
+     11,
+     72,
+     "#5d4a66",
+     1
+    ],
+    [
+     "r",
+     232,
+     249,
+     11,
+     72,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     159,
+     226,
+     72,
+     14,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     161,
+     229,
+     68,
+     6,
+     "#7d6a94",
+     1
+    ],
+    [
+     "r",
+     302,
+     132,
+     80,
+     65,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     306,
+     139,
+     77,
+     58,
+     "#3f6f8a",
+     1
+    ],
+    [
+     "r",
+     303,
+     134,
+     83,
+     6,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     303,
+     195,
+     83,
+     8,
+     "#6b7880",
+     1
+    ],
+    [
+     "r",
+     315,
+     156,
+     14,
+     8,
+     "#ffd76e",
+     1
+    ],
+    [
+     "r",
+     357,
+     173,
+     13,
+     7,
+     "#ff9e9e",
+     1
+    ],
+    [
+     "r",
+     318,
+     12,
+     18,
+     43,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     320,
+     12,
+     14,
+     43,
+     "#55596b",
+     1
+    ],
+    [
+     "r",
+     293,
+     50,
+     58,
+     24,
+     "#6f7488",
+     1
+    ],
+    [
+     "r",
+     349,
+     56,
+     12,
+     13,
+     "#9fe0ff",
+     1
+    ],
+    [
+     "r",
+     181,
+     424,
+     73,
+     11,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     181,
+     377,
+     72,
+     39,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     183,
+     397,
+     68,
+     19,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     186,
+     380,
+     62,
+     21,
+     "#c47a4f",
+     1
+    ],
+    [
+     "r",
+     198,
+     383,
+     36,
+     15,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     224,
+     379,
+     17,
+     14,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     226,
+     375,
+     5,
+     4,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     233,
+     375,
+     5,
+     4,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     228,
+     383,
+     3,
+     4,
+     "#3a3020",
+     1
+    ],
+    [
+     "r",
+     219,
+     385,
+     5,
+     1,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     241,
+     385,
+     5,
+     1,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     186,
+     391,
+     17,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     184,
+     387,
+     6,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     65,
+     413,
+     41,
+     9,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     65,
+     385,
+     41,
+     34,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     67,
+     388,
+     36,
+     29,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     64,
+     383,
+     42,
+     6,
+     "#8a4f2f",
+     1
+    ],
+    [
+     "r",
+     72,
+     390,
+     26,
+     4,
+     "#4a3021",
+     1
+    ],
+    [
+     "a",
+     85.44,
+     368.5,
+     10.08,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     75.35999999999999,
+     357.94000000000005,
+     9.120000000000001,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     95.51999999999998,
+     357.94000000000005,
+     9.120000000000001,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     80.63999999999999,
+     347.38000000000005,
+     8.64,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     91.67999999999998,
+     348.34000000000003,
+     8.64,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     85.91999999999999,
+     338.26000000000005,
+     7.68,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "r",
+     294,
+     411,
+     65,
+     13,
+     "#262b42",
+     0.28
+    ],
+    [
+     "i",
+     32,
+     0,
+     16,
+     16,
+     287,
+     337,
+     80,
+     80,
+     "watercooler.png",
+     1
+    ],
+    [
+     "i",
+     0,
+     32,
+     16,
+     16,
+     148,
+     248,
+     80,
+     80,
+     "worker-1.png",
+     1
+    ],
+    [
+     "r",
+     118,
+     419,
+     154,
+     17,
+     "#262b42",
+     0.22
+    ],
+    [
+     "r",
+     111,
+     318,
+     168,
+     18,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     113,
+     321,
+     164,
+     12,
+     "#8a6a4a",
+     1
+    ],
+    [
+     "r",
+     113,
+     321,
+     164,
+     3,
+     "#a5825c",
+     1
+    ],
+    [
+     "r",
+     113,
+     333,
+     164,
+     3,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     123,
+     336,
+     12,
+     102,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     255,
+     336,
+     12,
+     102,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     123,
+     421,
+     144,
+     8,
+     "#5d4630",
+     1
+    ],
+    [
+     "i",
+     16,
+     0,
+     16,
+     16,
+     205,
+     263,
+     64,
+     64,
+     "computer.png",
+     1
+    ],
+    [
+     "r",
+     114,
+     299,
+     17,
+     22,
+     "#ddd6c6",
+     1
+    ],
+    [
+     "r",
+     118,
+     305,
+     8,
+     8,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     134,
+     308,
+     19,
+     13,
+     "#cfd6e6",
+     1
+    ],
+    [
+     "r",
+     136,
+     302,
+     14,
+     8,
+     "#e8eefc",
+     1
+    ],
+    [
+     "r",
+     115,
+     331,
+     16,
+     3,
+     "#4a3021",
+     0.2
+    ],
+    [
+     "r",
+     135,
+     330,
+     18,
+     3,
+     "#4a3021",
+     0.2
+    ]
+   ]
+  },
+  "v375": {
+   "canvas": {
+    "x": 0,
+    "y": 55.2,
+    "w": 375,
+    "h": 454,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 454,
+    "clientH": 454
+   },
+   "frame": [
+    [
+     "r",
+     0,
+     0,
+     375,
+     318,
+     "#454c6e",
+     1
+    ],
+    [
+     "r",
+     0,
+     0,
+     48,
+     318,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     96,
+     0,
+     48,
+     318,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     192,
+     0,
+     48,
+     318,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     288,
+     0,
+     48,
+     318,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     0,
+     155,
+     375,
+     163,
+     "#3f4665",
+     1
+    ],
+    [
+     "r",
+     0,
+     155,
+     375,
+     12,
+     "#586084",
+     1
+    ],
+    [
+     "r",
+     0,
+     294,
+     375,
+     24,
+     "#2e334d",
+     1
+    ],
+    [
+     "r",
+     0,
+     318,
+     375,
+     136,
+     "#6a584a",
+     1
+    ],
+    [
+     "r",
+     0,
+     318,
+     375,
+     6,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     0,
+     318,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     96,
+     318,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     192,
+     318,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     288,
+     318,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     366,
+     375,
+     6,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -14,
+     366,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     82,
+     366,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     178,
+     366,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     274,
+     366,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     370,
+     366,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     414,
+     375,
+     6,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -29,
+     414,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     67,
+     414,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     163,
+     414,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     259,
+     414,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     355,
+     414,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     462,
+     375,
+     6,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -43,
+     462,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     53,
+     462,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     149,
+     462,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     245,
+     462,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     341,
+     462,
+     48,
+     6,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     55,
+     22,
+     187,
+     124,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     72,
+     38,
+     154,
+     92,
+     "#5fa9d6",
+     1
+    ],
+    [
+     "r",
+     72,
+     38,
+     154,
+     39,
+     "#8ec4e8",
+     1
+    ],
+    [
+     "r",
+     91,
+     62,
+     53,
+     17,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     108,
+     54,
+     34,
+     14,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     178,
+     103,
+     45,
+     15,
+     "#dff2ff",
+     1
+    ],
+    [
+     "r",
+     144,
+     38,
+     10,
+     92,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     72,
+     79,
+     154,
+     10,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     36,
+     14,
+     34,
+     135,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "r",
+     228,
+     14,
+     34,
+     135,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "a",
+     283.79999999999995,
+     100.80000000000001,
+     21.6,
+     "#e8e2d0",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     283.79999999999995,
+     100.80000000000001,
+     21.6,
+     "#e8e2d0",
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     77,
+     344,
+     221,
+     77,
+     "#8a5f4a",
+     0.82
+    ],
+    [
+     "r",
+     94,
+     351,
+     187,
+     63,
+     "#a97556",
+     0.82
+    ],
+    [
+     "r",
+     106,
+     361,
+     163,
+     8,
+     "#c08a63",
+     0.82
+    ],
+    [
+     "r",
+     184,
+     0,
+     7,
+     48,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     144,
+     48,
+     87,
+     20,
+     "#4b5271",
+     1
+    ],
+    [
+     "r",
+     243,
+     167,
+     8,
+     57,
+     "#8a8f9c",
+     1
+    ],
+    [
+     "r",
+     231,
+     152,
+     34,
+     16,
+     "#ffd76e",
+     1
+    ],
+    [
+     "r",
+     12,
+     313,
+     49,
+     12,
+     "#262b42",
+     0.26
+    ],
+    [
+     "r",
+     8,
+     217,
+     51,
+     103,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     11,
+     219,
+     45,
+     99,
+     "#d8e3ea",
+     1
+    ],
+    [
+     "r",
+     11,
+     260,
+     45,
+     5,
+     "#9fb0bb",
+     1
+    ],
+    [
+     "r",
+     48,
+     234,
+     5,
+     17,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     48,
+     270,
+     5,
+     21,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     140,
+     138,
+     96,
+     84,
+     "#4a3b52",
+     1
+    ],
+    [
+     "r",
+     140,
+     150,
+     10,
+     72,
+     "#5d4a66",
+     1
+    ],
+    [
+     "r",
+     225,
+     150,
+     11,
+     72,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     152,
+     127,
+     72,
+     15,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     154,
+     130,
+     67,
+     6,
+     "#7d6a94",
+     1
+    ],
+    [
+     "r",
+     174,
+     325,
+     73,
+     11,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     174,
+     279,
+     72,
+     38,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     176,
+     298,
+     67,
+     19,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     178,
+     281,
+     63,
+     22,
+     "#c47a4f",
+     1
+    ],
+    [
+     "r",
+     190,
+     284,
+     36,
+     15,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     217,
+     280,
+     16,
+     15,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     218,
+     276,
+     5,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     226,
+     276,
+     5,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     220,
+     284,
+     4,
+     4,
+     "#3a3020",
+     1
+    ],
+    [
+     "r",
+     212,
+     286,
+     5,
+     1,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     233,
+     286,
+     5,
+     1,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     179,
+     291,
+     16,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     177,
+     287,
+     6,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     65,
+     314,
+     41,
+     10,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     65,
+     287,
+     41,
+     33,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     67,
+     289,
+     36,
+     29,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     64,
+     284,
+     42,
+     6,
+     "#8a4f2f",
+     1
+    ],
+    [
+     "r",
+     72,
+     291,
+     26,
+     4,
+     "#4a3021",
+     1
+    ],
+    [
+     "a",
+     85.44,
+     269.8,
+     10.08,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     75.35999999999999,
+     259.24,
+     9.120000000000001,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     95.51999999999998,
+     259.24,
+     9.120000000000001,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     80.63999999999999,
+     248.68000000000004,
+     8.64,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     91.67999999999998,
+     249.64000000000001,
+     8.64,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     85.91999999999999,
+     239.56,
+     7.68,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     279,
+     312,
+     65,
+     13,
+     "#262b42",
+     0.28
+    ],
+    [
+     "i",
+     32,
+     0,
+     16,
+     16,
+     272,
+     238,
+     80,
+     80,
+     "watercooler.png",
+     1
+    ],
+    [
+     "i",
+     16,
+     32,
+     16,
+     16,
+     140,
+     149,
+     80,
+     80,
+     "worker-1.png",
+     1
+    ],
+    [
+     "r",
+     111,
+     320,
+     153,
+     17,
+     "#262b42",
+     0.22
+    ],
+    [
+     "r",
+     103,
+     219,
+     169,
+     18,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     106,
+     222,
+     163,
+     12,
+     "#8a6a4a",
+     1
+    ],
+    [
+     "r",
+     106,
+     222,
+     163,
+     4,
+     "#a5825c",
+     1
+    ],
+    [
+     "r",
+     106,
+     234,
+     163,
+     3,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     116,
+     237,
+     11,
+     102,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     248,
+     237,
+     11,
+     102,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     116,
+     323,
+     144,
+     7,
+     "#5d4630",
+     1
+    ],
+    [
+     "i",
+     0,
+     0,
+     16,
+     16,
+     197,
+     164,
+     64,
+     64,
+     "computer.png",
+     1
+    ],
+    [
+     "r",
+     107,
+     201,
+     16,
+     21,
+     "#ddd6c6",
+     1
+    ],
+    [
+     "r",
+     111,
+     206,
+     7,
+     9,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     126,
+     209,
+     19,
+     13,
+     "#cfd6e6",
+     1
+    ],
+    [
+     "r",
+     128,
+     204,
+     15,
+     7,
+     "#e8eefc",
+     1
+    ],
+    [
+     "r",
+     108,
+     232,
+     15,
+     3,
+     "#4a3021",
+     0.2
+    ],
+    [
+     "r",
+     127,
+     231,
+     18,
+     3,
+     "#4a3021",
+     0.2
+    ]
+   ]
+  },
+  "v1280": {
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   },
+   "frame": [
+    [
+     "r",
+     0,
+     0,
+     900,
+     386,
+     "#454c6e",
+     1
+    ],
+    [
+     "r",
+     0,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     128,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     256,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     384,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     512,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     640,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     768,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     896,
+     0,
+     64,
+     386,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     0,
+     168,
+     900,
+     218,
+     "#3f4665",
+     1
+    ],
+    [
+     "r",
+     0,
+     168,
+     900,
+     16,
+     "#586084",
+     1
+    ],
+    [
+     "r",
+     0,
+     354,
+     900,
+     32,
+     "#2e334d",
+     1
+    ],
+    [
+     "r",
+     0,
+     386,
+     900,
+     165,
+     "#6a584a",
+     1
+    ],
+    [
+     "r",
+     0,
+     386,
+     900,
+     7,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     0,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     128,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     256,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     384,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     512,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     640,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     768,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     896,
+     386,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     450,
+     900,
+     7,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -19,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     109,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     237,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     365,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     493,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     621,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     749,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     877,
+     450,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     514,
+     900,
+     7,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -38,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     90,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     218,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     346,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     474,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     602,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     730,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     858,
+     514,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     578,
+     900,
+     7,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -58,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     70,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     198,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     326,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     454,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     582,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     710,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     838,
+     578,
+     64,
+     7,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     74,
+     29,
+     249,
+     166,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     96,
+     51,
+     205,
+     122,
+     "#5fa9d6",
+     1
+    ],
+    [
+     "r",
+     96,
+     51,
+     205,
+     51,
+     "#8ec4e8",
+     1
+    ],
+    [
+     "r",
+     122,
+     83,
+     70,
+     23,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     144,
+     72,
+     45,
+     19,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     237,
+     138,
+     61,
+     19,
+     "#dff2ff",
+     1
+    ],
+    [
+     "r",
+     192,
+     51,
+     13,
+     122,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     96,
+     106,
+     205,
+     12,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     48,
+     19,
+     45,
+     179,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "r",
+     304,
+     19,
+     45,
+     179,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "a",
+     778.4,
+     134.4,
+     28.8,
+     "#e8e2d0",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     778.4,
+     134.4,
+     28.8,
+     "#e8e2d0",
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     303,
+     421,
+     294,
+     102,
+     "#8a5f4a",
+     0.82
+    ],
+    [
+     "r",
+     325,
+     431,
+     250,
+     83,
+     "#a97556",
+     0.82
+    ],
+    [
+     "r",
+     341,
+     443,
+     218,
+     11,
+     "#c08a63",
+     0.82
+    ],
+    [
+     "r",
+     446,
+     0,
+     8,
+     64,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     392,
+     64,
+     116,
+     27,
+     "#4b5271",
+     1
+    ],
+    [
+     "r",
+     524,
+     184,
+     11,
+     77,
+     "#8a8f9c",
+     1
+    ],
+    [
+     "r",
+     508,
+     165,
+     46,
+     20,
+     "#ffd76e",
+     1
+    ],
+    [
+     "r",
+     17,
+     379,
+     65,
+     17,
+     "#262b42",
+     0.26
+    ],
+    [
+     "r",
+     11,
+     251,
+     67,
+     138,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     14,
+     255,
+     61,
+     131,
+     "#d8e3ea",
+     1
+    ],
+    [
+     "r",
+     14,
+     309,
+     61,
+     6,
+     "#9fb0bb",
+     1
+    ],
+    [
+     "r",
+     64,
+     274,
+     6,
+     22,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     64,
+     322,
+     6,
+     29,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     386,
+     146,
+     128,
+     112,
+     "#4a3b52",
+     1
+    ],
+    [
+     "r",
+     386,
+     162,
+     14,
+     96,
+     "#5d4a66",
+     1
+    ],
+    [
+     "r",
+     500,
+     162,
+     14,
+     96,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     402,
+     132,
+     96,
+     19,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     405,
+     135,
+     90,
+     8,
+     "#7d6a94",
+     1
+    ],
+    [
+     "r",
+     431,
+     396,
+     98,
+     14,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     431,
+     334,
+     96,
+     51,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     435,
+     359,
+     89,
+     26,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     438,
+     337,
+     83,
+     29,
+     "#c47a4f",
+     1
+    ],
+    [
+     "r",
+     454,
+     341,
+     48,
+     20,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     489,
+     335,
+     22,
+     20,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     491,
+     330,
+     6,
+     6,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     501,
+     330,
+     7,
+     6,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     494,
+     341,
+     4,
+     5,
+     "#3a3020",
+     1
+    ],
+    [
+     "r",
+     482,
+     343,
+     7,
+     2,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     511,
+     343,
+     7,
+     2,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     438,
+     346,
+     22,
+     6,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     436,
+     340,
+     8,
+     7,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     86,
+     381,
+     55,
+     12,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     86,
+     344,
+     55,
+     45,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     90,
+     347,
+     48,
+     39,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     86,
+     341,
+     55,
+     8,
+     "#8a4f2f",
+     1
+    ],
+    [
+     "r",
+     96,
+     351,
+     35,
+     5,
+     "#4a3021",
+     1
+    ],
+    [
+     "a",
+     113.91999999999999,
+     321.70000000000005,
+     13.44,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     100.47999999999999,
+     307.62000000000006,
+     12.16,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     127.35999999999999,
+     307.62000000000006,
+     12.16,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     107.51999999999998,
+     293.5400000000001,
+     11.52,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     122.23999999999998,
+     294.82000000000005,
+     11.52,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "a",
+     114.55999999999999,
+     281.38000000000005,
+     10.24,
+     "#4f8f53",
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     772,
+     378,
+     86,
+     18,
+     "#262b42",
+     0.28
+    ],
+    [
+     "i",
+     0,
+     0,
+     16,
+     16,
+     762,
+     274,
+     112,
+     112,
+     "watercooler.png",
+     1
+    ],
+    [
+     "i",
+     48,
+     32,
+     16,
+     16,
+     387,
+     172,
+     96,
+     96,
+     "worker-1.png",
+     1
+    ],
+    [
+     "r",
+     348,
+     389,
+     204,
+     22,
+     "#262b42",
+     0.22
+    ],
+    [
+     "r",
+     337,
+     254,
+     226,
+     24,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     341,
+     258,
+     218,
+     16,
+     "#8a6a4a",
+     1
+    ],
+    [
+     "r",
+     341,
+     258,
+     218,
+     5,
+     "#a5825c",
+     1
+    ],
+    [
+     "r",
+     341,
+     274,
+     218,
+     4,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     354,
+     278,
+     15,
+     136,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     531,
+     278,
+     15,
+     136,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     354,
+     392,
+     192,
+     10,
+     "#5d4630",
+     1
+    ],
+    [
+     "i",
+     48,
+     0,
+     16,
+     16,
+     463,
+     181,
+     80,
+     80,
+     "computer.png",
+     1
+    ],
+    [
+     "r",
+     342,
+     230,
+     22,
+     28,
+     "#ddd6c6",
+     1
+    ],
+    [
+     "r",
+     348,
+     237,
+     10,
+     11,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     368,
+     241,
+     26,
+     17,
+     "#cfd6e6",
+     1
+    ],
+    [
+     "r",
+     371,
+     233,
+     19,
+     11,
+     "#e8eefc",
+     1
+    ],
+    [
+     "r",
+     344,
+     272,
+     20,
+     4,
+     "#4a3021",
+     0.2
+    ],
+    [
+     "r",
+     369,
+     271,
+     25,
+     3,
+     "#4a3021",
+     0.2
+    ]
+   ]
+  },
+  "v390dsf1": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "frame": [
+    [
+     "r",
+     0,
+     0,
+     390,
+     417,
+     "#454c6e",
+     1
+    ],
+    [
+     "r",
+     0,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     96,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     192,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     288,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     384,
+     0,
+     48,
+     417,
+     "#ffffff",
+     0.05
+    ],
+    [
+     "r",
+     0,
+     253,
+     390,
+     164,
+     "#3f4665",
+     1
+    ],
+    [
+     "r",
+     0,
+     253,
+     390,
+     12,
+     "#586084",
+     1
+    ],
+    [
+     "r",
+     0,
+     393,
+     390,
+     24,
+     "#2e334d",
+     1
+    ],
+    [
+     "r",
+     0,
+     417,
+     390,
+     178,
+     "#6a584a",
+     1
+    ],
+    [
+     "r",
+     0,
+     417,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     0,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     96,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     192,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     288,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     384,
+     417,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     465,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -14,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     82,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     178,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     274,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     370,
+     465,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     513,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -29,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     67,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     163,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     259,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     355,
+     513,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     561,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -43,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     53,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     149,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     245,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     341,
+     561,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     0,
+     609,
+     390,
+     5,
+     "#7a6656",
+     1
+    ],
+    [
+     "r",
+     -58,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     38,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     134,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     230,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     326,
+     609,
+     48,
+     5,
+     "#4c3f37",
+     1
+    ],
+    [
+     "r",
+     55,
+     55,
+     187,
+     135,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     72,
+     72,
+     154,
+     101,
+     "#5fa9d6",
+     1
+    ],
+    [
+     "r",
+     72,
+     72,
+     154,
+     42,
+     "#8ec4e8",
+     1
+    ],
+    [
+     "r",
+     91,
+     96,
+     53,
+     17,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     108,
+     87,
+     34,
+     15,
+     "#eef8ff",
+     1
+    ],
+    [
+     "r",
+     178,
+     137,
+     45,
+     14,
+     "#dff2ff",
+     1
+    ],
+    [
+     "r",
+     144,
+     72,
+     10,
+     101,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     72,
+     118,
+     154,
+     9,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     36,
+     48,
+     34,
+     144,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "r",
+     228,
+     48,
+     34,
+     144,
+     "#9d4e4b",
+     1
+    ],
+    [
+     "a",
+     298.79999999999995,
+     100.80000000000001,
+     21.6,
+     "#e8e2d0",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     298.79999999999995,
+     100.80000000000001,
+     21.6,
+     "#e8e2d0",
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     85,
+     443,
+     220,
+     77,
+     "#8a5f4a",
+     0.82
+    ],
+    [
+     "r",
+     101,
+     450,
+     188,
+     63,
+     "#a97556",
+     0.82
+    ],
+    [
+     "r",
+     113,
+     460,
+     164,
+     7,
+     "#c08a63",
+     0.82
+    ],
+    [
+     "r",
+     200,
+     202,
+     111,
+     73,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     203,
+     205,
+     105,
+     68,
+     "#5f4529",
+     1
+    ],
+    [
+     "r",
+     208,
+     210,
+     96,
+     58,
+     "#b8a982",
+     1
+    ],
+    [
+     "r",
+     215,
+     219,
+     36,
+     8,
+     "#c05a4a",
+     1
+    ],
+    [
+     "r",
+     215,
+     234,
+     62,
+     5,
+     "#8a7a58",
+     1
+    ],
+    [
+     "r",
+     215,
+     244,
+     48,
+     5,
+     "#8a7a58",
+     1
+    ],
+    [
+     "r",
+     275,
+     220,
+     36,
+     26,
+     "#f3e27a",
+     1
+    ],
+    [
+     "r",
+     281,
+     246,
+     19,
+     17,
+     "#9fe0a0",
+     1
+    ],
+    [
+     "t",
+     "顶层 · ",
+     279,
+     230,
+     "#3a3020",
+     "bold 8px system-ui",
+     1
+    ],
+    [
+     "r",
+     192,
+     0,
+     6,
+     48,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     152,
+     48,
+     86,
+     20,
+     "#4b5271",
+     1
+    ],
+    [
+     "r",
+     125,
+     265,
+     9,
+     58,
+     "#8a8f9c",
+     1
+    ],
+    [
+     "r",
+     113,
+     251,
+     35,
+     15,
+     "#ffd76e",
+     1
+    ],
+    [
+     "r",
+     12,
+     412,
+     49,
+     12,
+     "#262b42",
+     0.26
+    ],
+    [
+     "r",
+     8,
+     316,
+     51,
+     103,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     11,
+     318,
+     45,
+     99,
+     "#d8e3ea",
+     1
+    ],
+    [
+     "r",
+     11,
+     359,
+     45,
+     4,
+     "#9fb0bb",
+     1
+    ],
+    [
+     "r",
+     48,
+     333,
+     5,
+     16,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     48,
+     369,
+     5,
+     21,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     147,
+     237,
+     96,
+     84,
+     "#4a3b52",
+     1
+    ],
+    [
+     "r",
+     147,
+     249,
+     11,
+     72,
+     "#5d4a66",
+     1
+    ],
+    [
+     "r",
+     232,
+     249,
+     11,
+     72,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     159,
+     226,
+     72,
+     14,
+     "#6b5680",
+     1
+    ],
+    [
+     "r",
+     161,
+     229,
+     68,
+     6,
+     "#7d6a94",
+     1
+    ],
+    [
+     "r",
+     302,
+     132,
+     80,
+     65,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     306,
+     139,
+     77,
+     58,
+     "#3f6f8a",
+     1
+    ],
+    [
+     "r",
+     303,
+     134,
+     83,
+     6,
+     "#8a9aa5",
+     1
+    ],
+    [
+     "r",
+     303,
+     195,
+     83,
+     8,
+     "#6b7880",
+     1
+    ],
+    [
+     "r",
+     319,
+     156,
+     13,
+     8,
+     "#ffd76e",
+     1
+    ],
+    [
+     "r",
+     353,
+     173,
+     14,
+     7,
+     "#ff9e9e",
+     1
+    ],
+    [
+     "r",
+     318,
+     12,
+     18,
+     43,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     320,
+     12,
+     14,
+     43,
+     "#55596b",
+     1
+    ],
+    [
+     "r",
+     293,
+     50,
+     58,
+     24,
+     "#6f7488",
+     1
+    ],
+    [
+     "r",
+     349,
+     56,
+     12,
+     13,
+     "#9fe0ff",
+     1
+    ],
+    [
+     "r",
+     181,
+     424,
+     73,
+     11,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     181,
+     377,
+     72,
+     39,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     183,
+     397,
+     68,
+     19,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     186,
+     380,
+     62,
+     21,
+     "#c47a4f",
+     1
+    ],
+    [
+     "r",
+     198,
+     383,
+     36,
+     15,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     224,
+     379,
+     17,
+     14,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     226,
+     375,
+     5,
+     4,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     233,
+     375,
+     5,
+     4,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     228,
+     383,
+     3,
+     4,
+     "#3a3020",
+     1
+    ],
+    [
+     "r",
+     219,
+     385,
+     5,
+     1,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     241,
+     385,
+     5,
+     1,
+     "#e2c9a8",
+     1
+    ],
+    [
+     "r",
+     186,
+     391,
+     17,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     184,
+     387,
+     6,
+     5,
+     "#f0d8b8",
+     1
+    ],
+    [
+     "r",
+     65,
+     413,
+     41,
+     9,
+     "#262b42",
+     0.24
+    ],
+    [
+     "r",
+     65,
+     385,
+     41,
+     34,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     67,
+     388,
+     36,
+     29,
+     "#a4643f",
+     1
+    ],
+    [
+     "r",
+     64,
+     383,
+     42,
+     6,
+     "#8a4f2f",
+     1
+    ],
+    [
+     "r",
+     72,
+     390,
+     26,
+     4,
+     "#4a3021",
+     1
+    ],
+    [
+     "a",
+     85.44,
+     368.5,
+     10.08,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     75.35999999999999,
+     357.94000000000005,
+     9.120000000000001,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     95.51999999999998,
+     357.94000000000005,
+     9.120000000000001,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     80.63999999999999,
+     347.38000000000005,
+     8.64,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     91.67999999999998,
+     348.34000000000003,
+     8.64,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "a",
+     85.91999999999999,
+     338.26000000000005,
+     7.68,
+     "#4f8f53",
+     "rgba(58, 48, 32, 0.55)",
+     1
+    ],
+    [
+     "r",
+     294,
+     411,
+     65,
+     13,
+     "#262b42",
+     0.28
+    ],
+    [
+     "i",
+     80,
+     0,
+     16,
+     16,
+     287,
+     337,
+     80,
+     80,
+     "watercooler.png",
+     1
+    ],
+    [
+     "i",
+     0,
+     32,
+     16,
+     16,
+     148,
+     248,
+     80,
+     80,
+     "worker-1.png",
+     1
+    ],
+    [
+     "r",
+     118,
+     419,
+     154,
+     17,
+     "#262b42",
+     0.22
+    ],
+    [
+     "r",
+     111,
+     318,
+     168,
+     18,
+     "#262b42",
+     1
+    ],
+    [
+     "r",
+     113,
+     321,
+     164,
+     12,
+     "#8a6a4a",
+     1
+    ],
+    [
+     "r",
+     113,
+     321,
+     164,
+     3,
+     "#a5825c",
+     1
+    ],
+    [
+     "r",
+     113,
+     333,
+     164,
+     3,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     123,
+     336,
+     12,
+     102,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     255,
+     336,
+     12,
+     102,
+     "#6d5238",
+     1
+    ],
+    [
+     "r",
+     123,
+     421,
+     144,
+     8,
+     "#5d4630",
+     1
+    ],
+    [
+     "i",
+     16,
+     0,
+     16,
+     16,
+     205,
+     263,
+     64,
+     64,
+     "computer.png",
+     1
+    ],
+    [
+     "r",
+     114,
+     299,
+     17,
+     22,
+     "#ddd6c6",
+     1
+    ],
+    [
+     "r",
+     118,
+     305,
+     8,
+     8,
+     "#4a3021",
+     1
+    ],
+    [
+     "r",
+     134,
+     308,
+     19,
+     13,
+     "#cfd6e6",
+     1
+    ],
+    [
+     "r",
+     136,
+     302,
+     14,
+     8,
+     "#e8eefc",
+     1
+    ],
+    [
+     "r",
+     115,
+     331,
+     16,
+     3,
+     "#4a3021",
+     0.2
+    ],
+    [
+     "r",
+     135,
+     330,
+     18,
+     3,
+     "#4a3021",
+     0.2
+    ]
+   ]
+  }
+ },
+ "boss": {
+  "tell": "有人过来了——他一路盯着别人的屏幕走过来",
+  "box": {
+   "x": 15.59375,
+   "y": 426,
+   "w": 358.796875,
+   "h": 227
+  },
+  "options": [
+   {
+    "choice": "act-busy",
+    "label": "立刻装忙",
+    "rect": {
+     "x": 28.59375,
+     "y": 465,
+     "w": 332.796875,
+     "h": 48
+    }
+   },
+   {
+    "choice": "switch-screen",
+    "label": "切到工作界面",
+    "rect": {
+     "x": 28.59375,
+     "y": 523,
+     "w": 332.796875,
+     "h": 48
+    }
+   },
+   {
+    "choice": "keep-slacking",
+    "label": "继续摸鱼",
+    "rect": {
+     "x": 28.59375,
+     "y": 581,
+     "w": 332.796875,
+     "h": 48
+    }
+   }
+  ],
+  "picked": "switch-screen",
+  "resultText": "王总：屏幕挺干净啊。 +90",
+  "visibleMs": 850.8,
+  "moyuDelta": 93.21
+ },
+ "errors": [],
+ "upgrades": [
+  {
+   "id": "coffee",
+   "hitOk": true
+  },
+  {
+   "id": "phone",
+   "hitOk": true
+  },
+  {
+   "id": "water",
+   "hitOk": true
+  }
+ ],
+ "inputLog": [
+  {
+   "seq": 1,
+   "kind": "click",
+   "x": 78,
+   "y": 755.4,
+   "label": "买升级 coffee",
+   "t": 1796116625166,
+   "dispatchMs": 22,
+   "downMs": 3,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+   "rect": {
+    "x": 6.179542541503906,
+    "y": 694.1993408203125,
+    "w": 143.64093017578125,
+    "h": 122.351318359375,
+    "cx": 78.00000762939453,
+    "cy": 755.375
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 17.465614318847656,
+     "y": 746.7821655273438,
+     "w": 121.06877899169922,
+     "h": 18.4681396484375
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 2,
+   "kind": "click",
+   "x": 226,
+   "y": 747.3,
+   "label": "买升级 phone",
+   "t": 1796116625547,
+   "dispatchMs": 16,
+   "downMs": 2,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"phone\"]",
+   "rect": {
+    "x": 156,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "cx": 226,
+    "cy": 747.25
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 167,
+     "y": 730.75,
+     "w": 118,
+     "h": 18
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 3,
+   "kind": "click",
+   "x": 374,
+   "y": 747.3,
+   "label": "买升级 water",
+   "t": 1796116625933,
+   "dispatchMs": 20,
+   "downMs": 5,
+   "upMs": 3,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"water\"]",
+   "rect": {
+    "x": 304,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "cx": 374,
+    "cy": 747.25
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "shop-card pixel-panel affordable just-unlocked",
+    "rect": {
+     "x": 304,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 4,
+   "kind": "click",
+   "x": 358,
+   "y": 583,
+   "label": "打开摸鱼小队",
+   "t": 1796116626319,
+   "dispatchMs": 19,
+   "downMs": 3,
+   "upMs": 7,
+   "selector": "#btn-team",
+   "rect": {
+    "x": 336,
+    "y": 561,
+    "w": 44,
+    "h": 44,
+    "cx": 358,
+    "cy": 583
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "btn-team",
+    "cls": "fab",
+    "rect": {
+     "x": 336,
+     "y": 561,
+     "w": 44,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 5,
+   "kind": "click",
+   "x": 180.6,
+   "y": 318.8,
+   "label": "切到工位页",
+   "t": 1796116626333,
+   "dispatchMs": 11,
+   "downMs": 3,
+   "upMs": 5,
+   "selector": "#tab-decor",
+   "rect": {
+    "x": 153.59375,
+    "y": 296.796875,
+    "w": 54,
+    "h": 44,
+    "cx": 180.59375,
+    "cy": 318.796875
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "tab-decor",
+    "cls": "tab",
+    "rect": {
+     "x": 153.59375,
+     "y": 296.796875,
+     "w": 54,
+     "h": 44
+    },
+    "disabled": false,
+    "role": "tab"
+   },
+   "ok": true
+  },
+  {
+   "seq": 6,
+   "kind": "click",
+   "x": 320.4,
+   "y": 694.6,
+   "label": "买家具 plant",
+   "t": 1796116626782,
+   "dispatchMs": 23,
+   "downMs": 2,
+   "upMs": 4,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"plant\"]",
+   "rect": {
+    "x": 288.390625,
+    "y": 672.578125,
+    "w": 64,
+    "h": 44,
+    "cx": 320.390625,
+    "cy": 694.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 288.390625,
+     "y": 672.578125,
+     "w": 64,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 0
+  },
+  {
+   "seq": 7,
+   "kind": "wheel",
+   "x": 194.9921875,
+   "y": 465.4921875,
+   "label": "买家具 lamp-scroll#1",
+   "t": 1796116627060,
+   "deltaX": 0,
+   "deltaY": 260
+  },
+  {
+   "seq": 7,
+   "kind": "click",
+   "x": 320.4,
+   "y": 488.6,
+   "label": "买家具 lamp",
+   "t": 1796116627211,
+   "dispatchMs": 7,
+   "downMs": 1,
+   "upMs": 1,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"lamp\"]",
+   "rect": {
+    "x": 288.390625,
+    "y": 466.578125,
+    "w": 64,
+    "h": 44,
+    "cx": 320.390625,
+    "cy": 488.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 288.390625,
+     "y": 466.578125,
+     "w": 64,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 1
+  },
+  {
+   "seq": 8,
+   "kind": "click",
+   "x": 320,
+   "y": 542.6,
+   "label": "买家具 rug",
+   "t": 1796116627447,
+   "dispatchMs": 10,
+   "downMs": 2,
+   "upMs": 3,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"rug\"]",
+   "rect": {
+    "x": 287.546875,
+    "y": 520.578125,
+    "w": 64.84375,
+    "h": 44,
+    "cx": 319.96875,
+    "cy": 542.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 287.546875,
+     "y": 520.578125,
+     "w": 64.84375,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 0
+  },
+  {
+   "seq": 9,
+   "kind": "click",
+   "x": 318.9,
+   "y": 596.6,
+   "label": "买家具 fridge",
+   "t": 1796116627681,
+   "dispatchMs": 9,
+   "downMs": 2,
+   "upMs": 4,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"fridge\"]",
+   "rect": {
+    "x": 285.4375,
+    "y": 574.578125,
+    "w": 66.953125,
+    "h": 44,
+    "cx": 318.9140625,
+    "cy": 596.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 285.4375,
+     "y": 574.578125,
+     "w": 66.953125,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 0
+  },
+  {
+   "seq": 10,
+   "kind": "click",
+   "x": 315.1,
+   "y": 650.6,
+   "label": "买家具 chair",
+   "t": 1796116627913,
+   "dispatchMs": 6,
+   "downMs": 1,
+   "upMs": 3,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"chair\"]",
+   "rect": {
+    "x": 277.796875,
+    "y": 628.578125,
+    "w": 74.59375,
+    "h": 44,
+    "cx": 315.09375,
+    "cy": 650.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 277.796875,
+     "y": 628.578125,
+     "w": 74.59375,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 0
+  },
+  {
+   "seq": 11,
+   "kind": "click",
+   "x": 311.4,
+   "y": 704.6,
+   "label": "买家具 aquarium",
+   "t": 1796116628146,
+   "dispatchMs": 8,
+   "downMs": 1,
+   "upMs": 3,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"aquarium\"]",
+   "rect": {
+    "x": 270.4375,
+    "y": 682.578125,
+    "w": 81.953125,
+    "h": 44,
+    "cx": 311.4140625,
+    "cy": 704.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 270.4375,
+     "y": 682.578125,
+     "w": 81.953125,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 0
+  },
+  {
+   "seq": 13,
+   "kind": "wheel",
+   "x": 194.9921875,
+   "y": 465.4921875,
+   "label": "买家具 projector-scroll#1",
+   "t": 1796116628409,
+   "deltaX": 0,
+   "deltaY": 260
+  },
+  {
+   "seq": 12,
+   "kind": "click",
+   "x": 320.4,
+   "y": 689.6,
+   "label": "买家具 projector",
+   "t": 1796116628564,
+   "dispatchMs": 9,
+   "downMs": 1,
+   "upMs": 4,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"projector\"]",
+   "rect": {
+    "x": 288.390625,
+    "y": 667.578125,
+    "w": 64,
+    "h": 44,
+    "cx": 320.390625,
+    "cy": 689.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 288.390625,
+     "y": 667.578125,
+     "w": 64,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 1
+  },
+  {
+   "seq": 13,
+   "kind": "click",
+   "x": 319.1,
+   "y": 744.1,
+   "label": "买家具 catbed",
+   "t": 1796116628799,
+   "dispatchMs": 9,
+   "downMs": 1,
+   "upMs": 6,
+   "selector": "#team-body button[data-act=\"decor\"][data-id=\"catbed\"]",
+   "rect": {
+    "x": 285.84375,
+    "y": 722.078125,
+    "w": 66.546875,
+    "h": 44,
+    "cx": 319.1171875,
+    "cy": 744.078125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 285.84375,
+     "y": 722.078125,
+     "w": 66.546875,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true,
+   "scrolls": 0
+  },
+  {
+   "seq": 14,
+   "kind": "click",
+   "x": 345.4,
+   "y": 89.6,
+   "label": "关闭摸鱼小队",
+   "t": 1796116629028,
+   "dispatchMs": 4,
+   "downMs": 2,
+   "upMs": 1,
+   "selector": "#team-close",
+   "rect": {
+    "x": 323.390625,
+    "y": 67.578125,
+    "w": 44,
+    "h": 44,
+    "cx": 345.390625,
+    "cy": 89.578125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "team-close",
+    "cls": "",
+    "rect": {
+     "x": 323.390625,
+     "y": 67.578125,
+     "w": 44,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 15,
+   "kind": "click",
+   "x": 195,
+   "y": 547,
+   "label": "老板选「切到工作界面」",
+   "t": 1796116635413,
+   "dispatchMs": 12,
+   "downMs": 3,
+   "upMs": 1,
+   "selector": "#boss-opts button[data-choice=\"switch-screen\"]",
+   "rect": {
+    "x": 28.59375,
+    "y": 523,
+    "w": 332.796875,
+    "h": 48,
+    "cx": 194.9921875,
+    "cy": 547
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "",
+    "rect": {
+     "x": 28.59375,
+     "y": 523,
+     "w": 332.796875,
+     "h": 48
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 16,
+   "kind": "click",
+   "x": 195,
+   "y": 595.5,
+   "label": "关掉今日摸鱼卡(dsf1)",
+   "t": 1796116637311,
+   "dispatchMs": 12,
+   "downMs": 0,
+   "upMs": 1,
+   "selector": "#cards-skip",
+   "rect": {
+    "x": 33.59375,
+    "y": 574.5,
+    "w": 322.796875,
+    "h": 42,
+    "cx": 194.9921875,
+    "cy": 595.5
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "cards-skip",
+    "cls": "ghost",
+    "rect": {
+     "x": 33.59375,
+     "y": 574.5,
+     "w": 322.796875,
+     "h": 42
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 17,
+   "kind": "click",
+   "x": 358,
+   "y": 635,
+   "label": "打开日报",
+   "t": 1796116637835,
+   "dispatchMs": 13,
+   "downMs": 2,
+   "upMs": 8,
+   "selector": "#btn-journal",
+   "rect": {
+    "x": 336,
+    "y": 613,
+    "w": 44,
+    "h": 44,
+    "cx": 358,
+    "cy": 635
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "btn-journal",
+    "cls": "fab has-reward",
+    "rect": {
+     "x": 336,
+     "y": 613,
+     "w": 44,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  },
+  {
+   "seq": 18,
+   "kind": "click",
+   "x": 334,
+   "y": 108.5,
+   "label": "关闭日报",
+   "t": 1796116637893,
+   "dispatchMs": 4,
+   "downMs": 0,
+   "upMs": 1,
+   "selector": "#journal-close",
+   "rect": {
+    "x": 312,
+    "y": 86.453125,
+    "w": 44,
+    "h": 44,
+    "cx": 334,
+    "cy": 108.453125
+   },
+   "hit": {
+    "tag": "BUTTON",
+    "id": "journal-close",
+    "cls": "",
+    "rect": {
+     "x": 312,
+     "y": 86.453125,
+     "w": 44,
+     "h": 44
+    },
+    "disabled": false,
+    "role": ""
+   },
+   "ok": true
+  }
+ ]
+}

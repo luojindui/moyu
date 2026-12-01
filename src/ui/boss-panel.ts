@@ -1,6 +1,12 @@
 import type { EventState } from "../engine/events";
 import { CHOICES, CHOICE_SECONDS, personalityDef, type BossChoice } from "../engine/boss-choice";
 
+/**
+ * 选完后“结果台词（12 字 + 金额）”在面板内停留的毫秒数。
+ * P2 回归：原来是 260ms，一闪而过读不完；现在 ≥800ms。
+ */
+export const BOSS_RESULT_MS = 850;
+
 /** 回合制老板：限时 3 选 1 的 DOM 弹层 */
 export class BossChoicePanel {
   private root = document.getElementById("boss-choice")!;
@@ -36,7 +42,7 @@ export class BossChoicePanel {
     setTimeout(() => {
       this.resultPending = false;
       this.hide();
-    }, 260);
+    }, BOSS_RESULT_MS);
   }
 
   get isOpen(): boolean {

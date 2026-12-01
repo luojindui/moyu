@@ -218,7 +218,7 @@ export class TeamPanel {
           energyBadge.className = "energy-badge";
           btn.appendChild(energyBadge);
         }
-        energyBadge.textContent = `精力 ${state.energy.left}`;
+        energyBadge.textContent = `精力${state.energy.left}`; // 无空格：角标收进 44px 按钮
       } else if (energyBadge) {
         energyBadge.remove();
       }

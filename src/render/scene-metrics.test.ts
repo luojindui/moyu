@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { SCENE_METRICS } from "./scene";
+import { SCENE_METRICS, snappedSpriteHeightU } from "./scene";
 
 /**
  * 用户反馈回归：桌子太大、人物/电脑太小。
@@ -50,4 +50,74 @@ describe("场景比例（用户反馈：桌子别太大、人物电脑别太小�
     const pcHalf = SCENE_METRICS.pcSizeU / 2;
     expect(SCENE_METRICS.pcOffsetU + pcHalf).toBeLessThan(halfDesk);
   });
+});
+
+describe("底边锚定：精灵按整数吸附后的真实高度（P1/P2 回归）", () => {
+  it("吸附高度是 16/scale 的整数倍，且与名义高度差 ≤ 半个源像素", () => {
+    const sizes = [SCENE_METRICS.workerSizeU, SCENE_METRICS.coolerSizeU, SCENE_METRICS.pcSizeU];
+    for (const sizeU of sizes) {
+      for (let scale = 2; scale <= 6; scale++) {
+        const drawnVirtual = snappedSpriteHeightU(sizeU, scale);
+        const drawnCss = drawnVirtual * scale;
+        expect(Math.abs(drawnCss - Math.round(drawnCss))).toBeLessThan(1e-6);
+        expect(Math.round(drawnCss) % 16).toBe(0);
+        // 整数吸附最多差半个源像素（16/scale 的一半）
+        expect(Math.abs(drawnVirtual - sizeU * 16)).toBeLessThanOrEqual(8 / scale + 1e-9);
+      }
+    }
+  });
+});
+
+describe("FAB 2×2 网格不与饮水机相交（P2 回归：地板 30% 后 FAB 列曾压饮水机）", () => {
+  // 与 src/style.css 的 #fabs 同步：2 列 × 44px、gap 8px、right 10px、bottom = shop-h + 12px
+  const FAB = { cols: 2, size: 44, gap: 8, right: 10, bottomGap: 12 } as const;
+
+  // 三个验收视口（hud/shop 高度取自真实点击实测）
+  const VIEWPORTS = [
+    { name: "390×844", w: 390, h: 844, hudH: 75, shopH: 174.5 },
+    { name: "375×667", w: 375, h: 667, hudH: 55.2, shopH: 158 },
+    { name: "1280×800", w: 1280, h: 800, hudH: 75, shopH: 174.5 },
+  ] as const;
+
+  for (const vp of VIEWPORTS) {
+    it(`${vp.name}：FAB 网格矩形 × 饮水机矩形 = 0`, () => {
+      const canvasW = Math.min(vp.w, 900); // #app max-width 900
+      const canvasH = vp.h - vp.hudH - vp.shopH;
+      const scale = Math.max(
+        2,
+        Math.min(6, Math.min(Math.round(canvasW / 130), Math.floor(canvasH / 124))),
+      );
+      const u = 16;
+      const vw = canvasW / scale;
+      const vh = canvasH / scale;
+      const groundY = vh - Math.min(4.2 * u, vh * 0.30);
+      const canvasX = (vp.w - canvasW) / 2;
+      const canvasY = vp.hudH;
+
+      // 饮水机：右边贴 vw-0.35u，底边精确贴地（snapped height）
+      const coolerCssSize = snappedSpriteHeightU(SCENE_METRICS.coolerSizeU, scale) * scale;
+      const cooler = {
+        x: canvasX + (vw - 2.15 * u) * scale,
+        y: canvasY + groundY * scale - coolerCssSize,
+        w: coolerCssSize,
+        h: coolerCssSize,
+      };
+
+      // FAB 2×2 网格
+      const gridW = FAB.cols * FAB.size + (FAB.cols - 1) * FAB.gap;
+      const gridH = gridW; // 2 行
+      const fabRight = Math.max(FAB.right, (vp.w - 900) / 2 + FAB.right);
+      const fab = {
+        x: vp.w - fabRight - gridW,
+        y: vp.h - vp.shopH - FAB.bottomGap - gridH,
+        w: gridW,
+        h: gridH,
+      };
+
+      const overlapW = Math.min(cooler.x + cooler.w, fab.x + fab.w) - Math.max(cooler.x, fab.x);
+      const overlapH = Math.min(cooler.y + cooler.h, fab.y + fab.h) - Math.max(cooler.y, fab.y);
+      // 任一方向不相交 => 交集面积为 0
+      expect(overlapW <= 0 || overlapH <= 0).toBe(true);
+    });
+  }
 });

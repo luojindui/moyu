@@ -1557,13 +1557,15 @@ body.onboarding #btn-arcade .arcade-badge {
   #hud-streak.prestige-hint { animation: none; }
 }
 
-/* ---------- 右下悬浮入口（统一 44px / 圆形 / 贴 #app 右缘） ---------- */
+/* ---------- 右下悬浮入口（统一 44px / 圆形 / 贴 #app 右缘 / 2×2 网格） ---------- */
 #fabs {
   position: fixed;
   right: max(10px, calc((100vw - 900px) / 2 + 10px));
   bottom: calc(var(--shop-h, 161px) + 12px);
-  display: flex;
-  flex-direction: column;
+  /* 2×2 网格：竖向 4 连列会压到饮水机（地板 30% 后地面道具整体下移） */
+  display: grid;
+  grid-template-columns: repeat(2, 44px);
+  grid-auto-rows: 44px;
   gap: 8px;
   z-index: 6;
 }
@@ -1584,15 +1586,16 @@ body.onboarding #btn-arcade .arcade-badge {
   cursor: pointer;
 }
 .fab:active { transform: scale(0.94); filter: brightness(1.1); }
-/* 角标统一收进按钮右上角 */
+/* 角标统一“收进按钮”：不再凸出 44px 圆（P2 回归项：原来超出 5.9px） */
 .fab .energy-badge,
 .fab .talent-badge,
 .fab .arcade-badge,
 #btn-journal.has-reward::after {
   position: absolute;
-  top: -4px;
-  right: -4px;
+  top: 1px;
+  right: 1px;
   left: auto;
+  bottom: auto;
   min-width: 16px;
   height: 16px;
   padding: 0 4px;
@@ -1606,11 +1609,14 @@ body.onboarding #btn-arcade .arcade-badge {
 .fab .energy-badge {
   background: #8be28b;
   color: #10241a;
-  /* 精力角标较宽（"精力 100"），放左下避免与天赋角标（右上）重叠 */
+  /* 精力角标放按钮内左下：与天赋（右上）分开且不越出按钮 */
   top: auto;
-  bottom: -4px;
   right: auto;
-  left: -4px;
+  bottom: 1px;
+  left: 1px;
+  font-size: 9px;
+  padding: 0 2px;
+  min-width: 14px;
 }
 .fab .talent-badge { background: #ffd76e; color: #10241a; }
 .fab .arcade-badge { background: #7ec8ff; color: #10241a; }

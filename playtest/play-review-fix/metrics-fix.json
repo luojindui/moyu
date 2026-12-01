@@ -1,0 +1,744 @@
+{
+ "fab": {
+  "v390": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "grid": {
+    "x": 284,
+    "y": 561,
+    "w": 96,
+    "h": 96
+   },
+   "cols": 2,
+   "rows": 2,
+   "btnSizes": [
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ]
+   ],
+   "gapsX": [
+    52
+   ],
+   "gapsY": [
+    52
+   ],
+   "badges": [
+    {
+     "cls": "arcade-badge",
+     "text": "3",
+     "x": 309,
+     "y": 564,
+     "w": 16,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-arcade",
+     "btn": {
+      "x": 284,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "cls": "energy-badge",
+     "text": "精力100",
+     "x": 339,
+     "y": 586,
+     "w": 39.4,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-team",
+     "btn": {
+      "x": 336,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "cls": "talent-badge",
+     "text": "天赋",
+     "x": 349,
+     "y": 564,
+     "w": 28,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-team",
+     "btn": {
+      "x": 336,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     }
+    }
+   ],
+   "badgesInside": true,
+   "badgeMaxProtrusionPx": 0,
+   "badgeOverlaps": [],
+   "cooler": {
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80
+   },
+   "gridXcooler": {
+    "w": 80,
+    "h": -69,
+    "area": 0,
+    "positive": false
+   },
+   "gridXrug": {
+    "w": 21,
+    "h": 34,
+    "area": 714,
+    "positive": true
+   }
+  },
+  "v375": {
+   "canvas": {
+    "x": 0,
+    "y": 55.2,
+    "w": 375,
+    "h": 454,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 454,
+    "clientH": 454
+   },
+   "shop": {
+    "x": 0,
+    "y": 509,
+    "w": 375,
+    "h": 158,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 156,
+    "clientH": 156
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.2,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 110,
+    "clientH": 53
+   },
+   "grid": {
+    "x": 269,
+    "y": 401,
+    "w": 96,
+    "h": 96
+   },
+   "cols": 2,
+   "rows": 2,
+   "btnSizes": [
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ]
+   ],
+   "gapsX": [
+    52
+   ],
+   "gapsY": [
+    52
+   ],
+   "badges": [
+    {
+     "cls": "arcade-badge",
+     "text": "3",
+     "x": 294,
+     "y": 404,
+     "w": 16,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-arcade",
+     "btn": {
+      "x": 269,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "cls": "energy-badge",
+     "text": "精力100",
+     "x": 324,
+     "y": 426,
+     "w": 39.4,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-team",
+     "btn": {
+      "x": 321,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "cls": "talent-badge",
+     "text": "天赋",
+     "x": 334,
+     "y": 404,
+     "w": 28,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-team",
+     "btn": {
+      "x": 321,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     }
+    }
+   ],
+   "badgesInside": true,
+   "badgeMaxProtrusionPx": 0,
+   "badgeOverlaps": [],
+   "cooler": {
+    "x": 272,
+    "y": 293.2,
+    "w": 80,
+    "h": 80
+   },
+   "gridXcooler": {
+    "w": 80,
+    "h": -27.8,
+    "area": 0,
+    "positive": false
+   },
+   "gridXrug": {
+    "w": 29,
+    "h": 75.2,
+    "area": 2180.8,
+    "positive": true
+   }
+  },
+  "v1280": {
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   },
+   "shop": {
+    "x": 190,
+    "y": 625.5,
+    "w": 900,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "grid": {
+    "x": 984,
+    "y": 517,
+    "w": 96,
+    "h": 96
+   },
+   "cols": 2,
+   "rows": 2,
+   "btnSizes": [
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     44,
+     44
+    ]
+   ],
+   "gapsX": [
+    52
+   ],
+   "gapsY": [
+    52
+   ],
+   "badges": [
+    {
+     "cls": "arcade-badge",
+     "text": "3",
+     "x": 1009,
+     "y": 520,
+     "w": 16,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-arcade",
+     "btn": {
+      "x": 984,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "cls": "energy-badge",
+     "text": "精力100",
+     "x": 1039,
+     "y": 542,
+     "w": 39.4,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-team",
+     "btn": {
+      "x": 1036,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "cls": "talent-badge",
+     "text": "天赋",
+     "x": 1049,
+     "y": 520,
+     "w": 28,
+     "h": 16,
+     "inside": true,
+     "fab": "btn-team",
+     "btn": {
+      "x": 1036,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     }
+    }
+   ],
+   "badgesInside": true,
+   "badgeMaxProtrusionPx": 0,
+   "badgeOverlaps": [],
+   "cooler": {
+    "x": 952,
+    "y": 349,
+    "w": 112,
+    "h": 112
+   },
+   "gridXcooler": {
+    "w": 80,
+    "h": -56,
+    "area": 0,
+    "positive": false
+   },
+   "gridXrug": {
+    "w": -197,
+    "h": 81,
+    "area": 0,
+    "positive": false
+   }
+  }
+ },
+ "lamp": {
+  "v390": {
+   "lampShade": {
+    "x": 113,
+    "y": 326,
+    "w": 35,
+    "h": 15,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "leftCurtain": {
+    "x": 36,
+    "y": 123,
+    "w": 34,
+    "h": 144,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "rightCurtain": {
+    "x": 228,
+    "y": 123,
+    "w": 34,
+    "h": 144,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "windowGlass": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101
+   },
+   "lampXrightCurtain": {
+    "w": -80,
+    "h": -59,
+    "area": 0,
+    "positive": false
+   },
+   "lampXleftCurtain": {
+    "w": -43,
+    "h": -59,
+    "area": 0,
+    "positive": false
+   },
+   "curtainBottom": 267,
+   "shadeTop": 326,
+   "shadeTopMinusCurtainBottom": 59,
+   "windowGlassBottom": 248
+  },
+  "v375": {
+   "lampShade": {
+    "x": 231,
+    "y": 207.2,
+    "w": 34,
+    "h": 16,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "leftCurtain": {
+    "x": 36,
+    "y": 69.2,
+    "w": 34,
+    "h": 135,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "rightCurtain": {
+    "x": 228,
+    "y": 69.2,
+    "w": 34,
+    "h": 135,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "windowGlass": {
+    "x": 72,
+    "y": 93.2,
+    "w": 154,
+    "h": 92
+   },
+   "lampXrightCurtain": {
+    "w": 31,
+    "h": -3.0,
+    "area": 0,
+    "positive": false
+   },
+   "lampXleftCurtain": {
+    "w": -161,
+    "h": -3.0,
+    "area": 0,
+    "positive": false
+   },
+   "curtainBottom": 204.2,
+   "shadeTop": 207.2,
+   "shadeTopMinusCurtainBottom": 3.0,
+   "windowGlassBottom": 185.2
+  },
+  "v1280": {
+   "lampShade": {
+    "x": 698,
+    "y": 240,
+    "w": 46,
+    "h": 20,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "leftCurtain": {
+    "x": 238,
+    "y": 94,
+    "w": 45,
+    "h": 179,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "rightCurtain": {
+    "x": 494,
+    "y": 94,
+    "w": 45,
+    "h": 179,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "windowGlass": {
+    "x": 286,
+    "y": 126,
+    "w": 205,
+    "h": 122
+   },
+   "lampXrightCurtain": {
+    "w": -159,
+    "h": 20,
+    "area": 0,
+    "positive": false
+   },
+   "lampXleftCurtain": {
+    "w": -415,
+    "h": 20,
+    "area": 0,
+    "positive": false
+   },
+   "curtainBottom": 273,
+   "shadeTop": 240,
+   "shadeTopMinusCurtainBottom": -33,
+   "windowGlassBottom": 248
+  }
+ },
+ "note": {
+  "sticky": {
+   "x": 275,
+   "y": 295,
+   "w": 36,
+   "h": 26,
+   "c": "#f3e27a",
+   "a": 1
+  },
+  "boardOuter": {
+   "x": 203,
+   "y": 280,
+   "w": 105,
+   "h": 68,
+   "c": "#5f4529",
+   "a": 1
+  },
+  "boardOutline": {
+   "x": 200,
+   "y": 277,
+   "w": 111,
+   "h": 73,
+   "c": "#262b42",
+   "a": 1
+  },
+  "textBBox": {
+   "x": 279,
+   "y": 298,
+   "x1": 300,
+   "y1": 306
+  },
+  "textTopVsStickyTop": 3,
+  "textRightVsStickyRight": -11,
+  "textRightVsBoardOutlineRight": -11,
+  "stickyRightVsBoardOutlineRight": 0,
+  "overflowPixels": {
+   "above": 0,
+   "right": 0
+  },
+  "text": "见截图 D01-fix-390-dsf1.png"
+ },
+ "projector": {
+  "projectorBody": {
+   "x": 293,
+   "y": 125,
+   "w": 58,
+   "h": 24,
+   "c": "#6f7488",
+   "a": 1
+  },
+  "clockArc": {
+   "x": 277.19999999999993,
+   "y": 154.20000000000002,
+   "w": 43.2,
+   "h": 43.2,
+   "fill": "#e8e2d0"
+  },
+  "overlap": {
+   "w": 27.4,
+   "h": -5.2,
+   "area": 0.0,
+   "positive": false
+  }
+ },
+ "catbed": {
+  "bedOutline": {
+   "x": 181,
+   "y": 452,
+   "w": 72,
+   "h": 39,
+   "c": "#262b42",
+   "a": 1
+  },
+  "legs": [
+   {
+    "x": 123,
+    "y": 411,
+    "w": 12,
+    "h": 102,
+    "c": "#6d5238",
+    "a": 1
+   },
+   {
+    "x": 255,
+    "y": 411,
+    "w": 12,
+    "h": 102,
+    "c": "#6d5238",
+    "a": 1
+   }
+  ],
+  "catFurRects": 6,
+  "legOverlaps": [],
+  "bedBottomVsGroundPx": -1
+ },
+ "mug": {
+  "mug": {
+   "x": 114,
+   "y": 374,
+   "w": 17,
+   "h": 22,
+   "c": "#ddd6c6",
+   "a": 1
+  },
+  "pc": {
+   "x": 205,
+   "y": 338,
+   "w": 64,
+   "h": 64
+  },
+  "overlap": {
+   "w": -74,
+   "h": 22,
+   "area": 0,
+   "positive": false
+  }
+ },
+ "regressions": {
+  "v390": {
+   "workerBottomVsDeskBottom": -5,
+   "coolerBottomVsGround": 0,
+   "floorRatio": 0.299,
+   "groundY": 417
+  },
+  "v375": {
+   "workerBottomVsDeskBottom": -5.0,
+   "coolerBottomVsGround": 0.0,
+   "floorRatio": 0.3,
+   "groundY": 318
+  },
+  "v1280": {
+   "workerBottomVsDeskBottom": -6,
+   "coolerBottomVsGround": 0,
+   "floorRatio": 0.299,
+   "groundY": 386
+  }
+ },
+ "before": {
+  "lamp375ShadeXRightCurtain": "31×16px（占灯罩 91.2%）",
+  "fabXcooler": {
+   "v390": 1085,
+   "v375": 2114,
+   "v1280": 448
+  },
+  "bossResultVisibleMs": 261.9,
+  "badgeOutOfButtonPx": 5.9,
+  "noteTextTopOvershootPx": 1.5,
+  "noteTextRightOvershootPx": 2.0,
+  "projectorXclockPx": 1.1,
+  "catbedFloatPx": 2.0,
+  "catbedLegOverlapPx": 1.5,
+  "mugXkeyboard": "17×22px"
+ }
+}
