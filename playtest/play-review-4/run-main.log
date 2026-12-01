@@ -1,0 +1,18 @@
+版本 {"viaFetch":{"version":"1.0.8","date":"2026-11-27"},"devHook":"object"} 视口 {"iw":390,"ih":844,"dpr":2}
+  [v390-boot] canvas={"x":0,"y":75,"w":390,"h":608,"vis":true,"hidden":false,"display":"block","opacity":"1"} hud.h=75 shop.h=161.25 fabs={"x":284,"y":575,"w":96,"h":96}
+任务条覆盖带：命中=SPAN#quest-text 点击增量=0；带下画布点击增量=1
+30 戳完成：{"moyu":37.14330200007638,"totalEarned":37.14330200007638,"levels":{},"decor":[],"totalClicks":31,"cards":{"date":"2026-12-01","offers":["canteen_gift","old_zhou_secret","office_move"],"chosen":null,"until":0,"nextDayGuaranteed":null,"dismissed":false,"chosenDate":""},"dailyCardChoices":"","rankIndex":1,"onboarding":true} 延迟={"downs":30,"hudSamples":24,"hudMedian":82.6,"hudP90":132.4,"hudMax":166.2,"rafSamples":30,"rafMedian":15.3,"rafP90":16.2,"rafMax":16.6}
+摸鱼卡自动弹出 → 真实关闭 {"sinceDown":1.3000001907348633,"downTarget":"cards-skip","downX":194.9921875,"downY":595.5,"t":8707.699999809265}
+首购：{"hud":{"before":[0,0,390,75],"after":[0,0,390,75],"delta":[0,0]},"shop":{"before":[0,682.75,390,161.25],"after":[0,669.5,390,174.5],"delta":[-13.25,13.25]},"canvas":{"before":[0,75,390,608],"after":[0,75,390,595],"delta":[0,-13]},"fabs":{"before":[284,575,96,96],"after":[284,561,96,96],"delta":[-14,0]},"quest":{"before":[8,75,374,46],"after":[8,75,374,46],"delta":[0,0]}} jumps={"hudH":0,"shopH":1,"canvasY":0,"canvasH":1,"fabsY":1,"questH":0,"cardH":1} worst={"key":"fabsY","delta":-14,"t":9271,"i":2}
+升级：[["phone",true],["water",true]]
+  [v390] canvas={"x":0,"y":75,"w":390,"h":595,"vis":true,"hidden":false,"display":"block","opacity":"1"} hud.h=75 shop.h=174.5 fabs={"x":284,"y":561,"w":96,"h":96}
+老板 r1：选项「立刻装忙」结果「王总：切得真快。（新手保护，这次不扣钱）」可见 851ms 结算 0.3ms
+老板 r2：选项「继续摸鱼」结果「王总：切得真快。（新手保护，这次不扣钱）」可见 850.2ms
+  [v390-after-boss] canvas={"x":0,"y":75,"w":390,"h":595,"vis":true,"hidden":false,"display":"block","opacity":"1"} hud.h=75 shop.h=174.5 fabs={"x":284,"y":561,"w":96,"h":96}
+  [v375] canvas={"x":0,"y":55.19,"w":375,"h":454,"vis":true,"hidden":false,"display":"block","opacity":"1"} hud.h=55.19 shop.h=158 fabs={"x":269,"y":401,"w":96,"h":96}
+  [v1280] canvas={"x":190,"y":75,"w":900,"h":551,"vis":true,"hidden":false,"display":"block","opacity":"1"} hud.h=75 shop.h=174.5 fabs={"x":984,"y":517,"w":96,"h":96}
+线上：{"version":"1.0.8","date":"2026-11-27"} devHook=undefined
+
+=== DONE ===
+shots: 20 shotsWithIssue: 0
+input kinds: { click: 60, wheel: 24 }

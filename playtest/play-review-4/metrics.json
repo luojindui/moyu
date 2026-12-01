@@ -1,0 +1,8488 @@
+{
+ "tags": {
+  "390boot": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 608,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "scale": 3.0,
+   "u_css": 48.0,
+   "ground": 501,
+   "imageGround": 501.0,
+   "deviceOffset": {
+    "measured": [
+     0.0,
+     150.0
+    ],
+    "expected": [
+     0.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": true,
+   "image": "A00-main-boot-390.png",
+   "geom": {
+    "scale": "3.0",
+    "u": "48.0",
+    "ground": "501",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-0.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "None",
+    "plant_pot": "None",
+    "plant_leaf": "list",
+    "lamp_shade": "None",
+    "lamp_pole": "None",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "None",
+    "proj_lens": "None",
+    "proj_pole": "None",
+    "board_outer": "rect",
+    "board_dark": "rect",
+    "board_inner": "rect",
+    "sticky": "rect",
+    "aqua": "None",
+    "chair_body": "None",
+    "rug_outer": "None",
+    "rug_surface": "None",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "None",
+    "catbed_shadow": "rect",
+    "catbed_base": "None",
+    "catbed_rim": "None",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "390pre": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 608,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "scale": 3.0,
+   "u_css": 48.0,
+   "ground": 501,
+   "imageGround": 501.0,
+   "deviceOffset": {
+    "measured": [
+     0.0,
+     150.0
+    ],
+    "expected": [
+     0.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": true,
+   "image": "A03-first-buy-before-390.png",
+   "geom": {
+    "scale": "3.0",
+    "u": "48.0",
+    "ground": "501",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-0.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "None",
+    "plant_pot": "None",
+    "plant_leaf": "list",
+    "lamp_shade": "None",
+    "lamp_pole": "None",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "None",
+    "proj_lens": "None",
+    "proj_pole": "None",
+    "board_outer": "rect",
+    "board_dark": "rect",
+    "board_inner": "rect",
+    "sticky": "rect",
+    "aqua": "None",
+    "chair_body": "None",
+    "rug_outer": "None",
+    "rug_surface": "None",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "None",
+    "catbed_shadow": "rect",
+    "catbed_base": "None",
+    "catbed_rim": "None",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "390post": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "scale": 3.0,
+   "u_css": 48.0,
+   "ground": 492,
+   "imageGround": 492.0,
+   "deviceOffset": {
+    "measured": [
+     0.0,
+     150.0
+    ],
+    "expected": [
+     0.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": true,
+   "image": "A04-first-buy-after-390.png",
+   "geom": {
+    "scale": "3.0",
+    "u": "48.0",
+    "ground": "492",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-0.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "None",
+    "plant_pot": "None",
+    "plant_leaf": "list",
+    "lamp_shade": "None",
+    "lamp_pole": "None",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "None",
+    "proj_lens": "None",
+    "proj_pole": "None",
+    "board_outer": "rect",
+    "board_dark": "rect",
+    "board_inner": "rect",
+    "sticky": "rect",
+    "aqua": "None",
+    "chair_body": "None",
+    "rug_outer": "None",
+    "rug_surface": "None",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "None",
+    "catbed_shadow": "rect",
+    "catbed_base": "None",
+    "catbed_rim": "None",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "390": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "scale": 3.0,
+   "u_css": 48.0,
+   "ground": 492,
+   "imageGround": 492.0,
+   "deviceOffset": {
+    "measured": [
+     0,
+     150
+    ],
+    "expected": [
+     0.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": false,
+   "image": "A11-main-decorated-390.png",
+   "geom": {
+    "scale": "3.0",
+    "u": "48.0",
+    "ground": "492",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-1.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "rect",
+    "plant_pot": "rect",
+    "plant_leaf": "list",
+    "lamp_shade": "rect",
+    "lamp_pole": "rect",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "rect",
+    "proj_lens": "rect",
+    "proj_pole": "rect",
+    "board_outer": "rect",
+    "board_dark": "rect",
+    "board_inner": "rect",
+    "sticky": "rect",
+    "aqua": "rect",
+    "chair_body": "rect",
+    "rug_outer": "rect",
+    "rug_surface": "rect",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "rect",
+    "catbed_shadow": "rect",
+    "catbed_base": "rect",
+    "catbed_rim": "rect",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "390boss": {
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "scale": 3.0,
+   "u_css": 48.0,
+   "ground": 492,
+   "imageGround": 492.0,
+   "deviceOffset": {
+    "measured": [
+     0,
+     150
+    ],
+    "expected": [
+     0.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": false,
+   "image": "A16-main-after-boss-390.png",
+   "geom": {
+    "scale": "3.0",
+    "u": "48.0",
+    "ground": "492",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-1.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "rect",
+    "plant_pot": "rect",
+    "plant_leaf": "list",
+    "lamp_shade": "rect",
+    "lamp_pole": "rect",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "rect",
+    "proj_lens": "rect",
+    "proj_pole": "rect",
+    "board_outer": "rect",
+    "board_dark": "rect",
+    "board_inner": "rect",
+    "sticky": "rect",
+    "aqua": "rect",
+    "chair_body": "rect",
+    "rug_outer": "rect",
+    "rug_surface": "rect",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "rect",
+    "catbed_shadow": "rect",
+    "catbed_base": "rect",
+    "catbed_rim": "rect",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "375": {
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 454,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "scale": 3.0,
+   "u_css": 48.0,
+   "ground": 373.19,
+   "imageGround": 373.0,
+   "deviceOffset": {
+    "measured": [
+     0,
+     110
+    ],
+    "expected": [
+     0.0,
+     110.38
+    ]
+   },
+   "forcedOrigin": false,
+   "image": "B01-main-375.png",
+   "geom": {
+    "scale": "3.0",
+    "u": "48.0",
+    "ground": "373.19",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-1.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "rect",
+    "plant_pot": "rect",
+    "plant_leaf": "list",
+    "lamp_shade": "rect",
+    "lamp_pole": "rect",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "None",
+    "proj_lens": "None",
+    "proj_pole": "None",
+    "board_outer": "None",
+    "board_dark": "None",
+    "board_inner": "None",
+    "sticky": "None",
+    "aqua": "None",
+    "chair_body": "rect",
+    "rug_outer": "rect",
+    "rug_surface": "rect",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "rect",
+    "catbed_shadow": "rect",
+    "catbed_base": "rect",
+    "catbed_rim": "rect",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "1280": {
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "scale": 4.0,
+   "u_css": 64.0,
+   "ground": 461,
+   "imageGround": 461.0,
+   "deviceOffset": {
+    "measured": [
+     380,
+     150
+    ],
+    "expected": [
+     380.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": false,
+   "image": "C01-main-1280.png",
+   "geom": {
+    "scale": "4.0",
+    "u": "64.0",
+    "ground": "461",
+    "desk": "rect",
+    "desk_edge": "rect",
+    "desk_legs": "list",
+    "worker": "sprite:worker-1.png",
+    "pc": "sprite:computer.png",
+    "cooler": "sprite:watercooler.png",
+    "fridge": "rect",
+    "plant_pot": "rect",
+    "plant_leaf": "list",
+    "lamp_shade": "rect",
+    "lamp_pole": "rect",
+    "window": "rect",
+    "window_top": "rect",
+    "curtains": "list",
+    "clock": "rect",
+    "proj_body": "None",
+    "proj_lens": "None",
+    "proj_pole": "None",
+    "board_outer": "None",
+    "board_dark": "None",
+    "board_inner": "None",
+    "sticky": "None",
+    "aqua": "None",
+    "chair_body": "rect",
+    "rug_outer": "rect",
+    "rug_surface": "rect",
+    "mug": "rect",
+    "files": "rect",
+    "catbed_outline": "rect",
+    "catbed_shadow": "rect",
+    "catbed_base": "rect",
+    "catbed_rim": "rect",
+    "cat_fur": "list",
+    "cat_whisker": "list",
+    "cat_eye": "list",
+    "chandelier_shade": "rect",
+    "chandelier_cord": "rect"
+   }
+  },
+  "375quest": {
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "scale": null,
+   "u_css": null,
+   "ground": null,
+   "imageGround": 381.0,
+   "deviceOffset": {
+    "measured": [
+     0.0,
+     110.38
+    ],
+    "expected": [
+     0.0,
+     110.38
+    ]
+   },
+   "forcedOrigin": true,
+   "image": "B00-quest-overlay-375.png",
+   "geom": {}
+  },
+  "1280quest": {
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 564,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "scale": null,
+   "u_css": null,
+   "ground": null,
+   "imageGround": 470.0,
+   "deviceOffset": {
+    "measured": [
+     380.0,
+     150.0
+    ],
+    "expected": [
+     380.0,
+     150.0
+    ]
+   },
+   "forcedOrigin": true,
+   "image": "C00-quest-overlay-1280.png",
+   "geom": {}
+  }
+ },
+ "firstBuy": {
+  "canvasBefore": {
+   "x": 0,
+   "y": 75,
+   "w": 390,
+   "h": 608,
+   "display": "block",
+   "position": "absolute",
+   "vis": true
+  },
+  "canvasAfter": {
+   "x": 0,
+   "y": 75,
+   "w": 390,
+   "h": 595,
+   "display": "block",
+   "position": "absolute",
+   "vis": true
+  },
+  "hudBefore": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 75,
+   "display": "flex",
+   "position": "relative",
+   "vis": true
+  },
+  "hudAfter": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 75,
+   "display": "flex",
+   "position": "relative",
+   "vis": true
+  },
+  "shopBefore": {
+   "x": 0,
+   "y": 682.75,
+   "w": 390,
+   "h": 161.25,
+   "display": "block",
+   "position": "static",
+   "vis": true
+  },
+  "shopAfter": {
+   "x": 0,
+   "y": 669.5,
+   "w": 390,
+   "h": 174.5,
+   "display": "block",
+   "position": "static",
+   "vis": true
+  },
+  "fabsBefore": {
+   "x": 284,
+   "y": 575,
+   "w": 96,
+   "h": 96,
+   "display": "grid",
+   "position": "fixed",
+   "vis": true
+  },
+  "fabsAfter": {
+   "x": 284,
+   "y": 561,
+   "w": 96,
+   "h": 96,
+   "display": "grid",
+   "position": "fixed",
+   "vis": true
+  },
+  "questBefore": {
+   "rect": {
+    "x": 8,
+    "y": 75,
+    "w": 374,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "hidden": false,
+   "pointerEvents": "auto",
+   "zIndex": "4",
+   "position": "absolute"
+  },
+  "questAfter": {
+   "rect": {
+    "x": 8,
+    "y": 75,
+    "w": 374,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "hidden": false,
+   "pointerEvents": "auto",
+   "zIndex": "4",
+   "position": "absolute"
+  },
+  "cardHBefore": [
+   122.25,
+   122.25,
+   122.25,
+   122.25,
+   122.25,
+   122.25,
+   122.25,
+   122.25,
+   122.25
+  ],
+  "cardHAfter": [
+   135.5,
+   135.5,
+   135.5,
+   135.5,
+   135.5,
+   135.5,
+   135.5,
+   135.5,
+   135.5
+  ],
+  "coffeeNextBefore": [
+   "+1 点击力"
+  ],
+  "coffeeNextAfter": [
+   "+1 点击力 · 第一杯，回魂"
+  ],
+  "shopLevelCss": {
+   "position": "absolute",
+   "display": "block",
+   "minHeight": "13px",
+   "height": 13
+  },
+  "jumpFrames": {
+   "hudH": 0,
+   "shopH": 1,
+   "canvasY": 0,
+   "canvasH": 1,
+   "fabsY": 1,
+   "questH": 0,
+   "cardH": 1
+  },
+  "worstJump": {
+   "key": "fabsY",
+   "delta": -14,
+   "t": 9271,
+   "i": 2
+  },
+  "frames": 103,
+  "landmarksBefore": {
+   "ground": {
+    "x": 0,
+    "y": 501,
+    "w": 0,
+    "h": 0
+   },
+   "desk": {
+    "x": 113,
+    "y": 405,
+    "w": 164,
+    "h": 12
+   },
+   "worker": {
+    "x": 148,
+    "y": 332,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "x": 205,
+    "y": 347,
+    "w": 64,
+    "h": 64
+   },
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101
+   },
+   "clock": {
+    "x": 281.0,
+    "y": 154.2,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48
+   },
+   "cooler": {
+    "x": 287,
+    "y": 421,
+    "w": 80,
+    "h": 80
+   },
+   "board": {
+    "x": 200,
+    "y": 287,
+    "w": 111,
+    "h": 72
+   }
+  },
+  "landmarksAfter": {
+   "ground": {
+    "x": 0,
+    "y": 492,
+    "w": 0,
+    "h": 0
+   },
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12
+   },
+   "worker": {
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64
+   },
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101
+   },
+   "clock": {
+    "x": 281.0,
+    "y": 154.2,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48
+   },
+   "cooler": {
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80
+   },
+   "board": {
+    "x": 200,
+    "y": 277,
+    "w": 111,
+    "h": 73
+   }
+  },
+  "landmarksBoot": {
+   "ground": {
+    "x": 0,
+    "y": 501,
+    "w": 0,
+    "h": 0
+   },
+   "desk": {
+    "x": 113,
+    "y": 405,
+    "w": 164,
+    "h": 12
+   },
+   "worker": {
+    "x": 148,
+    "y": 332,
+    "w": 80,
+    "h": 80
+   },
+   "pc": {
+    "x": 205,
+    "y": 347,
+    "w": 64,
+    "h": 64
+   },
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101
+   },
+   "clock": {
+    "x": 281.0,
+    "y": 154.2,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48
+   },
+   "cooler": {
+    "x": 287,
+    "y": 421,
+    "w": 80,
+    "h": 80
+   },
+   "board": {
+    "x": 200,
+    "y": 287,
+    "w": 111,
+    "h": 72
+   }
+  },
+  "groundFrameBefore": 501,
+  "groundFrameAfter": 492,
+  "groundImageBefore": 501.0,
+  "groundImageAfter": 492.0,
+  "groundImageBoot": 501.0,
+  "childProbe": {
+   "before": {
+    "card": {
+     "x": 8,
+     "y": 692.75,
+     "w": 140,
+     "h": 122.25,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 122.25,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 19,
+      "y": 703.75,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力",
+      "x": 19,
+      "y": 724.75,
+      "w": 118,
+      "h": 16.25,
+      "lh": "16.25px",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 19,
+      "y": 744,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "15 摸鱼值",
+      "x": 19,
+      "y": 765,
+      "w": 118,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "再戳 15 下",
+      "x": 19,
+      "y": 789,
+      "w": 118,
+      "h": 17,
+      "lh": "normal",
+      "fs": "12px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "",
+      "x": 139,
+      "y": 699.75,
+      "w": 0,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 139,
+     "y": 699.75,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 161.25,
+    "canvasH": 608,
+    "hudH": 75,
+    "fabsY": 575,
+    "shopNext": {
+     "text": "+1 点击力",
+     "h": 16.25,
+     "numLines": 1
+    }
+   },
+   "cardsAutoOpenAt390": false,
+   "before2": {
+    "card": {
+     "x": 8,
+     "y": 692.75,
+     "w": 140,
+     "h": 122.25,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 122.25,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 19,
+      "y": 703.75,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力",
+      "x": 19,
+      "y": 724.75,
+      "w": 118,
+      "h": 16.25,
+      "lh": "16.25px",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 19,
+      "y": 744,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "15 摸鱼值",
+      "x": 19,
+      "y": 768,
+      "w": 118,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "",
+      "x": 19,
+      "y": 792,
+      "w": 118,
+      "h": 14,
+      "lh": "normal",
+      "fs": "12px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "",
+      "x": 139,
+      "y": 699.75,
+      "w": 0,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 139,
+     "y": 699.75,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 161.25,
+    "canvasH": 608,
+    "hudH": 75,
+    "fabsY": 575,
+    "shopNext": {
+     "text": "+1 点击力",
+     "h": 16.25,
+     "numLines": 1
+    }
+   },
+   "after": {
+    "card": {
+     "x": 8,
+     "y": 679.5,
+     "w": 140,
+     "h": 135.5,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 135.5,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 19,
+      "y": 690.5,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力 · 第一杯，回魂",
+      "x": 19,
+      "y": 711.5,
+      "w": 118,
+      "h": 32.5,
+      "lh": "16.25px",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 19,
+      "y": 747,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "18 摸鱼值",
+      "x": 19,
+      "y": 768,
+      "w": 118,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "",
+      "x": 19,
+      "y": 792,
+      "w": 118,
+      "h": 14,
+      "lh": "normal",
+      "fs": "12px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "Lv.1",
+      "x": 121.53,
+      "y": 686.5,
+      "w": 17.47,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 121.53,
+     "y": 686.5,
+     "w": 17.47,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 174.5,
+    "canvasH": 595,
+    "hudH": 75,
+    "fabsY": 561,
+    "shopNext": {
+     "text": "+1 点击力 · 第一杯，回魂",
+     "h": 32.5,
+     "numLines": 2
+    }
+   },
+   "buy": {
+    "rect": {
+     "x": 8,
+     "y": 692.75,
+     "w": 140,
+     "h": 122.25,
+     "cx": 78,
+     "cy": 753.875
+    },
+    "ok": true
+   },
+   "stateAfter": {
+    "moyu": 20.946608399885715,
+    "totalEarned": 35.946608399885825,
+    "levels": {
+     "coffee": 1
+    },
+    "decor": [],
+    "totalClicks": 30,
+    "cards": {
+     "date": "2026-12-01",
+     "offers": [
+      "ac_broken",
+      "deadline",
+      "intern_ask"
+     ],
+     "chosen": null,
+     "until": 0,
+     "nextDayGuaranteed": null,
+     "dismissed": false,
+     "chosenDate": ""
+    },
+    "dailyCardChoices": "",
+    "rankIndex": 1,
+    "onboarding": true
+   }
+  },
+  "jump375": {
+   "beforeProbe": {
+    "vw": 375,
+    "vh": 667,
+    "dpr": 2,
+    "hud": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 55.19,
+     "display": "flex",
+     "position": "relative",
+     "vis": true
+    },
+    "shop": {
+     "x": 0,
+     "y": 521.5,
+     "w": 375,
+     "h": 145.5,
+     "display": "block",
+     "position": "static",
+     "vis": true
+    },
+    "canvas": {
+     "x": 0,
+     "y": 55.19,
+     "w": 375,
+     "h": 466,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "fabs": {
+     "x": 269,
+     "y": 413,
+     "w": 96,
+     "h": 96,
+     "display": "grid",
+     "position": "fixed",
+     "vis": true
+    },
+    "stageWrap": {
+     "x": 0,
+     "y": 55.19,
+     "w": 375,
+     "h": 466.31,
+     "display": "block",
+     "position": "relative",
+     "vis": true
+    },
+    "app": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 667,
+     "display": "flex",
+     "position": "static",
+     "vis": true
+    },
+    "quest": {
+     "rect": {
+      "x": 8,
+      "y": 55.19,
+      "w": 359,
+      "h": 46,
+      "display": "block",
+      "position": "absolute",
+      "vis": true
+     },
+     "hidden": false,
+     "pointerEvents": "auto",
+     "zIndex": "4",
+     "position": "absolute"
+    },
+    "questOverlapCanvas": {
+     "x": 8,
+     "y": 55.19,
+     "w": 359,
+     "h": 46,
+     "area": 16514
+    },
+    "shopLevelCss": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px",
+     "height": 13
+    },
+    "cards": [
+     {
+      "id": "coffee",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+1 点击力",
+      "remain": "再戳 14 下"
+     },
+     {
+      "id": "phone",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+1/秒 · ×2差5级",
+      "remain": "约 10 秒 可买"
+     },
+     {
+      "id": "water",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+2 点击力",
+      "remain": "再戳 99 下"
+     },
+     {
+      "id": "toilet",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5/秒",
+      "remain": "约 2 分钟 可买"
+     },
+     {
+      "id": "chair",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5 点击力",
+      "remain": "约 3 分钟 可买"
+     },
+     {
+      "id": "group",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+15/秒",
+      "remain": "约 13 分钟 可买"
+     },
+     {
+      "id": "meeting",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+50/秒",
+      "remain": "约 1.3 小时 可买"
+     },
+     {
+      "id": "deep",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+180/秒 · ×2差5级",
+      "remain": "约 8.0 小时 可买"
+     },
+     {
+      "id": "retire",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+700/秒",
+      "remain": "约 2.2 天 可买"
+     }
+    ],
+    "shopHVar": "146px",
+    "bodyClass": "onboarding",
+    "totalClicks": 1,
+    "onboarding": true
+   },
+   "cardsAutoOpen": false,
+   "before": {
+    "card": {
+     "x": 6,
+     "y": 528.5,
+     "w": 140,
+     "h": 112.5,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 112.5,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 15,
+      "y": 537.5,
+      "w": 122,
+      "h": 17,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力",
+      "x": 15,
+      "y": 557.5,
+      "w": 122,
+      "h": 12.5,
+      "lh": "12.5px",
+      "fs": "10px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 15,
+      "y": 573,
+      "w": 122,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "15 摸鱼值",
+      "x": 15,
+      "y": 594,
+      "w": 122,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "",
+      "x": 15,
+      "y": 618,
+      "w": 122,
+      "h": 14,
+      "lh": "normal",
+      "fs": "10px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "",
+      "x": 137,
+      "y": 535.5,
+      "w": 0,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 137,
+     "y": 535.5,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 145.5,
+    "canvasH": 466,
+    "hudH": 55.1875,
+    "fabsY": 413,
+    "shopNext": {
+     "text": "+1 点击力",
+     "h": 12.5,
+     "numLines": 1
+    }
+   },
+   "beforeProbe2": {
+    "vw": 375,
+    "vh": 667,
+    "dpr": 2,
+    "hud": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 55.19,
+     "display": "flex",
+     "position": "relative",
+     "vis": true
+    },
+    "shop": {
+     "x": 0,
+     "y": 521.5,
+     "w": 375,
+     "h": 145.5,
+     "display": "block",
+     "position": "static",
+     "vis": true
+    },
+    "canvas": {
+     "x": 0,
+     "y": 55.19,
+     "w": 375,
+     "h": 466,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "fabs": {
+     "x": 269,
+     "y": 413,
+     "w": 96,
+     "h": 96,
+     "display": "grid",
+     "position": "fixed",
+     "vis": true
+    },
+    "stageWrap": {
+     "x": 0,
+     "y": 55.19,
+     "w": 375,
+     "h": 466.31,
+     "display": "block",
+     "position": "relative",
+     "vis": true
+    },
+    "app": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 667,
+     "display": "flex",
+     "position": "static",
+     "vis": true
+    },
+    "quest": {
+     "rect": {
+      "x": 8,
+      "y": 55.19,
+      "w": 359,
+      "h": 46,
+      "display": "block",
+      "position": "absolute",
+      "vis": true
+     },
+     "hidden": false,
+     "pointerEvents": "auto",
+     "zIndex": "4",
+     "position": "absolute"
+    },
+    "questOverlapCanvas": {
+     "x": 8,
+     "y": 55.19,
+     "w": 359,
+     "h": 46,
+     "area": 16514
+    },
+    "shopLevelCss": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px",
+     "height": 13
+    },
+    "cards": [
+     {
+      "id": "coffee",
+      "h": 112.5,
+      "lv": "",
+      "disabled": false,
+      "next": "+1 点击力",
+      "remain": ""
+     },
+     {
+      "id": "phone",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+1/秒 · ×2差5级",
+      "remain": "约 3 秒 可买"
+     },
+     {
+      "id": "water",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+2 点击力",
+      "remain": "再戳 63 下"
+     },
+     {
+      "id": "toilet",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5/秒",
+      "remain": "约 2 分钟 可买"
+     },
+     {
+      "id": "chair",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5 点击力",
+      "remain": "约 2 分钟 可买"
+     },
+     {
+      "id": "group",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+15/秒",
+      "remain": "约 13 分钟 可买"
+     },
+     {
+      "id": "meeting",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+50/秒",
+      "remain": "约 1.3 小时 可买"
+     },
+     {
+      "id": "deep",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+180/秒 · ×2差5级",
+      "remain": "约 8.0 小时 可买"
+     },
+     {
+      "id": "retire",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+700/秒",
+      "remain": "约 2.2 天 可买"
+     }
+    ],
+    "shopHVar": "146px",
+    "bodyClass": "onboarding",
+    "totalClicks": 31,
+    "onboarding": true
+   },
+   "after": {
+    "card": {
+     "x": 6,
+     "y": 528.5,
+     "w": 140,
+     "h": 112.5,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 112.5,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 15,
+      "y": 537.5,
+      "w": 122,
+      "h": 17,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力 · 第一杯，回魂",
+      "x": 15,
+      "y": 557.5,
+      "w": 122,
+      "h": 12.5,
+      "lh": "12.5px",
+      "fs": "10px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 15,
+      "y": 573,
+      "w": 122,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "18 摸鱼值",
+      "x": 15,
+      "y": 594,
+      "w": 122,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "",
+      "x": 15,
+      "y": 618,
+      "w": 122,
+      "h": 14,
+      "lh": "normal",
+      "fs": "10px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "Lv.1",
+      "x": 119.53,
+      "y": 535.5,
+      "w": 17.47,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 119.53,
+     "y": 535.5,
+     "w": 17.47,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 145.5,
+    "canvasH": 466,
+    "hudH": 55.1875,
+    "fabsY": 413,
+    "shopNext": {
+     "text": "+1 点击力 · 第一杯，回魂",
+     "h": 12.5,
+     "numLines": 1
+    }
+   },
+   "afterProbe": {
+    "vw": 375,
+    "vh": 667,
+    "dpr": 2,
+    "hud": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 55.19,
+     "display": "flex",
+     "position": "relative",
+     "vis": true
+    },
+    "shop": {
+     "x": 0,
+     "y": 521.5,
+     "w": 375,
+     "h": 145.5,
+     "display": "block",
+     "position": "static",
+     "vis": true
+    },
+    "canvas": {
+     "x": 0,
+     "y": 55.19,
+     "w": 375,
+     "h": 466,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "fabs": {
+     "x": 269,
+     "y": 413,
+     "w": 96,
+     "h": 96,
+     "display": "grid",
+     "position": "fixed",
+     "vis": true
+    },
+    "stageWrap": {
+     "x": 0,
+     "y": 55.19,
+     "w": 375,
+     "h": 466.31,
+     "display": "block",
+     "position": "relative",
+     "vis": true
+    },
+    "app": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 667,
+     "display": "flex",
+     "position": "static",
+     "vis": true
+    },
+    "quest": {
+     "rect": {
+      "x": 8,
+      "y": 55.19,
+      "w": 359,
+      "h": 46,
+      "display": "block",
+      "position": "absolute",
+      "vis": true
+     },
+     "hidden": false,
+     "pointerEvents": "auto",
+     "zIndex": "4",
+     "position": "absolute"
+    },
+    "questOverlapCanvas": {
+     "x": 8,
+     "y": 55.19,
+     "w": 359,
+     "h": 46,
+     "area": 16514
+    },
+    "shopLevelCss": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px",
+     "height": 13
+    },
+    "cards": [
+     {
+      "id": "coffee",
+      "h": 112.5,
+      "lv": "Lv.1",
+      "disabled": false,
+      "next": "+1 点击力 · 第一杯，回魂",
+      "remain": ""
+     },
+     {
+      "id": "phone",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+1/秒 · ×2差5级",
+      "remain": "约 3 秒 可买"
+     },
+     {
+      "id": "water",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+2 点击力",
+      "remain": "再戳 39 下"
+     },
+     {
+      "id": "toilet",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5/秒",
+      "remain": "约 57 秒 可买"
+     },
+     {
+      "id": "chair",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5 点击力",
+      "remain": "约 1 分钟 可买"
+     },
+     {
+      "id": "group",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+15/秒",
+      "remain": "约 6 分钟 可买"
+     },
+     {
+      "id": "meeting",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+50/秒",
+      "remain": "约 41 分钟 可买"
+     },
+     {
+      "id": "deep",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+180/秒 · ×2差5级",
+      "remain": "约 4.1 小时 可买"
+     },
+     {
+      "id": "retire",
+      "h": 112.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+700/秒",
+      "remain": "约 1.1 天 可买"
+     }
+    ],
+    "shopHVar": "146px",
+    "bodyClass": "onboarding",
+    "totalClicks": 31,
+    "onboarding": true
+   },
+   "buy": {
+    "rect": {
+     "x": 6,
+     "y": 528.5,
+     "w": 140,
+     "h": 112.5,
+     "cx": 76,
+     "cy": 584.75
+    },
+    "ok": true
+   }
+  },
+  "jump1280": {
+   "beforeProbe": {
+    "vw": 1280,
+    "vh": 800,
+    "dpr": 2,
+    "hud": {
+     "x": 190,
+     "y": 0,
+     "w": 900,
+     "h": 75,
+     "display": "flex",
+     "position": "relative",
+     "vis": true
+    },
+    "shop": {
+     "x": 190,
+     "y": 638.75,
+     "w": 900,
+     "h": 161.25,
+     "display": "block",
+     "position": "static",
+     "vis": true
+    },
+    "canvas": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 564,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "fabs": {
+     "x": 984,
+     "y": 531,
+     "w": 96,
+     "h": 96,
+     "display": "grid",
+     "position": "fixed",
+     "vis": true
+    },
+    "stageWrap": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 563.75,
+     "display": "block",
+     "position": "relative",
+     "vis": true
+    },
+    "app": {
+     "x": 190,
+     "y": 0,
+     "w": 900,
+     "h": 800,
+     "display": "flex",
+     "position": "static",
+     "vis": true
+    },
+    "quest": {
+     "rect": {
+      "x": 198,
+      "y": 75,
+      "w": 884,
+      "h": 46,
+      "display": "block",
+      "position": "absolute",
+      "vis": true
+     },
+     "hidden": false,
+     "pointerEvents": "auto",
+     "zIndex": "4",
+     "position": "absolute"
+    },
+    "questOverlapCanvas": {
+     "x": 198,
+     "y": 75,
+     "w": 884,
+     "h": 46,
+     "area": 40664
+    },
+    "shopLevelCss": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px",
+     "height": 13
+    },
+    "cards": [
+     {
+      "id": "coffee",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+1 点击力",
+      "remain": "再戳 14 下"
+     },
+     {
+      "id": "phone",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+1/秒 · ×2差5级",
+      "remain": "约 10 秒 可买"
+     },
+     {
+      "id": "water",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+2 点击力",
+      "remain": "再戳 99 下"
+     },
+     {
+      "id": "toilet",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+5/秒",
+      "remain": "约 2 分钟 可买"
+     },
+     {
+      "id": "chair",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+5 点击力",
+      "remain": "约 3 分钟 可买"
+     },
+     {
+      "id": "group",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+15/秒",
+      "remain": "约 13 分钟 可买"
+     },
+     {
+      "id": "meeting",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+50/秒",
+      "remain": "约 1.3 小时 可买"
+     },
+     {
+      "id": "deep",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+180/秒 · ×2差5级",
+      "remain": "约 8.0 小时 可买"
+     },
+     {
+      "id": "retire",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+700/秒",
+      "remain": "约 2.2 天 可买"
+     }
+    ],
+    "shopHVar": "161px",
+    "bodyClass": "onboarding",
+    "totalClicks": 1,
+    "onboarding": true
+   },
+   "cardsAutoOpen": false,
+   "before": {
+    "card": {
+     "x": 198,
+     "y": 648.75,
+     "w": 140,
+     "h": 122.25,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 122.25,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 209,
+      "y": 659.75,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力",
+      "x": 209,
+      "y": 680.75,
+      "w": 118,
+      "h": 16.25,
+      "lh": "16.25px",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 209,
+      "y": 700,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "15 摸鱼值",
+      "x": 209,
+      "y": 724,
+      "w": 118,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "",
+      "x": 209,
+      "y": 748,
+      "w": 118,
+      "h": 14,
+      "lh": "normal",
+      "fs": "12px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "",
+      "x": 329,
+      "y": 655.75,
+      "w": 0,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 329,
+     "y": 655.75,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 161.25,
+    "canvasH": 564,
+    "hudH": 75,
+    "fabsY": 531,
+    "shopNext": {
+     "text": "+1 点击力",
+     "h": 16.25,
+     "numLines": 1
+    }
+   },
+   "beforeProbe2": {
+    "vw": 1280,
+    "vh": 800,
+    "dpr": 2,
+    "hud": {
+     "x": 190,
+     "y": 0,
+     "w": 900,
+     "h": 75,
+     "display": "flex",
+     "position": "relative",
+     "vis": true
+    },
+    "shop": {
+     "x": 190,
+     "y": 638.75,
+     "w": 900,
+     "h": 161.25,
+     "display": "block",
+     "position": "static",
+     "vis": true
+    },
+    "canvas": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 564,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "fabs": {
+     "x": 984,
+     "y": 531,
+     "w": 96,
+     "h": 96,
+     "display": "grid",
+     "position": "fixed",
+     "vis": true
+    },
+    "stageWrap": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 563.75,
+     "display": "block",
+     "position": "relative",
+     "vis": true
+    },
+    "app": {
+     "x": 190,
+     "y": 0,
+     "w": 900,
+     "h": 800,
+     "display": "flex",
+     "position": "static",
+     "vis": true
+    },
+    "quest": {
+     "rect": {
+      "x": 198,
+      "y": 75,
+      "w": 884,
+      "h": 46,
+      "display": "block",
+      "position": "absolute",
+      "vis": true
+     },
+     "hidden": false,
+     "pointerEvents": "auto",
+     "zIndex": "4",
+     "position": "absolute"
+    },
+    "questOverlapCanvas": {
+     "x": 198,
+     "y": 75,
+     "w": 884,
+     "h": 46,
+     "area": 40664
+    },
+    "shopLevelCss": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px",
+     "height": 13
+    },
+    "cards": [
+     {
+      "id": "coffee",
+      "h": 122.25,
+      "lv": "",
+      "disabled": false,
+      "next": "+1 点击力",
+      "remain": ""
+     },
+     {
+      "id": "phone",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+1/秒 · ×2差5级",
+      "remain": "约 3 秒 可买"
+     },
+     {
+      "id": "water",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+2 点击力",
+      "remain": "再戳 63 下"
+     },
+     {
+      "id": "toilet",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+5/秒",
+      "remain": "约 2 分钟 可买"
+     },
+     {
+      "id": "chair",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+5 点击力",
+      "remain": "约 2 分钟 可买"
+     },
+     {
+      "id": "group",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+15/秒",
+      "remain": "约 13 分钟 可买"
+     },
+     {
+      "id": "meeting",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+50/秒",
+      "remain": "约 1.3 小时 可买"
+     },
+     {
+      "id": "deep",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+180/秒 · ×2差5级",
+      "remain": "约 8.0 小时 可买"
+     },
+     {
+      "id": "retire",
+      "h": 122.25,
+      "lv": "",
+      "disabled": true,
+      "next": "+700/秒",
+      "remain": "约 2.2 天 可买"
+     }
+    ],
+    "shopHVar": "161px",
+    "bodyClass": "onboarding",
+    "totalClicks": 31,
+    "onboarding": true
+   },
+   "after": {
+    "card": {
+     "x": 198,
+     "y": 635.5,
+     "w": 140,
+     "h": 135.5,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "relative",
+     "disp": "flex"
+    },
+    "cardH": 135.5,
+    "children": [
+     {
+      "cls": "shop-top",
+      "text": "点了才赚咖啡续命",
+      "x": 209,
+      "y": 646.5,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13.3333px",
+      "pos": "static",
+      "disp": "flex"
+     },
+     {
+      "cls": "shop-next",
+      "text": "+1 点击力 · 第一杯，回魂",
+      "x": 209,
+      "y": 667.5,
+      "w": 118,
+      "h": 32.5,
+      "lh": "16.25px",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-value",
+      "text": "★ 点击最优",
+      "x": 209,
+      "y": 703,
+      "w": 118,
+      "h": 18,
+      "lh": "normal",
+      "fs": "13px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-cost",
+      "text": "18 摸鱼值",
+      "x": 209,
+      "y": 724,
+      "w": 118,
+      "h": 21,
+      "lh": "normal",
+      "fs": "15px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-remain",
+      "text": "",
+      "x": 209,
+      "y": 748,
+      "w": 118,
+      "h": 14,
+      "lh": "normal",
+      "fs": "12px",
+      "pos": "static",
+      "disp": "block"
+     },
+     {
+      "cls": "shop-level",
+      "text": "Lv.1",
+      "x": 311.53,
+      "y": 642.5,
+      "w": 17.47,
+      "h": 13,
+      "lh": "13px",
+      "fs": "10px",
+      "pos": "absolute",
+      "disp": "block"
+     }
+    ],
+    "level": {
+     "x": 311.53,
+     "y": 642.5,
+     "w": 17.47,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block",
+     "css": {
+      "position": "absolute",
+      "display": "block",
+      "minHeight": "13px"
+     }
+    },
+    "shopH": 174.5,
+    "canvasH": 551,
+    "hudH": 75,
+    "fabsY": 517,
+    "shopNext": {
+     "text": "+1 点击力 · 第一杯，回魂",
+     "h": 32.5,
+     "numLines": 2
+    }
+   },
+   "afterProbe": {
+    "vw": 1280,
+    "vh": 800,
+    "dpr": 2,
+    "hud": {
+     "x": 190,
+     "y": 0,
+     "w": 900,
+     "h": 75,
+     "display": "flex",
+     "position": "relative",
+     "vis": true
+    },
+    "shop": {
+     "x": 190,
+     "y": 625.5,
+     "w": 900,
+     "h": 174.5,
+     "display": "block",
+     "position": "static",
+     "vis": true
+    },
+    "canvas": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 551,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "fabs": {
+     "x": 984,
+     "y": 517,
+     "w": 96,
+     "h": 96,
+     "display": "grid",
+     "position": "fixed",
+     "vis": true
+    },
+    "stageWrap": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 550.5,
+     "display": "block",
+     "position": "relative",
+     "vis": true
+    },
+    "app": {
+     "x": 190,
+     "y": 0,
+     "w": 900,
+     "h": 800,
+     "display": "flex",
+     "position": "static",
+     "vis": true
+    },
+    "quest": {
+     "rect": {
+      "x": 198,
+      "y": 75,
+      "w": 884,
+      "h": 46,
+      "display": "block",
+      "position": "absolute",
+      "vis": true
+     },
+     "hidden": false,
+     "pointerEvents": "auto",
+     "zIndex": "4",
+     "position": "absolute"
+    },
+    "questOverlapCanvas": {
+     "x": 198,
+     "y": 75,
+     "w": 884,
+     "h": 46,
+     "area": 40664
+    },
+    "shopLevelCss": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px",
+     "height": 13
+    },
+    "cards": [
+     {
+      "id": "coffee",
+      "h": 135.5,
+      "lv": "Lv.1",
+      "disabled": false,
+      "next": "+1 点击力 · 第一杯，回魂",
+      "remain": ""
+     },
+     {
+      "id": "phone",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+1/秒 · ×2差5级",
+      "remain": "约 3 秒 可买"
+     },
+     {
+      "id": "water",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+2 点击力",
+      "remain": "再戳 39 下"
+     },
+     {
+      "id": "toilet",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5/秒",
+      "remain": "约 57 秒 可买"
+     },
+     {
+      "id": "chair",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+5 点击力",
+      "remain": "约 1 分钟 可买"
+     },
+     {
+      "id": "group",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+15/秒",
+      "remain": "约 6 分钟 可买"
+     },
+     {
+      "id": "meeting",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+50/秒",
+      "remain": "约 41 分钟 可买"
+     },
+     {
+      "id": "deep",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+180/秒 · ×2差5级",
+      "remain": "约 4.1 小时 可买"
+     },
+     {
+      "id": "retire",
+      "h": 135.5,
+      "lv": "",
+      "disabled": true,
+      "next": "+700/秒",
+      "remain": "约 1.1 天 可买"
+     }
+    ],
+    "shopHVar": "175px",
+    "bodyClass": "onboarding",
+    "totalClicks": 31,
+    "onboarding": true
+   },
+   "buy": {
+    "rect": {
+     "x": 198,
+     "y": 648.75,
+     "w": 140,
+     "h": 122.25,
+     "cx": 268,
+     "cy": 709.875
+    },
+    "ok": true
+   }
+  },
+  "landmarkDeltaY": {
+   "groundFrame": -9,
+   "desk": -9,
+   "worker": -9,
+   "pc": -9,
+   "window": 0,
+   "chandelier_shade": 0,
+   "chandelier_cord": 0,
+   "cooler": -9,
+   "board": -10,
+   "clock": 0.0
+  },
+  "canvasDeltaH": -13,
+  "shopDeltaH": 13.25,
+  "fabsDeltaY": -14,
+  "hudDeltaH": 0,
+  "groundDeltaFrame": -9,
+  "groundDeltaImage": -9.0,
+  "sceneShiftPctOfCanvasH": 1.5
+ },
+ "questOverlay": {
+  "390": {
+   "tag": "390",
+   "questRect": {
+    "x": 8,
+    "y": 75,
+    "w": 374,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "overlapCanvas": {
+    "x": 8,
+    "y": 75,
+    "w": 374,
+    "h": 46,
+    "area": 17204
+   },
+   "pctOfCanvas": 7.26,
+   "deadBandH": 46,
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 608,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "inBand": {
+    "x": 195,
+    "y": 98,
+    "hit": {
+     "tag": "SPAN",
+     "id": "quest-text",
+     "cls": "",
+     "rect": {
+      "x": 18,
+      "y": 83,
+      "w": 354,
+      "h": 21
+     },
+     "disabled": false,
+     "pe": "auto"
+    },
+    "clicksDelta": 0
+   },
+   "belowBand": {
+    "x": 195,
+    "y": 133,
+    "hit": {
+     "tag": "CANVAS",
+     "id": "stage",
+     "cls": "",
+     "rect": {
+      "x": 0,
+      "y": 75,
+      "w": 390,
+      "h": 608
+     },
+     "disabled": false,
+     "pe": "auto"
+    },
+    "clicksDelta": 1
+   },
+   "pointerEvents": "auto"
+  },
+  "375": {
+   "tag": "375",
+   "questRect": {
+    "x": 8,
+    "y": 55.19,
+    "w": 359,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "overlapCanvas": {
+    "x": 8,
+    "y": 55.19,
+    "w": 359,
+    "h": 46,
+    "area": 16514
+   },
+   "pctOfCanvas": 9.45,
+   "deadBandH": 46,
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "inBand": {
+    "x": 187.5,
+    "y": 78.2,
+    "hit": {
+     "tag": "SPAN",
+     "id": "quest-text",
+     "cls": "",
+     "rect": {
+      "x": 18,
+      "y": 63.1875,
+      "w": 339,
+      "h": 21
+     },
+     "disabled": false,
+     "pe": "auto"
+    },
+    "clicksDelta": 0
+   },
+   "belowBand": {
+    "x": 187.5,
+    "y": 115.2,
+    "hit": {
+     "tag": "CANVAS",
+     "id": "stage",
+     "cls": "",
+     "rect": {
+      "x": 0,
+      "y": 55.1875,
+      "w": 375,
+      "h": 466
+     },
+     "disabled": false,
+     "pe": "auto"
+    },
+    "clicksDelta": 1
+   },
+   "pointerEvents": "auto"
+  },
+  "1280": {
+   "tag": "1280",
+   "questRect": {
+    "x": 198,
+    "y": 75,
+    "w": 884,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "overlapCanvas": {
+    "x": 198,
+    "y": 75,
+    "w": 884,
+    "h": 46,
+    "area": 40664
+   },
+   "pctOfCanvas": 8.01,
+   "deadBandH": 46,
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 564,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "inBand": {
+    "x": 640,
+    "y": 98,
+    "hit": {
+     "tag": "SPAN",
+     "id": "quest-text",
+     "cls": "",
+     "rect": {
+      "x": 208,
+      "y": 83,
+      "w": 864,
+      "h": 21
+     },
+     "disabled": false,
+     "pe": "auto"
+    },
+    "clicksDelta": 0
+   },
+   "belowBand": {
+    "x": 640,
+    "y": 135,
+    "hit": {
+     "tag": "CANVAS",
+     "id": "stage",
+     "cls": "",
+     "rect": {
+      "x": 190,
+      "y": 75,
+      "w": 900,
+      "h": 564
+     },
+     "disabled": false,
+     "pe": "auto"
+    },
+    "clicksDelta": 1
+   },
+   "pointerEvents": "auto"
+  },
+  "coveredSceneObjects390": [
+   {
+    "scene": "chandelier_cord",
+    "overlap": {
+     "w": 6,
+     "h": 46,
+     "area": 276,
+     "positive": true
+    },
+    "coveredPctOfScene": 95.8
+   }
+  ]
+ },
+ "fix1_lamp": {
+  "390": {
+   "tag": "390",
+   "shade": {
+    "x": 113,
+    "y": 331,
+    "w": 35,
+    "h": 15,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "pole": {
+    "x": 125,
+    "y": 345,
+    "w": 9,
+    "h": 58,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 48,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 48,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "shadeCenterX": 130.5,
+   "poleBottom": 403,
+   "shadeXpc": {
+    "w": -57,
+    "h": 8,
+    "area": 0,
+    "positive": false
+   },
+   "poleXpc": {
+    "w": -71,
+    "h": 57,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXworker": {
+    "w": 0,
+    "h": 15,
+    "area": 0,
+    "positive": false
+   },
+   "poleXworker": {
+    "w": -14,
+    "h": 58,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXchair": {
+    "w": 1,
+    "h": 15,
+    "area": 15,
+    "positive": true
+   },
+   "poleXchair": {
+    "w": -13,
+    "h": 51,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXdesk": {
+    "w": 35,
+    "h": -50,
+    "area": 0,
+    "positive": false
+   },
+   "poleBottomVsDeskTop": 7,
+   "shadeVsWorkerCenterX": -35,
+   "poleVisiblePx": 1236,
+   "poleExpectedPx": 2088,
+   "poleVisibleRatio": 0.59,
+   "poleVisibleBBox": {
+    "x": 125.0,
+    "y": 346.0,
+    "w": 9.0,
+    "h": 47.0,
+    "px": 1236
+   },
+   "shadeVisiblePx": 2040,
+   "shadeExpectedPx": 2100,
+   "shadeVisibleRatio": 0.97,
+   "shadeXwindow": {
+    "w": 35,
+    "h": -83,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXchandelier_shade": {
+    "w": -4,
+    "h": -188,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXclock_bbox": {
+    "w": -131.5,
+    "h": -132.1,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXcurtains": [
+    {
+     "w": -43,
+     "h": -64,
+     "area": 0,
+     "positive": false
+    },
+    {
+     "w": -80,
+     "h": -64,
+     "area": 0,
+     "positive": false
+    }
+   ],
+   "poleXcurtains": [
+    {
+     "w": -55,
+     "h": -78,
+     "area": 0,
+     "positive": false
+    },
+    {
+     "w": -94,
+     "h": -78,
+     "area": 0,
+     "positive": false
+    }
+   ],
+   "poleHiddenBy_desk": {
+    "w": 9,
+    "h": 7,
+    "area": 63,
+    "positive": true
+   },
+   "poleGeomHiddenRatio": 0.12,
+   "poleOccluders": {
+    "mug": {
+     "x": 114,
+     "y": 374,
+     "w": 17,
+     "h": 22,
+     "c": "#ddd6c6",
+     "a": 1
+    },
+    "files": {
+     "x": 134,
+     "y": 383,
+     "w": 19,
+     "h": 13,
+     "c": "#cfd6e6",
+     "a": 1
+    }
+   },
+   "poleVisiblePct": 59.2
+  },
+  "375": {
+   "tag": "375",
+   "shade": {
+    "x": 106,
+    "y": 212.19,
+    "w": 34,
+    "h": 15,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "pole": {
+    "x": 118,
+    "y": 226.19,
+    "w": 9,
+    "h": 58,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 16,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 197,
+    "y": 219.19,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 0,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 140,
+    "y": 204.19,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "desk": {
+    "x": 106,
+    "y": 277.19,
+    "w": 163,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "shadeCenterX": 123.0,
+   "poleBottom": 284.2,
+   "shadeXpc": {
+    "w": -57,
+    "h": 8.0,
+    "area": 0.0,
+    "positive": false
+   },
+   "poleXpc": {
+    "w": -70,
+    "h": 57.0,
+    "area": 0.0,
+    "positive": false
+   },
+   "shadeXworker": {
+    "w": 0,
+    "h": 15.0,
+    "area": 0.0,
+    "positive": false
+   },
+   "poleXworker": {
+    "w": -13,
+    "h": 58.0,
+    "area": 0.0,
+    "positive": false
+   },
+   "shadeXchair": {
+    "w": 0,
+    "h": 15.0,
+    "area": 0.0,
+    "positive": false
+   },
+   "poleXchair": {
+    "w": -13,
+    "h": 51.0,
+    "area": 0.0,
+    "positive": false
+   },
+   "shadeXdesk": {
+    "w": 34,
+    "h": -50.0,
+    "area": 0,
+    "positive": false
+   },
+   "poleBottomVsDeskTop": 7.0,
+   "shadeVsWorkerCenterX": -34,
+   "poleVisiblePx": 1292,
+   "poleExpectedPx": 2088,
+   "poleVisibleRatio": 0.62,
+   "poleVisibleBBox": {
+    "x": 118.0,
+    "y": 227.0,
+    "w": 9.0,
+    "h": 47.0,
+    "px": 1292
+   },
+   "shadeVisiblePx": 2040,
+   "shadeExpectedPx": 2040,
+   "shadeVisibleRatio": 1.0,
+   "shadeXwindow": {
+    "w": 34,
+    "h": -27.0,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXchandelier_shade": {
+    "w": -4,
+    "h": -89.0,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXclock_bbox": {
+    "w": -124.5,
+    "h": -33.1,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXcurtains": [
+    {
+     "w": -36,
+     "h": -8.0,
+     "area": 0,
+     "positive": false
+    },
+    {
+     "w": -88,
+     "h": -8.0,
+     "area": 0,
+     "positive": false
+    }
+   ],
+   "poleXcurtains": [
+    {
+     "w": -48,
+     "h": -22.0,
+     "area": 0,
+     "positive": false
+    },
+    {
+     "w": -101,
+     "h": -22.0,
+     "area": 0,
+     "positive": false
+    }
+   ],
+   "poleHiddenBy_desk": {
+    "w": 9,
+    "h": 7.0,
+    "area": 63.0,
+    "positive": true
+   },
+   "poleGeomHiddenRatio": 0.12,
+   "poleOccluders": {
+    "mug": {
+     "x": 107,
+     "y": 256.19,
+     "w": 16,
+     "h": 21,
+     "c": "#ddd6c6",
+     "a": 1
+    },
+    "files": {
+     "x": 126,
+     "y": 264.19,
+     "w": 19,
+     "h": 13,
+     "c": "#cfd6e6",
+     "a": 1
+    }
+   },
+   "poleVisiblePct": 61.88
+  },
+  "1280": {
+   "tag": "1280",
+   "shade": {
+    "x": 531,
+    "y": 246,
+    "w": 46,
+    "h": 21,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "pole": {
+    "x": 547,
+    "y": 266,
+    "w": 12,
+    "h": 76,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 0,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 653,
+    "y": 256,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 16,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 577,
+    "y": 247,
+    "w": 96,
+    "h": 96,
+    "a": 1
+   },
+   "desk": {
+    "x": 531,
+    "y": 333,
+    "w": 218,
+    "h": 16,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "shadeCenterX": 554.0,
+   "poleBottom": 342,
+   "shadeXpc": {
+    "w": -76,
+    "h": 11,
+    "area": 0,
+    "positive": false
+   },
+   "poleXpc": {
+    "w": -94,
+    "h": 70,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXworker": {
+    "w": 0,
+    "h": 20,
+    "area": 0,
+    "positive": false
+   },
+   "poleXworker": {
+    "w": -18,
+    "h": 76,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXchair": {
+    "w": 1,
+    "h": 21,
+    "area": 21,
+    "positive": true
+   },
+   "poleXchair": {
+    "w": -17,
+    "h": 67,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXdesk": {
+    "w": 46,
+    "h": -66,
+    "area": 0,
+    "positive": false
+   },
+   "poleBottomVsDeskTop": 9,
+   "shadeVsWorkerCenterX": -46,
+   "poleVisiblePx": 2252,
+   "poleExpectedPx": 3648,
+   "poleVisibleRatio": 0.62,
+   "poleVisibleBBox": {
+    "x": 547.0,
+    "y": 267.0,
+    "w": 12.0,
+    "h": 62.0,
+    "px": 2252
+   },
+   "shadeVisiblePx": 3780,
+   "shadeExpectedPx": 3864,
+   "shadeVisibleRatio": 0.98,
+   "shadeXwindow": {
+    "w": -40,
+    "h": 2,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXchandelier_shade": {
+    "w": -5,
+    "h": -80,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXclock_bbox": {
+    "w": -365.7,
+    "h": -5.8,
+    "area": 0,
+    "positive": false
+   },
+   "shadeXcurtains": [
+    {
+     "w": -248,
+     "h": 21,
+     "area": 0,
+     "positive": false
+    },
+    {
+     "w": 8,
+     "h": 21,
+     "area": 168,
+     "positive": true
+    }
+   ],
+   "poleXcurtains": [
+    {
+     "w": -264,
+     "h": 7,
+     "area": 0,
+     "positive": false
+    },
+    {
+     "w": -8,
+     "h": 7,
+     "area": 0,
+     "positive": false
+    }
+   ],
+   "poleHiddenBy_desk": {
+    "w": 12,
+    "h": 9,
+    "area": 108,
+    "positive": true
+   },
+   "poleGeomHiddenRatio": 0.12,
+   "poleOccluders": {
+    "mug": {
+     "x": 532,
+     "y": 305,
+     "w": 22,
+     "h": 28,
+     "c": "#ddd6c6",
+     "a": 1
+    },
+    "files": {
+     "x": 558,
+     "y": 316,
+     "w": 26,
+     "h": 17,
+     "c": "#cfd6e6",
+     "a": 1
+    }
+   },
+   "poleVisiblePct": 61.73
+  }
+ },
+ "fix3_clock": {
+  "390": {
+   "tag": "390",
+   "clockBBoxWithStroke": {
+    "x": 279.5,
+    "y": 152.7,
+    "w": 46.2,
+    "h": 46.2
+   },
+   "clockCenter": [
+    302.6,
+    175.8
+   ],
+   "clockR": 21.6,
+   "clockLineWidth": 3,
+   "rightCurtain": {
+    "x": 228,
+    "y": 123,
+    "w": 34,
+    "h": 144,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "leftCurtain": {
+    "x": 36,
+    "y": 123,
+    "w": 34,
+    "h": 144,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "clockXrightCurtain": {
+    "w": -17.5,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   },
+   "clockRightVsCurtainLeft": -97.7,
+   "pixelDarkPxInCurtain": 0,
+   "pixelClockFacePxInCurtain": 0,
+   "clockXwindow": {
+    "w": -53.5,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   },
+   "clockXaqua": {
+    "w": 19.7,
+    "h": -15.1,
+    "area": 0.0,
+    "positive": false
+   },
+   "clockXboard": {
+    "w": 31.5,
+    "h": -78.1,
+    "area": 0.0,
+    "positive": false
+   }
+  },
+  "375": {
+   "tag": "375",
+   "clockBBoxWithStroke": {
+    "x": 264.5,
+    "y": 132.9,
+    "w": 46.2,
+    "h": 46.2
+   },
+   "clockCenter": [
+    287.6,
+    156.0
+   ],
+   "clockR": 21.6,
+   "clockLineWidth": 3,
+   "rightCurtain": {
+    "x": 228,
+    "y": 69.19,
+    "w": 34,
+    "h": 135,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "leftCurtain": {
+    "x": 36,
+    "y": 69.19,
+    "w": 34,
+    "h": 135,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "clockXrightCurtain": {
+    "w": -2.5,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   },
+   "clockRightVsCurtainLeft": -82.7,
+   "pixelDarkPxInCurtain": 0,
+   "pixelClockFacePxInCurtain": 0,
+   "clockXwindow": {
+    "w": -38.5,
+    "h": 46.2,
+    "area": 0.0,
+    "positive": false
+   }
+  },
+  "1280": {
+   "tag": "1280",
+   "clockBBoxWithStroke": {
+    "x": 942.7,
+    "y": 178.6,
+    "w": 61.6,
+    "h": 61.6
+   },
+   "clockCenter": [
+    973.5,
+    209.4
+   ],
+   "clockR": 28.8,
+   "clockLineWidth": 4,
+   "rightCurtain": {
+    "x": 494,
+    "y": 94,
+    "w": 45,
+    "h": 179,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "leftCurtain": {
+    "x": 238,
+    "y": 94,
+    "w": 45,
+    "h": 179,
+    "c": "#9d4e4b",
+    "a": 1
+   },
+   "clockXrightCurtain": {
+    "w": -403.7,
+    "h": 61.6,
+    "area": 0.0,
+    "positive": false
+   },
+   "clockRightVsCurtainLeft": -510.3,
+   "pixelDarkPxInCurtain": 0,
+   "pixelClockFacePxInCurtain": 0,
+   "clockXwindow": {
+    "w": -451.7,
+    "h": 61.6,
+    "area": 0.0,
+    "positive": false
+   }
+  }
+ },
+ "p3": {
+  "boardNote": {
+   "390": {
+    "tag": "390",
+    "sticky": {
+     "x": 275,
+     "y": 295,
+     "w": 36,
+     "h": 26,
+     "c": "#f3e27a",
+     "a": 1
+    },
+    "textOp": {
+     "text": "顶层 · ",
+     "font": "bold 8px system-ui",
+     "x": 279,
+     "y": 305
+    },
+    "fontSize": 8.0,
+    "textCharCount": 5,
+    "endsWithDanglingPunct": true,
+    "textTopApprox": 298.1,
+    "textTopInsideSticky": 3.1,
+    "pixelTextBBox": {
+     "x": 279.5,
+     "y": 298.5,
+     "w": 20.0,
+     "h": 7.0,
+     "px": 184
+    },
+    "pixelTextRightInside": 11.5,
+    "pixelTextTopInside": 3.5,
+    "stickyInnerWidth": 32,
+    "monospace11pxWidth": 55
+   },
+   "1280": {
+    "tag": "1280",
+    "sticky": null
+   }
+  },
+  "catbed": {
+   "390": {
+    "tag": "390",
+    "ground": 492,
+    "bed": {
+     "x": 181,
+     "y": 452,
+     "w": 72,
+     "h": 39,
+     "c": "#262b42",
+     "a": 1
+    },
+    "base": {
+     "x": 183,
+     "y": 472,
+     "w": 68,
+     "h": 19,
+     "c": "#a4643f",
+     "a": 1
+    },
+    "rim": {
+     "x": 186,
+     "y": 455,
+     "w": 62,
+     "h": 21,
+     "c": "#c47a4f",
+     "a": 1
+    },
+    "shadow": {
+     "x": 181,
+     "y": 499,
+     "w": 73,
+     "h": 11,
+     "c": "#262b42",
+     "a": 0.24
+    },
+    "bedBottomVsGround": -1,
+    "shadowTopMinusBedBottom": 8,
+    "shadowTopVsGround": 7,
+    "shadowBottomVsGround": 18,
+    "legBedGapMin": 2.0,
+    "legXbed": [],
+    "pixelBedBottomCss": 491.0,
+    "pixelBedBottomVsGround": -1.0,
+    "pixelShadowBBox": {
+     "x": 179.0,
+     "y": 504.0,
+     "w": 76.0,
+     "h": 7.0,
+     "px": 376
+    },
+    "pixelShadowGapCss": 13.0
+   },
+   "375": {
+    "tag": "375",
+    "ground": 373.19,
+    "bed": {
+     "x": 174,
+     "y": 334.19,
+     "w": 72,
+     "h": 38,
+     "c": "#262b42",
+     "a": 1
+    },
+    "base": {
+     "x": 176,
+     "y": 353.19,
+     "w": 67,
+     "h": 19,
+     "c": "#a4643f",
+     "a": 1
+    },
+    "rim": {
+     "x": 178,
+     "y": 336.19,
+     "w": 63,
+     "h": 22,
+     "c": "#c47a4f",
+     "a": 1
+    },
+    "shadow": {
+     "x": 174,
+     "y": 380.19,
+     "w": 73,
+     "h": 11,
+     "c": "#262b42",
+     "a": 0.24
+    },
+    "bedBottomVsGround": -1.0,
+    "shadowTopMinusBedBottom": 8.0,
+    "shadowTopVsGround": 7.0,
+    "shadowBottomVsGround": 18.0,
+    "legBedGapMin": 2.0,
+    "legXbed": [],
+    "pixelBedBottomCss": 372.0,
+    "pixelBedBottomVsGround": -1.2,
+    "pixelShadowBBox": {
+     "x": 172.0,
+     "y": 385.0,
+     "w": 76.0,
+     "h": 7.0,
+     "px": 376
+    },
+    "pixelShadowGapCss": 13.0
+   },
+   "1280": {
+    "tag": "1280",
+    "ground": 461,
+    "bed": {
+     "x": 621,
+     "y": 409,
+     "w": 96,
+     "h": 51,
+     "c": "#262b42",
+     "a": 1
+    },
+    "base": {
+     "x": 625,
+     "y": 434,
+     "w": 89,
+     "h": 26,
+     "c": "#a4643f",
+     "a": 1
+    },
+    "rim": {
+     "x": 628,
+     "y": 412,
+     "w": 83,
+     "h": 29,
+     "c": "#c47a4f",
+     "a": 1
+    },
+    "shadow": {
+     "x": 621,
+     "y": 471,
+     "w": 98,
+     "h": 14,
+     "c": "#262b42",
+     "a": 0.24
+    },
+    "bedBottomVsGround": -1,
+    "shadowTopMinusBedBottom": 11,
+    "shadowTopVsGround": 10,
+    "shadowBottomVsGround": 24,
+    "legBedGapMin": 4.0,
+    "legXbed": [],
+    "pixelBedBottomCss": 460.0,
+    "pixelBedBottomVsGround": -1.0,
+    "pixelShadowBBox": {
+     "x": 619.0,
+     "y": 477.0,
+     "w": 100.0,
+     "h": 9.0,
+     "px": 464
+    },
+    "pixelShadowGapCss": 17.0
+   }
+  },
+  "fabBadges": {
+   "390": {
+    "btn-arcade/arcade-badge": {
+     "fib": {
+      "x": 284,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 309,
+      "y": 564,
+      "w": 16,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 4.9,
+     "badgePx": 627,
+     "outsideCirclePxDevice": 33,
+     "maxOutsideCirclePx": 1.0,
+     "insideBadgeRect": true
+    },
+    "btn-team/energy-badge": {
+     "fib": {
+      "x": 336,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 339,
+      "y": 586,
+      "w": 39.4,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 5.9,
+     "badgePx": 1550,
+     "outsideCirclePxDevice": 87,
+     "maxOutsideCirclePx": 1.5,
+     "insideBadgeRect": true
+    },
+    "btn-team/talent-badge": {
+     "fib": {
+      "x": 336,
+      "y": 561,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 349,
+      "y": 564,
+      "w": 28,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 4.9,
+     "badgePx": 1024,
+     "outsideCirclePxDevice": 34,
+     "maxOutsideCirclePx": 1.0,
+     "insideBadgeRect": true
+    }
+   },
+   "375": {
+    "btn-arcade/arcade-badge": {
+     "fib": {
+      "x": 269,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 294,
+      "y": 404,
+      "w": 16,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 4.9,
+     "badgePx": 627,
+     "outsideCirclePxDevice": 33,
+     "maxOutsideCirclePx": 1.0,
+     "insideBadgeRect": true
+    },
+    "btn-team/energy-badge": {
+     "fib": {
+      "x": 321,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 324,
+      "y": 426,
+      "w": 39.4,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 5.9,
+     "badgePx": 1550,
+     "outsideCirclePxDevice": 87,
+     "maxOutsideCirclePx": 1.5,
+     "insideBadgeRect": true
+    },
+    "btn-team/talent-badge": {
+     "fib": {
+      "x": 321,
+      "y": 401,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 334,
+      "y": 404,
+      "w": 28,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 4.9,
+     "badgePx": 1024,
+     "outsideCirclePxDevice": 34,
+     "maxOutsideCirclePx": 1.0,
+     "insideBadgeRect": true
+    }
+   },
+   "1280": {
+    "btn-arcade/arcade-badge": {
+     "fib": {
+      "x": 984,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 1009,
+      "y": 520,
+      "w": 16,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 4.9,
+     "badgePx": 627,
+     "outsideCirclePxDevice": 33,
+     "maxOutsideCirclePx": 1.0,
+     "insideBadgeRect": true
+    },
+    "btn-team/energy-badge": {
+     "fib": {
+      "x": 1036,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 1039,
+      "y": 542,
+      "w": 39.4,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 5.9,
+     "badgePx": 1550,
+     "outsideCirclePxDevice": 87,
+     "maxOutsideCirclePx": 1.5,
+     "insideBadgeRect": true
+    },
+    "btn-team/talent-badge": {
+     "fib": {
+      "x": 1036,
+      "y": 517,
+      "w": 44,
+      "h": 44
+     },
+     "badge": {
+      "x": 1049,
+      "y": 520,
+      "w": 28,
+      "h": 16
+     },
+     "bboxProtrusion": 0,
+     "circleOverhangGeom": 4.9,
+     "badgePx": 1024,
+     "outsideCirclePxDevice": 34,
+     "maxOutsideCirclePx": 1.0,
+     "insideBadgeRect": true
+    }
+   }
+  },
+  "bossPicked": {
+   "main390": {
+    "tag": "390-main",
+    "shot": "A13-boss-result-390.png",
+    "picked": [
+     {
+      "rgb": [
+       255.0,
+       238.0,
+       122.0
+      ],
+      "luminance": 233.2,
+      "n": 3024
+     }
+    ],
+    "others": [
+     {
+      "rgb": [
+       255.0,
+       215.0,
+       110.0
+      ],
+      "luminance": 215.9,
+      "n": 3072
+     },
+     {
+      "rgb": [
+       255.0,
+       215.0,
+       110.0
+      ],
+      "luminance": 215.9,
+      "n": 3072
+     }
+    ],
+    "pickedRects": [
+     {
+      "x": 31.87,
+      "y": 427.47,
+      "w": 326.25,
+      "h": 47.06
+     }
+    ],
+    "otherRects": [
+     {
+      "x": 28.59,
+      "y": 485,
+      "w": 332.8,
+      "h": 48
+     },
+     {
+      "x": 28.59,
+      "y": 543,
+      "w": 332.8,
+      "h": 48
+     }
+    ],
+    "luminanceRatio": 1.08,
+    "deltaLuminance": 17.3,
+    "pickedRatioVsAvgOthers": 1.08
+   },
+   "cssFilter": "brightness(1.15) + scale(0.98)（src/style.css .boss-opts button.picked）",
+   "correctRounds": [
+    {
+     "tag": "supp-correct-1",
+     "shot": "D02-boss-result-390.png",
+     "picked": [
+      {
+       "rgb": [
+        255.0,
+        238.0,
+        122.0
+       ],
+       "luminance": 233.2,
+       "n": 3024
+      }
+     ],
+     "others": [
+      {
+       "rgb": [
+        255.0,
+        215.0,
+        110.0
+       ],
+       "luminance": 215.9,
+       "n": 3072
+      },
+      {
+       "rgb": [
+        255.0,
+        215.0,
+        110.0
+       ],
+       "luminance": 215.9,
+       "n": 3072
+      }
+     ],
+     "pickedRects": [
+      {
+       "x": 31.87,
+       "y": 502.47,
+       "w": 326.25,
+       "h": 47.06
+      }
+     ],
+     "otherRects": [
+      {
+       "x": 28.59,
+       "y": 444,
+       "w": 332.8,
+       "h": 48
+      },
+      {
+       "x": 28.59,
+       "y": 560,
+       "w": 332.8,
+       "h": 48
+      }
+     ],
+     "luminanceRatio": 1.08,
+     "deltaLuminance": 17.3,
+     "pickedRatioVsAvgOthers": 1.08,
+     "resultText": "王总：屏幕挺干净啊。 +90",
+     "visibleMs": 851
+    },
+    {
+     "tag": "supp-correct-2",
+     "shot": "D03-boss-result-390.png",
+     "picked": [
+      {
+       "rgb": [
+        255.0,
+        238.0,
+        122.0
+       ],
+       "luminance": 233.2,
+       "n": 3024
+      }
+     ],
+     "others": [
+      {
+       "rgb": [
+        255.0,
+        215.0,
+        110.0
+       ],
+       "luminance": 215.9,
+       "n": 3072
+      },
+      {
+       "rgb": [
+        255.0,
+        215.0,
+        110.0
+       ],
+       "luminance": 215.9,
+       "n": 3072
+      }
+     ],
+     "pickedRects": [
+      {
+       "x": 31.87,
+       "y": 502.47,
+       "w": 326.25,
+       "h": 47.06
+      }
+     ],
+     "otherRects": [
+      {
+       "x": 28.59,
+       "y": 444,
+       "w": 332.8,
+       "h": 48
+      },
+      {
+       "x": 28.59,
+       "y": 560,
+       "w": 332.8,
+       "h": 48
+      }
+     ],
+     "luminanceRatio": 1.08,
+     "deltaLuminance": 17.3,
+     "pickedRatioVsAvgOthers": 1.08,
+     "resultText": "王总：屏幕挺干净啊。 +99",
+     "visibleMs": 850.5
+    }
+   ]
+  },
+  "fabRug": {
+   "390": {
+    "grid": {
+     "x": 284,
+     "y": 561,
+     "w": 96,
+     "h": 96
+    },
+    "rug": {
+     "x": 85,
+     "y": 518,
+     "w": 220,
+     "h": 77,
+     "c": "#8a5f4a",
+     "a": 0.82
+    },
+    "gridXrug": {
+     "w": 21,
+     "h": 34,
+     "area": 714,
+     "positive": true
+    },
+    "gridXrugArea": 714
+   },
+   "375": {
+    "grid": {
+     "x": 269,
+     "y": 401,
+     "w": 96,
+     "h": 96
+    },
+    "rug": {
+     "x": 77,
+     "y": 399.19,
+     "w": 221,
+     "h": 77,
+     "c": "#8a5f4a",
+     "a": 0.82
+    },
+    "gridXrug": {
+     "w": 29,
+     "h": 75.2,
+     "area": 2180.5,
+     "positive": true
+    },
+    "gridXrugArea": 2180.5
+   },
+   "1280": {
+    "grid": {
+     "x": 984,
+     "y": 517,
+     "w": 96,
+     "h": 96
+    },
+    "rug": {
+     "x": 493,
+     "y": 496,
+     "w": 294,
+     "h": 102,
+     "c": "#8a5f4a",
+     "a": 0.82
+    },
+    "gridXrug": {
+     "w": -197,
+     "h": 81,
+     "area": 0,
+     "positive": false
+    },
+    "gridXrugArea": 0
+   }
+  },
+  "chandelier": {
+   "390": {
+    "tag": "390",
+    "shade": {
+     "x": 152,
+     "y": 123,
+     "w": 86,
+     "h": 20,
+     "c": "#4b5271",
+     "a": 1
+    },
+    "shadeXwindow": {
+     "w": 74,
+     "h": -4,
+     "area": 0,
+     "positive": false
+    },
+    "shadeXwindow_top": {
+     "w": 74,
+     "h": -4,
+     "area": 0,
+     "positive": false
+    },
+    "shadeXcurtains": [
+     {
+      "w": -82,
+      "h": 20,
+      "area": 0,
+      "positive": false
+     },
+     {
+      "w": 10,
+      "h": 20,
+      "area": 200,
+      "positive": true
+     }
+    ],
+    "shadePctOfRightCurtain": 4.1,
+    "pixelShadePxInWindowRect": 0,
+    "pixelShadePxInRightCurtain": 800
+   },
+   "375": {
+    "tag": "375",
+    "shade": {
+     "x": 144,
+     "y": 103.19,
+     "w": 87,
+     "h": 20,
+     "c": "#4b5271",
+     "a": 1
+    },
+    "shadeXwindow": {
+     "w": 82,
+     "h": 20.0,
+     "area": 1640.0,
+     "positive": true
+    },
+    "shadeXwindow_top": {
+     "w": 82,
+     "h": 20.0,
+     "area": 1640.0,
+     "positive": true
+    },
+    "shadeXcurtains": [
+     {
+      "w": -74,
+      "h": 20.0,
+      "area": 0.0,
+      "positive": false
+     },
+     {
+      "w": 3,
+      "h": 20.0,
+      "area": 60.0,
+      "positive": true
+     }
+    ],
+    "shadePctOfRightCurtain": 1.3,
+    "pixelShadePxInWindowRect": 6560,
+    "pixelShadePxInRightCurtain": 240
+   },
+   "1280": {
+    "tag": "1280",
+    "shade": {
+     "x": 582,
+     "y": 139,
+     "w": 116,
+     "h": 27,
+     "c": "#4b5271",
+     "a": 1
+    },
+    "shadeXwindow": {
+     "w": -91,
+     "h": 27,
+     "area": 0,
+     "positive": false
+    },
+    "shadeXwindow_top": {
+     "w": -91,
+     "h": 27,
+     "area": 0,
+     "positive": false
+    },
+    "shadeXcurtains": [
+     {
+      "w": -299,
+      "h": 27,
+      "area": 0,
+      "positive": false
+     },
+     {
+      "w": -43,
+      "h": 27,
+      "area": 0,
+      "positive": false
+     }
+    ],
+    "shadePctOfRightCurtain": 0.0,
+    "pixelShadePxInWindowRect": 0,
+    "pixelShadePxInRightCurtain": 0
+   }
+  }
+ },
+ "general": {
+  "390": {
+   "tag": "390",
+   "workerBottomVsDeskBoardBottom": -8,
+   "pixelBlackInDeskBoard": 0,
+   "pixelBlackBelowDeskBoard": 0,
+   "monitorXworker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "sprites": [
+    {
+     "name": "watercooler.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "kCssPerSrcPx": 5.0,
+     "integer": true,
+     "destDevice": [
+      160.0,
+      160.0
+     ]
+    },
+    {
+     "name": "worker-1.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "kCssPerSrcPx": 5.0,
+     "integer": true,
+     "destDevice": [
+      160.0,
+      160.0
+     ]
+    },
+    {
+     "name": "computer.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      64,
+      64
+     ],
+     "kCssPerSrcPx": 4.0,
+     "integer": true,
+     "destDevice": [
+      128.0,
+      128.0
+     ]
+    }
+   ],
+   "grounding": {
+    "coolerBottomVsGround": 0,
+    "fridgeBottomVsGround": 0,
+    "plantPotBottomVsGround": 0,
+    "catbedBottomVsGround": -1,
+    "rugTopVsGround": 26,
+    "deskLegBottomVsGround": 21,
+    "workerBottomVsGround": -89,
+    "chairBottomVsGround": -96,
+    "mugBottomVsDeskTop": 0
+   },
+   "wallProps": {
+    "window": {
+     "x": 72,
+     "y": 147,
+     "w": 154,
+     "h": 101,
+     "c": "#5fa9d6",
+     "a": 1
+    },
+    "leftCurtain": {
+     "x": 36,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    "rightCurtain": {
+     "x": 228,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    "aquarium": {
+     "x": 306,
+     "y": 214,
+     "w": 77,
+     "h": 58,
+     "c": "#3f6f8a",
+     "a": 1
+    },
+    "board": {
+     "x": 200,
+     "y": 277,
+     "w": 111,
+     "h": 73,
+     "c": "#262b42",
+     "a": 1
+    },
+    "projector": {
+     "x": 293,
+     "y": 125,
+     "w": 58,
+     "h": 24,
+     "c": "#6f7488",
+     "a": 1
+    },
+    "chandelier": {
+     "x": 152,
+     "y": 123,
+     "w": 86,
+     "h": 20,
+     "c": "#4b5271",
+     "a": 1
+    },
+    "clock": {
+     "x": 279.53999999999996,
+     "y": 152.70000000000002,
+     "w": 46.2,
+     "h": 46.2
+    }
+   },
+   "wallOverlaps": [
+    {
+     "a": "rightCurtain",
+     "b": "chandelier",
+     "w": 10,
+     "h": 20,
+     "area": 200,
+     "positive": true
+    }
+   ],
+   "props2": {
+    "desk": {
+     "x": 113,
+     "y": 396,
+     "w": 164,
+     "h": 12,
+     "c": "#8a6a4a",
+     "a": 1
+    },
+    "worker": {
+     "name": "worker-1.png",
+     "sx": 48,
+     "sy": 32,
+     "sw": 16,
+     "sh": 16,
+     "x": 148,
+     "y": 323,
+     "w": 80,
+     "h": 80,
+     "a": 1
+    },
+    "pc": {
+     "name": "computer.png",
+     "sx": 48,
+     "sy": 0,
+     "sw": 16,
+     "sh": 16,
+     "x": 205,
+     "y": 338,
+     "w": 64,
+     "h": 64,
+     "a": 1
+    },
+    "cooler": {
+     "name": "watercooler.png",
+     "sx": 48,
+     "sy": 0,
+     "sw": 16,
+     "sh": 16,
+     "x": 287,
+     "y": 412,
+     "w": 80,
+     "h": 80,
+     "a": 1
+    },
+    "fridge": {
+     "x": 11,
+     "y": 393,
+     "w": 45,
+     "h": 99,
+     "c": "#d8e3ea",
+     "a": 1
+    },
+    "plant": {
+     "x": 67,
+     "y": 463,
+     "w": 36,
+     "h": 29,
+     "c": "#a4643f",
+     "a": 1
+    },
+    "catbed": {
+     "x": 181,
+     "y": 452,
+     "w": 72,
+     "h": 39,
+     "c": "#262b42",
+     "a": 1
+    },
+    "lampShade": {
+     "x": 113,
+     "y": 331,
+     "w": 35,
+     "h": 15,
+     "c": "#ffd76e",
+     "a": 1
+    },
+    "lampPole": {
+     "x": 125,
+     "y": 345,
+     "w": 9,
+     "h": 58,
+     "c": "#8a8f9c",
+     "a": 1
+    },
+    "mug": {
+     "x": 114,
+     "y": 374,
+     "w": 17,
+     "h": 22,
+     "c": "#ddd6c6",
+     "a": 1
+    },
+    "files": {
+     "x": 134,
+     "y": 383,
+     "w": 19,
+     "h": 13,
+     "c": "#cfd6e6",
+     "a": 1
+    },
+    "chair": {
+     "x": 147,
+     "y": 312,
+     "w": 96,
+     "h": 84,
+     "c": "#4a3b52",
+     "a": 1
+    },
+    "aquarium": {
+     "x": 306,
+     "y": 214,
+     "w": 77,
+     "h": 58,
+     "c": "#3f6f8a",
+     "a": 1
+    },
+    "board": {
+     "x": 200,
+     "y": 277,
+     "w": 111,
+     "h": 73,
+     "c": "#262b42",
+     "a": 1
+    },
+    "clock": {
+     "x": 279.53999999999996,
+     "y": 152.70000000000002,
+     "w": 46.2,
+     "h": 46.2
+    },
+    "window": {
+     "x": 72,
+     "y": 147,
+     "w": 154,
+     "h": 101,
+     "c": "#5fa9d6",
+     "a": 1
+    },
+    "rug": {
+     "x": 85,
+     "y": 518,
+     "w": 220,
+     "h": 77,
+     "c": "#8a5f4a",
+     "a": 0.82
+    }
+   },
+   "prop2Overlaps": [
+    {
+     "a": "desk",
+     "b": "worker",
+     "w": 80,
+     "h": 7,
+     "area": 560,
+     "positive": true
+    },
+    {
+     "a": "desk",
+     "b": "pc",
+     "w": 64,
+     "h": 6,
+     "area": 384,
+     "positive": true
+    },
+    {
+     "a": "desk",
+     "b": "lampPole",
+     "w": 9,
+     "h": 7,
+     "area": 63,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "pc",
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "files",
+     "w": 5,
+     "h": 13,
+     "area": 65,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "chair",
+     "w": 80,
+     "h": 73,
+     "area": 5840,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "board",
+     "w": 28,
+     "h": 27,
+     "area": 756,
+     "positive": true
+    },
+    {
+     "a": "pc",
+     "b": "chair",
+     "w": 38,
+     "h": 58,
+     "area": 2204,
+     "positive": true
+    },
+    {
+     "a": "pc",
+     "b": "board",
+     "w": 64,
+     "h": 12,
+     "area": 768,
+     "positive": true
+    },
+    {
+     "a": "lampShade",
+     "b": "lampPole",
+     "w": 9,
+     "h": 1,
+     "area": 9,
+     "positive": true
+    },
+    {
+     "a": "lampShade",
+     "b": "chair",
+     "w": 1,
+     "h": 15,
+     "area": 15,
+     "positive": true
+    },
+    {
+     "a": "lampPole",
+     "b": "mug",
+     "w": 6,
+     "h": 22,
+     "area": 132,
+     "positive": true
+    },
+    {
+     "a": "files",
+     "b": "chair",
+     "w": 6,
+     "h": 13,
+     "area": 78,
+     "positive": true
+    },
+    {
+     "a": "chair",
+     "b": "board",
+     "w": 43,
+     "h": 38,
+     "area": 1634,
+     "positive": true
+    }
+   ],
+   "faceVsMonitor": {
+    "monitorRect": {
+     "x": 205,
+     "y": 338,
+     "w": 64,
+     "h": 64
+    },
+    "workerRect": {
+     "x": 148,
+     "y": 323,
+     "w": 80,
+     "h": 80
+    },
+    "monitorLeftX": 205,
+    "workerCenterX": 188.0,
+    "facePixelsUnion3Frames": 421,
+    "eyeWhiteUnion3Frames": 43,
+    "facePixelsCoveredByMonitor": 98,
+    "eyePixelsCoveredByMonitor": 6,
+    "eyeCoveredDetail": [
+     {
+      "srcX": 11,
+      "srcY": 10
+     },
+     {
+      "srcX": 11,
+      "srcY": 11
+     },
+     {
+      "srcX": 11,
+      "srcY": 11
+     },
+     {
+      "srcX": 11,
+      "srcY": 10
+     },
+     {
+      "srcX": 11,
+      "srcY": 11
+     },
+     {
+      "srcX": 12,
+      "srcY": 11
+     }
+    ]
+   }
+  },
+  "375": {
+   "tag": "375",
+   "workerBottomVsDeskBoardBottom": -8.0,
+   "pixelBlackInDeskBoard": 0,
+   "pixelBlackBelowDeskBoard": 0,
+   "monitorXworker": {
+    "w": 23,
+    "h": 64.0,
+    "area": 1472.0,
+    "positive": true
+   },
+   "sprites": [
+    {
+     "name": "watercooler.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "kCssPerSrcPx": 5.0,
+     "integer": true,
+     "destDevice": [
+      160.0,
+      160.0
+     ]
+    },
+    {
+     "name": "worker-1.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "kCssPerSrcPx": 5.0,
+     "integer": true,
+     "destDevice": [
+      160.0,
+      160.0
+     ]
+    },
+    {
+     "name": "computer.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      64,
+      64
+     ],
+     "kCssPerSrcPx": 4.0,
+     "integer": true,
+     "destDevice": [
+      128.0,
+      128.0
+     ]
+    }
+   ],
+   "grounding": {
+    "coolerBottomVsGround": 0.0,
+    "fridgeBottomVsGround": 0.0,
+    "plantPotBottomVsGround": 0.0,
+    "catbedBottomVsGround": -1.0,
+    "rugTopVsGround": 26.0,
+    "deskLegBottomVsGround": 21.0,
+    "workerBottomVsGround": -89.0,
+    "chairBottomVsGround": -96.0,
+    "mugBottomVsDeskTop": 0.0
+   },
+   "wallProps": {
+    "window": {
+     "x": 72,
+     "y": 93.19,
+     "w": 154,
+     "h": 92,
+     "c": "#5fa9d6",
+     "a": 1
+    },
+    "leftCurtain": {
+     "x": 36,
+     "y": 69.19,
+     "w": 34,
+     "h": 135,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    "rightCurtain": {
+     "x": 228,
+     "y": 69.19,
+     "w": 34,
+     "h": 135,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    "chandelier": {
+     "x": 144,
+     "y": 103.19,
+     "w": 87,
+     "h": 20,
+     "c": "#4b5271",
+     "a": 1
+    },
+    "clock": {
+     "x": 264.53999999999996,
+     "y": 132.89000000000001,
+     "w": 46.2,
+     "h": 46.2
+    }
+   },
+   "wallOverlaps": [
+    {
+     "a": "window",
+     "b": "chandelier",
+     "w": 82,
+     "h": 20.0,
+     "area": 1640.0,
+     "positive": true
+    },
+    {
+     "a": "rightCurtain",
+     "b": "chandelier",
+     "w": 3,
+     "h": 20.0,
+     "area": 60.0,
+     "positive": true
+    }
+   ],
+   "props2": {
+    "desk": {
+     "x": 106,
+     "y": 277.19,
+     "w": 163,
+     "h": 12,
+     "c": "#8a6a4a",
+     "a": 1
+    },
+    "worker": {
+     "name": "worker-1.png",
+     "sx": 0,
+     "sy": 32,
+     "sw": 16,
+     "sh": 16,
+     "x": 140,
+     "y": 204.19,
+     "w": 80,
+     "h": 80,
+     "a": 1
+    },
+    "pc": {
+     "name": "computer.png",
+     "sx": 16,
+     "sy": 0,
+     "sw": 16,
+     "sh": 16,
+     "x": 197,
+     "y": 219.19,
+     "w": 64,
+     "h": 64,
+     "a": 1
+    },
+    "cooler": {
+     "name": "watercooler.png",
+     "sx": 16,
+     "sy": 0,
+     "sw": 16,
+     "sh": 16,
+     "x": 272,
+     "y": 293.19,
+     "w": 80,
+     "h": 80,
+     "a": 1
+    },
+    "fridge": {
+     "x": 11,
+     "y": 274.19,
+     "w": 45,
+     "h": 99,
+     "c": "#d8e3ea",
+     "a": 1
+    },
+    "plant": {
+     "x": 67,
+     "y": 344.19,
+     "w": 36,
+     "h": 29,
+     "c": "#a4643f",
+     "a": 1
+    },
+    "catbed": {
+     "x": 174,
+     "y": 334.19,
+     "w": 72,
+     "h": 38,
+     "c": "#262b42",
+     "a": 1
+    },
+    "lampShade": {
+     "x": 106,
+     "y": 212.19,
+     "w": 34,
+     "h": 15,
+     "c": "#ffd76e",
+     "a": 1
+    },
+    "lampPole": {
+     "x": 118,
+     "y": 226.19,
+     "w": 9,
+     "h": 58,
+     "c": "#8a8f9c",
+     "a": 1
+    },
+    "mug": {
+     "x": 107,
+     "y": 256.19,
+     "w": 16,
+     "h": 21,
+     "c": "#ddd6c6",
+     "a": 1
+    },
+    "files": {
+     "x": 126,
+     "y": 264.19,
+     "w": 19,
+     "h": 13,
+     "c": "#cfd6e6",
+     "a": 1
+    },
+    "chair": {
+     "x": 140,
+     "y": 193.19,
+     "w": 96,
+     "h": 84,
+     "c": "#4a3b52",
+     "a": 1
+    },
+    "clock": {
+     "x": 264.53999999999996,
+     "y": 132.89000000000001,
+     "w": 46.2,
+     "h": 46.2
+    },
+    "window": {
+     "x": 72,
+     "y": 93.19,
+     "w": 154,
+     "h": 92,
+     "c": "#5fa9d6",
+     "a": 1
+    },
+    "rug": {
+     "x": 77,
+     "y": 399.19,
+     "w": 221,
+     "h": 77,
+     "c": "#8a5f4a",
+     "a": 0.82
+    }
+   },
+   "prop2Overlaps": [
+    {
+     "a": "desk",
+     "b": "worker",
+     "w": 80,
+     "h": 7.0,
+     "area": 560.0,
+     "positive": true
+    },
+    {
+     "a": "desk",
+     "b": "pc",
+     "w": 64,
+     "h": 6.0,
+     "area": 384.0,
+     "positive": true
+    },
+    {
+     "a": "desk",
+     "b": "lampPole",
+     "w": 9,
+     "h": 7.0,
+     "area": 63.0,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "pc",
+     "w": 23,
+     "h": 64.0,
+     "area": 1472.0,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "files",
+     "w": 5,
+     "h": 13.0,
+     "area": 65.0,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "chair",
+     "w": 80,
+     "h": 73.0,
+     "area": 5840.0,
+     "positive": true
+    },
+    {
+     "a": "pc",
+     "b": "chair",
+     "w": 39,
+     "h": 58.0,
+     "area": 2262.0,
+     "positive": true
+    },
+    {
+     "a": "lampShade",
+     "b": "lampPole",
+     "w": 9,
+     "h": 1.0,
+     "area": 9.0,
+     "positive": true
+    },
+    {
+     "a": "lampPole",
+     "b": "mug",
+     "w": 5,
+     "h": 21.0,
+     "area": 105.0,
+     "positive": true
+    },
+    {
+     "a": "lampPole",
+     "b": "files",
+     "w": 1,
+     "h": 13.0,
+     "area": 13.0,
+     "positive": true
+    },
+    {
+     "a": "files",
+     "b": "chair",
+     "w": 5,
+     "h": 13.0,
+     "area": 65.0,
+     "positive": true
+    }
+   ],
+   "faceVsMonitor": {
+    "monitorRect": {
+     "x": 197,
+     "y": 219.2,
+     "w": 64,
+     "h": 64
+    },
+    "workerRect": {
+     "x": 140,
+     "y": 204.2,
+     "w": 80,
+     "h": 80
+    },
+    "monitorLeftX": 197,
+    "workerCenterX": 180.0,
+    "facePixelsUnion3Frames": 421,
+    "eyeWhiteUnion3Frames": 43,
+    "facePixelsCoveredByMonitor": 98,
+    "eyePixelsCoveredByMonitor": 6,
+    "eyeCoveredDetail": [
+     {
+      "srcX": 11,
+      "srcY": 10
+     },
+     {
+      "srcX": 11,
+      "srcY": 11
+     },
+     {
+      "srcX": 11,
+      "srcY": 11
+     },
+     {
+      "srcX": 11,
+      "srcY": 10
+     },
+     {
+      "srcX": 11,
+      "srcY": 11
+     },
+     {
+      "srcX": 12,
+      "srcY": 11
+     }
+    ]
+   }
+  },
+  "1280": {
+   "tag": "1280",
+   "workerBottomVsDeskBoardBottom": -10,
+   "pixelBlackInDeskBoard": 0,
+   "pixelBlackBelowDeskBoard": 0,
+   "monitorXworker": {
+    "w": 20,
+    "h": 80,
+    "area": 1600,
+    "positive": true
+   },
+   "sprites": [
+    {
+     "name": "watercooler.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      112,
+      112
+     ],
+     "kCssPerSrcPx": 7.0,
+     "integer": true,
+     "destDevice": [
+      224.0,
+      224.0
+     ]
+    },
+    {
+     "name": "worker-1.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      96,
+      96
+     ],
+     "kCssPerSrcPx": 6.0,
+     "integer": true,
+     "destDevice": [
+      192.0,
+      192.0
+     ]
+    },
+    {
+     "name": "computer.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "kCssPerSrcPx": 5.0,
+     "integer": true,
+     "destDevice": [
+      160.0,
+      160.0
+     ]
+    }
+   ],
+   "grounding": {
+    "coolerBottomVsGround": 0,
+    "fridgeBottomVsGround": 0,
+    "plantPotBottomVsGround": 0,
+    "catbedBottomVsGround": -1,
+    "rugTopVsGround": 35,
+    "deskLegBottomVsGround": 28,
+    "workerBottomVsGround": -118,
+    "chairBottomVsGround": -128,
+    "mugBottomVsDeskTop": 0
+   },
+   "wallProps": {
+    "window": {
+     "x": 286,
+     "y": 126,
+     "w": 205,
+     "h": 122,
+     "c": "#5fa9d6",
+     "a": 1
+    },
+    "leftCurtain": {
+     "x": 238,
+     "y": 94,
+     "w": 45,
+     "h": 179,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    "rightCurtain": {
+     "x": 494,
+     "y": 94,
+     "w": 45,
+     "h": 179,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    "chandelier": {
+     "x": 582,
+     "y": 139,
+     "w": 116,
+     "h": 27,
+     "c": "#4b5271",
+     "a": 1
+    },
+    "clock": {
+     "x": 942.72,
+     "y": 178.6,
+     "w": 61.6,
+     "h": 61.6
+    }
+   },
+   "wallOverlaps": [],
+   "props2": {
+    "desk": {
+     "x": 531,
+     "y": 333,
+     "w": 218,
+     "h": 16,
+     "c": "#8a6a4a",
+     "a": 1
+    },
+    "worker": {
+     "name": "worker-1.png",
+     "sx": 16,
+     "sy": 32,
+     "sw": 16,
+     "sh": 16,
+     "x": 577,
+     "y": 247,
+     "w": 96,
+     "h": 96,
+     "a": 1
+    },
+    "pc": {
+     "name": "computer.png",
+     "sx": 0,
+     "sy": 0,
+     "sw": 16,
+     "sh": 16,
+     "x": 653,
+     "y": 256,
+     "w": 80,
+     "h": 80,
+     "a": 1
+    },
+    "cooler": {
+     "name": "watercooler.png",
+     "sx": 16,
+     "sy": 0,
+     "sw": 16,
+     "sh": 16,
+     "x": 952,
+     "y": 349,
+     "w": 112,
+     "h": 112,
+     "a": 1
+    },
+    "fridge": {
+     "x": 204,
+     "y": 330,
+     "w": 61,
+     "h": 131,
+     "c": "#d8e3ea",
+     "a": 1
+    },
+    "plant": {
+     "x": 280,
+     "y": 422,
+     "w": 48,
+     "h": 39,
+     "c": "#a4643f",
+     "a": 1
+    },
+    "catbed": {
+     "x": 621,
+     "y": 409,
+     "w": 96,
+     "h": 51,
+     "c": "#262b42",
+     "a": 1
+    },
+    "lampShade": {
+     "x": 531,
+     "y": 246,
+     "w": 46,
+     "h": 21,
+     "c": "#ffd76e",
+     "a": 1
+    },
+    "lampPole": {
+     "x": 547,
+     "y": 266,
+     "w": 12,
+     "h": 76,
+     "c": "#8a8f9c",
+     "a": 1
+    },
+    "mug": {
+     "x": 532,
+     "y": 305,
+     "w": 22,
+     "h": 28,
+     "c": "#ddd6c6",
+     "a": 1
+    },
+    "files": {
+     "x": 558,
+     "y": 316,
+     "w": 26,
+     "h": 17,
+     "c": "#cfd6e6",
+     "a": 1
+    },
+    "chair": {
+     "x": 576,
+     "y": 221,
+     "w": 128,
+     "h": 112,
+     "c": "#4a3b52",
+     "a": 1
+    },
+    "clock": {
+     "x": 942.72,
+     "y": 178.6,
+     "w": 61.6,
+     "h": 61.6
+    },
+    "window": {
+     "x": 286,
+     "y": 126,
+     "w": 205,
+     "h": 122,
+     "c": "#5fa9d6",
+     "a": 1
+    },
+    "rug": {
+     "x": 493,
+     "y": 496,
+     "w": 294,
+     "h": 102,
+     "c": "#8a5f4a",
+     "a": 0.82
+    }
+   },
+   "prop2Overlaps": [
+    {
+     "a": "desk",
+     "b": "worker",
+     "w": 96,
+     "h": 10,
+     "area": 960,
+     "positive": true
+    },
+    {
+     "a": "desk",
+     "b": "pc",
+     "w": 80,
+     "h": 3,
+     "area": 240,
+     "positive": true
+    },
+    {
+     "a": "desk",
+     "b": "lampPole",
+     "w": 12,
+     "h": 9,
+     "area": 108,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "pc",
+     "w": 20,
+     "h": 80,
+     "area": 1600,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "files",
+     "w": 7,
+     "h": 17,
+     "area": 119,
+     "positive": true
+    },
+    {
+     "a": "worker",
+     "b": "chair",
+     "w": 96,
+     "h": 86,
+     "area": 8256,
+     "positive": true
+    },
+    {
+     "a": "pc",
+     "b": "chair",
+     "w": 51,
+     "h": 77,
+     "area": 3927,
+     "positive": true
+    },
+    {
+     "a": "lampShade",
+     "b": "lampPole",
+     "w": 12,
+     "h": 1,
+     "area": 12,
+     "positive": true
+    },
+    {
+     "a": "lampShade",
+     "b": "chair",
+     "w": 1,
+     "h": 21,
+     "area": 21,
+     "positive": true
+    },
+    {
+     "a": "lampPole",
+     "b": "mug",
+     "w": 7,
+     "h": 28,
+     "area": 196,
+     "positive": true
+    },
+    {
+     "a": "lampPole",
+     "b": "files",
+     "w": 1,
+     "h": 17,
+     "area": 17,
+     "positive": true
+    },
+    {
+     "a": "files",
+     "b": "chair",
+     "w": 8,
+     "h": 17,
+     "area": 136,
+     "positive": true
+    }
+   ],
+   "faceVsMonitor": {
+    "monitorRect": {
+     "x": 653,
+     "y": 256,
+     "w": 80,
+     "h": 80
+    },
+    "workerRect": {
+     "x": 577,
+     "y": 247,
+     "w": 96,
+     "h": 96
+    },
+    "monitorLeftX": 653,
+    "workerCenterX": 625.0,
+    "facePixelsUnion3Frames": 421,
+    "eyeWhiteUnion3Frames": 43,
+    "facePixelsCoveredByMonitor": 26,
+    "eyePixelsCoveredByMonitor": 0,
+    "eyeCoveredDetail": []
+   }
+  },
+  "opaqueUniformity": {
+   "390": {
+    "cooler": {
+     "kDevice": 10,
+     "alwaysOpaqueBlocks": 128,
+     "uniform": 128,
+     "uniformRatio": 1.0,
+     "badSample": []
+    },
+    "pc": {
+     "kDevice": 8,
+     "alwaysOpaqueBlocks": 192,
+     "uniform": 192,
+     "uniformRatio": 1.0,
+     "badSample": []
+    },
+    "workerUnoccluded": {
+     "kDevice": 10,
+     "alwaysOpaqueBlocks": 116,
+     "uniform": 116,
+     "uniformRatio": 1.0,
+     "badSample": []
+    }
+   },
+   "375": {
+    "cooler": {
+     "kDevice": 10,
+     "alwaysOpaqueBlocks": 128,
+     "uniform": 128,
+     "uniformRatio": 1.0,
+     "badSample": []
+    },
+    "pc": {
+     "kDevice": 8,
+     "alwaysOpaqueBlocks": 192,
+     "uniform": 192,
+     "uniformRatio": 1.0,
+     "badSample": []
+    },
+    "workerUnoccluded": {
+     "kDevice": 10,
+     "alwaysOpaqueBlocks": 117,
+     "uniform": 117,
+     "uniformRatio": 1.0,
+     "badSample": []
+    }
+   },
+   "1280": {
+    "cooler": {
+     "kDevice": 14,
+     "alwaysOpaqueBlocks": 128,
+     "uniform": 128,
+     "uniformRatio": 1.0,
+     "badSample": []
+    },
+    "pc": {
+     "kDevice": 10,
+     "alwaysOpaqueBlocks": 192,
+     "uniform": 192,
+     "uniformRatio": 1.0,
+     "badSample": []
+    },
+    "workerUnoccluded": {
+     "kDevice": 12,
+     "alwaysOpaqueBlocks": 128,
+     "uniform": 119,
+     "uniformRatio": 0.93,
+     "badSample": [
+      [
+       3,
+       13,
+       2
+      ],
+      [
+       4,
+       13,
+       2
+      ],
+      [
+       5,
+       13,
+       2
+      ],
+      [
+       6,
+       13,
+       2
+      ],
+      [
+       7,
+       13,
+       2
+      ],
+      [
+       8,
+       13,
+       2
+      ],
+      [
+       9,
+       13,
+       2
+      ],
+      [
+       10,
+       13,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "spriteAlign": {
+   "390": {
+    "cooler": {
+     "kDevice": 10,
+     "transitions": 2212,
+     "aligned": 1850,
+     "alignedRatio": 0.836
+    },
+    "pc": {
+     "kDevice": 8,
+     "transitions": 1740,
+     "aligned": 1576,
+     "alignedRatio": 0.906
+    },
+    "workerCleanRegion": {
+     "kDevice": 10,
+     "transitions": 964,
+     "aligned": 964,
+     "alignedRatio": 1.0
+    }
+   },
+   "375": {
+    "cooler": {
+     "kDevice": 10,
+     "transitions": 2126,
+     "aligned": 1823,
+     "alignedRatio": 0.857
+    },
+    "pc": {
+     "kDevice": 8,
+     "transitions": 1692,
+     "aligned": 1528,
+     "alignedRatio": 0.903
+    },
+    "workerCleanRegion": {
+     "kDevice": 10,
+     "transitions": 964,
+     "aligned": 964,
+     "alignedRatio": 1.0
+    }
+   },
+   "1280": {
+    "cooler": {
+     "kDevice": 14,
+     "transitions": 2780,
+     "aligned": 2548,
+     "alignedRatio": 0.917
+    },
+    "pc": {
+     "kDevice": 10,
+     "transitions": 2002,
+     "aligned": 1886,
+     "alignedRatio": 0.942
+    },
+    "workerCleanRegion": {
+     "kDevice": 12,
+     "transitions": 1468,
+     "aligned": 1300,
+     "alignedRatio": 0.886
+    }
+   }
+  },
+  "sprites": {
+   "390": [
+    {
+     "name": "watercooler.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "k": 5.0,
+     "integer16": true
+    },
+    {
+     "name": "worker-1.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "k": 5.0,
+     "integer16": true
+    },
+    {
+     "name": "computer.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      64,
+      64
+     ],
+     "k": 4.0,
+     "integer16": true
+    }
+   ],
+   "375": [
+    {
+     "name": "watercooler.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "k": 5.0,
+     "integer16": true
+    },
+    {
+     "name": "worker-1.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "k": 5.0,
+     "integer16": true
+    },
+    {
+     "name": "computer.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      64,
+      64
+     ],
+     "k": 4.0,
+     "integer16": true
+    }
+   ],
+   "1280": [
+    {
+     "name": "watercooler.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      112,
+      112
+     ],
+     "k": 7.0,
+     "integer16": true
+    },
+    {
+     "name": "worker-1.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      96,
+      96
+     ],
+     "k": 6.0,
+     "integer16": true
+    },
+    {
+     "name": "computer.png",
+     "src": [
+      16,
+      16
+     ],
+     "destCss": [
+      80,
+      80
+     ],
+     "k": 5.0,
+     "integer16": true
+    }
+   ]
+  }
+ },
+ "layout": {
+  "390": {
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 844,
+    "vis": true,
+    "hidden": false,
+    "display": "flex",
+    "opacity": "1"
+   },
+   "viewportW": 390,
+   "leftBlank": 0,
+   "rightBlank": 0,
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "vis": true,
+    "hidden": false,
+    "display": "flex",
+    "opacity": "1"
+   },
+   "fabsGrid": {
+    "x": 284,
+    "y": 561,
+    "w": 96,
+    "h": 96
+   }
+  },
+  "375": {
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 667,
+    "vis": true,
+    "hidden": false,
+    "display": "flex",
+    "opacity": "1"
+   },
+   "viewportW": 375,
+   "leftBlank": 0,
+   "rightBlank": 0,
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 454,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "shop": {
+    "x": 0,
+    "y": 509,
+    "w": 375,
+    "h": 158,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.19,
+    "vis": true,
+    "hidden": false,
+    "display": "flex",
+    "opacity": "1"
+   },
+   "fabsGrid": {
+    "x": 269,
+    "y": 401,
+    "w": 96,
+    "h": 96
+   }
+  },
+  "1280": {
+   "app": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 800,
+    "vis": true,
+    "hidden": false,
+    "display": "flex",
+    "opacity": "1"
+   },
+   "viewportW": 1280,
+   "leftBlank": 190,
+   "rightBlank": 190,
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "shop": {
+    "x": 190,
+    "y": 625.5,
+    "w": 900,
+    "h": 174.5,
+    "vis": true,
+    "hidden": false,
+    "display": "block",
+    "opacity": "1"
+   },
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "vis": true,
+    "hidden": false,
+    "display": "flex",
+    "opacity": "1"
+   },
+   "fabsGrid": {
+    "x": 984,
+    "y": 517,
+    "w": 96,
+    "h": 96
+   }
+  },
+  "canvasHeights": {
+   "390_boot_questVisible": {
+    "canvas": 608,
+    "shop": 161.25,
+    "hud": 75,
+    "cardH": 122.25
+   },
+   "390_after_firstBuy": {
+    "canvas": 595,
+    "shop": 174.5,
+    "hud": 75,
+    "cardH": 135.5
+   },
+   "390_decorated": {
+    "canvas": 595,
+    "shop": 174.5,
+    "hud": 75,
+    "cardH": 135.5
+   },
+   "375": {
+    "canvas": 454,
+    "shop": 158,
+    "hud": 55.19,
+    "cardH": 125
+   },
+   "1280": {
+    "canvas": 551,
+    "shop": 174.5,
+    "hud": 75,
+    "cardH": 135.5
+   }
+  },
+  "375_firstBuy": {
+   "beforeCanvas": 466,
+   "afterCanvas": 466,
+   "beforeShop": 145.5,
+   "afterShop": 145.5,
+   "beforeCardH": 112.5,
+   "afterCardH": 112.5
+  },
+  "1280_firstBuy": {
+   "beforeCanvas": 564,
+   "afterCanvas": 551,
+   "beforeShop": 161.25,
+   "afterShop": 174.5,
+   "beforeCardH": 122.25,
+   "afterCardH": 135.5
+  }
+ },
+ "feel": {
+  "tapLatency390": {
+   "downs": 30,
+   "hudSamples": 24,
+   "hudMedian": 82.6,
+   "hudP90": 132.4,
+   "hudMax": 166.2,
+   "rafSamples": 30,
+   "rafMedian": 15.3,
+   "rafP90": 16.2,
+   "rafMax": 16.6
+  },
+  "tapDispatchAvgMs": 8.17,
+  "tapLatency375": {
+   "downs": 3,
+   "hudSamples": 3,
+   "hudMedian": 49.8,
+   "hudP90": 65.9,
+   "hudMax": 65.9,
+   "rafSamples": 3,
+   "rafMedian": 15.6,
+   "rafP90": 15.7,
+   "rafMax": 15.7
+  },
+  "hudThrottleMs": {
+   "median": 82.6,
+   "p90": 132.4,
+   "max": 166.2
+  },
+  "nextFrameMs": {
+   "median": 15.3,
+   "p90": 16.2
+  },
+  "panels": {
+   "journalOpen": {
+    "openMs": 10.100000381469727,
+    "closeMs": null,
+    "wallOpenMs": 99
+   },
+   "journalClose": {
+    "openMs": null,
+    "closeMs": 0.40000057220458984,
+    "wallOpenMs": null
+   },
+   "arcadeOpen": {
+    "openMs": 0.8999996185302734,
+    "closeMs": null,
+    "wallOpenMs": 68
+   },
+   "arcadeClose": {
+    "openMs": null,
+    "closeMs": 0.5,
+    "wallOpenMs": null
+   },
+   "teamOpen": {
+    "openMs": 1.3000001907348633,
+    "closeMs": null,
+    "wallOpenMs": 68
+   },
+   "tabDecor": {
+    "openMs": null,
+    "closeMs": null,
+    "wallOpenMs": null
+   },
+   "teamClose": {
+    "openMs": null,
+    "closeMs": 1.5999994277954102,
+    "wallOpenMs": null
+   }
+  },
+  "cardsCloseMs": 1.3000001907348633,
+  "bossVisibleMs": [
+   851,
+   850.2,
+   851,
+   850.5
+  ],
+  "bossSettleMs": [
+   0.3,
+   0.2,
+   0.6,
+   0.7
+  ],
+  "inputKinds": {
+   "click": 60,
+   "wheel": 24
+  },
+  "screenshotDiscipline": {
+   "total": 20,
+   "retakes": 0,
+   "scene": 9,
+   "panel": 10,
+   "instant": 1
+  }
+ },
+ "notes": [],
+ "geom": {
+  "390boot": {
+   "scale": 3.0,
+   "u": 48.0,
+   "ground": 501,
+   "desk": {
+    "x": 113,
+    "y": 405,
+    "w": 164,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 113,
+    "y": 417,
+    "w": 164,
+    "h": 3,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 123,
+     "y": 420,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 255,
+     "y": 420,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-0.png",
+    "sx": 16,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 148,
+    "y": 332,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 32,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 205,
+    "y": 347,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 48,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 287,
+    "y": 421,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "fridge": null,
+   "plant_pot": null,
+   "plant_leaf": [],
+   "lamp_shade": null,
+   "lamp_pole": null,
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 42,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 36,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 228,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 302.64,
+    "cy": 175.8,
+    "r": 21.6,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 3
+   },
+   "proj_body": null,
+   "proj_lens": null,
+   "proj_pole": null,
+   "board_outer": {
+    "x": 200,
+    "y": 287,
+    "w": 111,
+    "h": 72,
+    "c": "#262b42",
+    "a": 1
+   },
+   "board_dark": {
+    "x": 203,
+    "y": 289,
+    "w": 105,
+    "h": 68,
+    "c": "#5f4529",
+    "a": 1
+   },
+   "board_inner": {
+    "x": 208,
+    "y": 294,
+    "w": 96,
+    "h": 58,
+    "c": "#b8a982",
+    "a": 1
+   },
+   "sticky": {
+    "x": 275,
+    "y": 304,
+    "w": 36,
+    "h": 26,
+    "c": "#f3e27a",
+    "a": 1
+   },
+   "aqua": null,
+   "chair_body": null,
+   "rug_outer": null,
+   "rug_surface": null,
+   "mug": {
+    "x": 114,
+    "y": 383,
+    "w": 17,
+    "h": 22,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 134,
+    "y": 392,
+    "w": 19,
+    "h": 13,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": null,
+   "catbed_shadow": {
+    "x": 294,
+    "y": 495,
+    "w": 65,
+    "h": 13,
+    "c": "#262b42",
+    "a": 0.28
+   },
+   "catbed_base": null,
+   "catbed_rim": null,
+   "cat_fur": [],
+   "cat_whisker": [],
+   "cat_eye": [],
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "390pre": {
+   "scale": 3.0,
+   "u": 48.0,
+   "ground": 501,
+   "desk": {
+    "x": 113,
+    "y": 405,
+    "w": 164,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 113,
+    "y": 417,
+    "w": 164,
+    "h": 3,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 123,
+     "y": 420,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 255,
+     "y": 420,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-0.png",
+    "sx": 16,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 148,
+    "y": 332,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 32,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 205,
+    "y": 347,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 80,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 287,
+    "y": 421,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "fridge": null,
+   "plant_pot": null,
+   "plant_leaf": [],
+   "lamp_shade": null,
+   "lamp_pole": null,
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 42,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 36,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 228,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 302.64,
+    "cy": 175.8,
+    "r": 21.6,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 3
+   },
+   "proj_body": null,
+   "proj_lens": null,
+   "proj_pole": null,
+   "board_outer": {
+    "x": 200,
+    "y": 287,
+    "w": 111,
+    "h": 72,
+    "c": "#262b42",
+    "a": 1
+   },
+   "board_dark": {
+    "x": 203,
+    "y": 289,
+    "w": 105,
+    "h": 68,
+    "c": "#5f4529",
+    "a": 1
+   },
+   "board_inner": {
+    "x": 208,
+    "y": 294,
+    "w": 96,
+    "h": 58,
+    "c": "#b8a982",
+    "a": 1
+   },
+   "sticky": {
+    "x": 275,
+    "y": 304,
+    "w": 36,
+    "h": 26,
+    "c": "#f3e27a",
+    "a": 1
+   },
+   "aqua": null,
+   "chair_body": null,
+   "rug_outer": null,
+   "rug_surface": null,
+   "mug": {
+    "x": 114,
+    "y": 383,
+    "w": 17,
+    "h": 22,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 134,
+    "y": 392,
+    "w": 19,
+    "h": 13,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": null,
+   "catbed_shadow": {
+    "x": 294,
+    "y": 495,
+    "w": 65,
+    "h": 13,
+    "c": "#262b42",
+    "a": 0.28
+   },
+   "catbed_base": null,
+   "catbed_rim": null,
+   "cat_fur": [],
+   "cat_whisker": [],
+   "cat_eye": [],
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "390post": {
+   "scale": 3.0,
+   "u": 48.0,
+   "ground": 492,
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 113,
+    "y": 408,
+    "w": 164,
+    "h": 3,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 123,
+     "y": 411,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 255,
+     "y": 411,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-0.png",
+    "sx": 0,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 16,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 64,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "fridge": null,
+   "plant_pot": null,
+   "plant_leaf": [],
+   "lamp_shade": null,
+   "lamp_pole": null,
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 42,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 36,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 228,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 302.64,
+    "cy": 175.8,
+    "r": 21.6,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 3
+   },
+   "proj_body": null,
+   "proj_lens": null,
+   "proj_pole": null,
+   "board_outer": {
+    "x": 200,
+    "y": 277,
+    "w": 111,
+    "h": 73,
+    "c": "#262b42",
+    "a": 1
+   },
+   "board_dark": {
+    "x": 203,
+    "y": 280,
+    "w": 105,
+    "h": 68,
+    "c": "#5f4529",
+    "a": 1
+   },
+   "board_inner": {
+    "x": 208,
+    "y": 285,
+    "w": 96,
+    "h": 58,
+    "c": "#b8a982",
+    "a": 1
+   },
+   "sticky": {
+    "x": 275,
+    "y": 295,
+    "w": 36,
+    "h": 26,
+    "c": "#f3e27a",
+    "a": 1
+   },
+   "aqua": null,
+   "chair_body": null,
+   "rug_outer": null,
+   "rug_surface": null,
+   "mug": {
+    "x": 114,
+    "y": 374,
+    "w": 17,
+    "h": 22,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 134,
+    "y": 383,
+    "w": 19,
+    "h": 13,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": null,
+   "catbed_shadow": {
+    "x": 294,
+    "y": 486,
+    "w": 65,
+    "h": 13,
+    "c": "#262b42",
+    "a": 0.28
+   },
+   "catbed_base": null,
+   "catbed_rim": null,
+   "cat_fur": [],
+   "cat_whisker": [],
+   "cat_eye": [],
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "390": {
+   "scale": 3.0,
+   "u": 48.0,
+   "ground": 492,
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 113,
+    "y": 408,
+    "w": 164,
+    "h": 3,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 123,
+     "y": 411,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 255,
+     "y": 411,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 48,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 48,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 48,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "fridge": {
+    "x": 11,
+    "y": 393,
+    "w": 45,
+    "h": 99,
+    "c": "#d8e3ea",
+    "a": 1
+   },
+   "plant_pot": {
+    "x": 67,
+    "y": 463,
+    "w": 36,
+    "h": 29,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "plant_leaf": [
+    {
+     "cx": 85.44,
+     "cy": 443.5,
+     "r": 10.08,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 75.36,
+     "cy": 432.94,
+     "r": 9.12,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 95.52,
+     "cy": 432.94,
+     "r": 9.12,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 80.64,
+     "cy": 422.38,
+     "r": 8.64,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 91.68,
+     "cy": 423.34,
+     "r": 8.64,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 85.92,
+     "cy": 413.26,
+     "r": 7.68,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    }
+   ],
+   "lamp_shade": {
+    "x": 113,
+    "y": 331,
+    "w": 35,
+    "h": 15,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "lamp_pole": {
+    "x": 125,
+    "y": 345,
+    "w": 9,
+    "h": 58,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 42,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 36,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 228,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 302.64,
+    "cy": 175.8,
+    "r": 21.6,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 3
+   },
+   "proj_body": {
+    "x": 293,
+    "y": 125,
+    "w": 58,
+    "h": 24,
+    "c": "#6f7488",
+    "a": 1
+   },
+   "proj_lens": {
+    "x": 349,
+    "y": 131,
+    "w": 12,
+    "h": 13,
+    "c": "#9fe0ff",
+    "a": 1
+   },
+   "proj_pole": {
+    "x": 320,
+    "y": 87,
+    "w": 14,
+    "h": 43,
+    "c": "#55596b",
+    "a": 1
+   },
+   "board_outer": {
+    "x": 200,
+    "y": 277,
+    "w": 111,
+    "h": 73,
+    "c": "#262b42",
+    "a": 1
+   },
+   "board_dark": {
+    "x": 203,
+    "y": 280,
+    "w": 105,
+    "h": 68,
+    "c": "#5f4529",
+    "a": 1
+   },
+   "board_inner": {
+    "x": 208,
+    "y": 285,
+    "w": 96,
+    "h": 58,
+    "c": "#b8a982",
+    "a": 1
+   },
+   "sticky": {
+    "x": 275,
+    "y": 295,
+    "w": 36,
+    "h": 26,
+    "c": "#f3e27a",
+    "a": 1
+   },
+   "aqua": {
+    "x": 306,
+    "y": 214,
+    "w": 77,
+    "h": 58,
+    "c": "#3f6f8a",
+    "a": 1
+   },
+   "chair_body": {
+    "x": 147,
+    "y": 312,
+    "w": 96,
+    "h": 84,
+    "c": "#4a3b52",
+    "a": 1
+   },
+   "rug_outer": {
+    "x": 85,
+    "y": 518,
+    "w": 220,
+    "h": 77,
+    "c": "#8a5f4a",
+    "a": 0.82
+   },
+   "rug_surface": {
+    "x": 101,
+    "y": 525,
+    "w": 188,
+    "h": 63,
+    "c": "#a97556",
+    "a": 0.82
+   },
+   "mug": {
+    "x": 114,
+    "y": 374,
+    "w": 17,
+    "h": 22,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 134,
+    "y": 383,
+    "w": 19,
+    "h": 13,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": {
+    "x": 181,
+    "y": 452,
+    "w": 72,
+    "h": 39,
+    "c": "#262b42",
+    "a": 1
+   },
+   "catbed_shadow": {
+    "x": 181,
+    "y": 499,
+    "w": 73,
+    "h": 11,
+    "c": "#262b42",
+    "a": 0.24
+   },
+   "catbed_base": {
+    "x": 183,
+    "y": 472,
+    "w": 68,
+    "h": 19,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "catbed_rim": {
+    "x": 186,
+    "y": 455,
+    "w": 62,
+    "h": 21,
+    "c": "#c47a4f",
+    "a": 1
+   },
+   "cat_fur": [
+    {
+     "x": 198,
+     "y": 458,
+     "w": 36,
+     "h": 15,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 224,
+     "y": 454,
+     "w": 17,
+     "h": 14,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 226,
+     "y": 450,
+     "w": 5,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 233,
+     "y": 450,
+     "w": 5,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 186,
+     "y": 466,
+     "w": 17,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 184,
+     "y": 462,
+     "w": 6,
+     "h": 5,
+     "c": "#f0d8b8",
+     "a": 1
+    }
+   ],
+   "cat_whisker": [
+    {
+     "x": 219,
+     "y": 460,
+     "w": 5,
+     "h": 1,
+     "c": "#e2c9a8",
+     "a": 1
+    },
+    {
+     "x": 241,
+     "y": 460,
+     "w": 5,
+     "h": 1,
+     "c": "#e2c9a8",
+     "a": 1
+    }
+   ],
+   "cat_eye": [
+    {
+     "x": 228,
+     "y": 458,
+     "w": 3,
+     "h": 4,
+     "c": "#3a3020",
+     "a": 1
+    }
+   ],
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "390boss": {
+   "scale": 3.0,
+   "u": 48.0,
+   "ground": 492,
+   "desk": {
+    "x": 113,
+    "y": 396,
+    "w": 164,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 113,
+    "y": 408,
+    "w": 164,
+    "h": 3,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 123,
+     "y": 411,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 255,
+     "y": 411,
+     "w": 12,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 16,
+    "sy": 80,
+    "sw": 16,
+    "sh": 16,
+    "x": 148,
+    "y": 323,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 16,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 205,
+    "y": 338,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 0,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 287,
+    "y": 412,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "fridge": {
+    "x": 11,
+    "y": 393,
+    "w": 45,
+    "h": 99,
+    "c": "#d8e3ea",
+    "a": 1
+   },
+   "plant_pot": {
+    "x": 67,
+    "y": 463,
+    "w": 36,
+    "h": 29,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "plant_leaf": [
+    {
+     "cx": 85.44,
+     "cy": 443.5,
+     "r": 10.08,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 75.36,
+     "cy": 432.94,
+     "r": 9.12,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 95.52,
+     "cy": 432.94,
+     "r": 9.12,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 80.64,
+     "cy": 422.38,
+     "r": 8.64,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 91.68,
+     "cy": 423.34,
+     "r": 8.64,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    },
+    {
+     "cx": 85.92,
+     "cy": 413.26,
+     "r": 7.68,
+     "fill": "#4f8f53",
+     "stroke": "rgba(58, 48, 32, 0.55)",
+     "lw": 1.2
+    }
+   ],
+   "lamp_shade": {
+    "x": 113,
+    "y": 331,
+    "w": 35,
+    "h": 15,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "lamp_pole": {
+    "x": 125,
+    "y": 345,
+    "w": 9,
+    "h": 58,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "window": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 101,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 72,
+    "y": 147,
+    "w": 154,
+    "h": 42,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 36,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 228,
+     "y": 123,
+     "w": 34,
+     "h": 144,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 302.64,
+    "cy": 175.8,
+    "r": 21.6,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 3
+   },
+   "proj_body": {
+    "x": 293,
+    "y": 125,
+    "w": 58,
+    "h": 24,
+    "c": "#6f7488",
+    "a": 1
+   },
+   "proj_lens": {
+    "x": 349,
+    "y": 131,
+    "w": 12,
+    "h": 13,
+    "c": "#9fe0ff",
+    "a": 1
+   },
+   "proj_pole": {
+    "x": 320,
+    "y": 87,
+    "w": 14,
+    "h": 43,
+    "c": "#55596b",
+    "a": 1
+   },
+   "board_outer": {
+    "x": 200,
+    "y": 277,
+    "w": 111,
+    "h": 73,
+    "c": "#262b42",
+    "a": 1
+   },
+   "board_dark": {
+    "x": 203,
+    "y": 280,
+    "w": 105,
+    "h": 68,
+    "c": "#5f4529",
+    "a": 1
+   },
+   "board_inner": {
+    "x": 208,
+    "y": 285,
+    "w": 96,
+    "h": 58,
+    "c": "#b8a982",
+    "a": 1
+   },
+   "sticky": {
+    "x": 275,
+    "y": 295,
+    "w": 36,
+    "h": 26,
+    "c": "#f3e27a",
+    "a": 1
+   },
+   "aqua": {
+    "x": 306,
+    "y": 214,
+    "w": 77,
+    "h": 58,
+    "c": "#3f6f8a",
+    "a": 1
+   },
+   "chair_body": {
+    "x": 147,
+    "y": 312,
+    "w": 96,
+    "h": 84,
+    "c": "#4a3b52",
+    "a": 1
+   },
+   "rug_outer": {
+    "x": 85,
+    "y": 518,
+    "w": 220,
+    "h": 77,
+    "c": "#8a5f4a",
+    "a": 0.82
+   },
+   "rug_surface": {
+    "x": 101,
+    "y": 525,
+    "w": 188,
+    "h": 63,
+    "c": "#a97556",
+    "a": 0.82
+   },
+   "mug": {
+    "x": 114,
+    "y": 374,
+    "w": 17,
+    "h": 22,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 134,
+    "y": 383,
+    "w": 19,
+    "h": 13,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": {
+    "x": 181,
+    "y": 452,
+    "w": 72,
+    "h": 39,
+    "c": "#262b42",
+    "a": 1
+   },
+   "catbed_shadow": {
+    "x": 181,
+    "y": 499,
+    "w": 73,
+    "h": 11,
+    "c": "#262b42",
+    "a": 0.24
+   },
+   "catbed_base": {
+    "x": 183,
+    "y": 472,
+    "w": 68,
+    "h": 19,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "catbed_rim": {
+    "x": 186,
+    "y": 455,
+    "w": 62,
+    "h": 21,
+    "c": "#c47a4f",
+    "a": 1
+   },
+   "cat_fur": [
+    {
+     "x": 198,
+     "y": 458,
+     "w": 36,
+     "h": 15,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 224,
+     "y": 454,
+     "w": 17,
+     "h": 14,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 226,
+     "y": 450,
+     "w": 5,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 233,
+     "y": 450,
+     "w": 5,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 186,
+     "y": 461,
+     "w": 17,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 184,
+     "y": 457,
+     "w": 6,
+     "h": 5,
+     "c": "#f0d8b8",
+     "a": 1
+    }
+   ],
+   "cat_whisker": [
+    {
+     "x": 219,
+     "y": 460,
+     "w": 5,
+     "h": 1,
+     "c": "#e2c9a8",
+     "a": 1
+    },
+    {
+     "x": 241,
+     "y": 460,
+     "w": 5,
+     "h": 1,
+     "c": "#e2c9a8",
+     "a": 1
+    }
+   ],
+   "cat_eye": [
+    {
+     "x": 228,
+     "y": 458,
+     "w": 3,
+     "h": 4,
+     "c": "#3a3020",
+     "a": 1
+    }
+   ],
+   "chandelier_shade": {
+    "x": 152,
+    "y": 123,
+    "w": 86,
+    "h": 20,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 192,
+    "y": 75,
+    "w": 6,
+    "h": 48,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "375": {
+   "scale": 3.0,
+   "u": 48.0,
+   "ground": 373.19,
+   "desk": {
+    "x": 106,
+    "y": 277.19,
+    "w": 163,
+    "h": 12,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 106,
+    "y": 289.19,
+    "w": 163,
+    "h": 3,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 116,
+     "y": 292.19,
+     "w": 11,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 248,
+     "y": 292.19,
+     "w": 11,
+     "h": 102,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 0,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 140,
+    "y": 204.19,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 16,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 197,
+    "y": 219.19,
+    "w": 64,
+    "h": 64,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 16,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 272,
+    "y": 293.19,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "fridge": {
+    "x": 11,
+    "y": 274.19,
+    "w": 45,
+    "h": 99,
+    "c": "#d8e3ea",
+    "a": 1
+   },
+   "plant_pot": {
+    "x": 67,
+    "y": 344.19,
+    "w": 36,
+    "h": 29,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "plant_leaf": [
+    {
+     "cx": 85.44,
+     "cy": 324.99,
+     "r": 10.08,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 3
+    },
+    {
+     "cx": 75.36,
+     "cy": 314.43,
+     "r": 9.12,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 3
+    },
+    {
+     "cx": 95.52,
+     "cy": 314.43,
+     "r": 9.12,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 3
+    },
+    {
+     "cx": 80.64,
+     "cy": 303.87,
+     "r": 8.64,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 3
+    },
+    {
+     "cx": 91.68,
+     "cy": 304.83,
+     "r": 8.64,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 3
+    },
+    {
+     "cx": 85.92,
+     "cy": 294.75,
+     "r": 7.68,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 3
+    }
+   ],
+   "lamp_shade": {
+    "x": 106,
+    "y": 212.19,
+    "w": 34,
+    "h": 15,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "lamp_pole": {
+    "x": 118,
+    "y": 226.19,
+    "w": 9,
+    "h": 58,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "window": {
+    "x": 72,
+    "y": 93.19,
+    "w": 154,
+    "h": 92,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 72,
+    "y": 93.19,
+    "w": 154,
+    "h": 39,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 36,
+     "y": 69.19,
+     "w": 34,
+     "h": 135,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 228,
+     "y": 69.19,
+     "w": 34,
+     "h": 135,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 287.64,
+    "cy": 155.99,
+    "r": 21.6,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 3
+   },
+   "proj_body": null,
+   "proj_lens": null,
+   "proj_pole": null,
+   "board_outer": null,
+   "board_dark": null,
+   "board_inner": null,
+   "sticky": null,
+   "aqua": null,
+   "chair_body": {
+    "x": 140,
+    "y": 193.19,
+    "w": 96,
+    "h": 84,
+    "c": "#4a3b52",
+    "a": 1
+   },
+   "rug_outer": {
+    "x": 77,
+    "y": 399.19,
+    "w": 221,
+    "h": 77,
+    "c": "#8a5f4a",
+    "a": 0.82
+   },
+   "rug_surface": {
+    "x": 94,
+    "y": 406.19,
+    "w": 187,
+    "h": 63,
+    "c": "#a97556",
+    "a": 0.82
+   },
+   "mug": {
+    "x": 107,
+    "y": 256.19,
+    "w": 16,
+    "h": 21,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 126,
+    "y": 264.19,
+    "w": 19,
+    "h": 13,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": {
+    "x": 174,
+    "y": 334.19,
+    "w": 72,
+    "h": 38,
+    "c": "#262b42",
+    "a": 1
+   },
+   "catbed_shadow": {
+    "x": 174,
+    "y": 380.19,
+    "w": 73,
+    "h": 11,
+    "c": "#262b42",
+    "a": 0.24
+   },
+   "catbed_base": {
+    "x": 176,
+    "y": 353.19,
+    "w": 67,
+    "h": 19,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "catbed_rim": {
+    "x": 178,
+    "y": 336.19,
+    "w": 63,
+    "h": 22,
+    "c": "#c47a4f",
+    "a": 1
+   },
+   "cat_fur": [
+    {
+     "x": 190,
+     "y": 339.19,
+     "w": 36,
+     "h": 15,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 217,
+     "y": 335.19,
+     "w": 16,
+     "h": 15,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 218,
+     "y": 331.19,
+     "w": 5,
+     "h": 5,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 226,
+     "y": 331.19,
+     "w": 5,
+     "h": 5,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 179,
+     "y": 342.19,
+     "w": 16,
+     "h": 5,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 177,
+     "y": 339.19,
+     "w": 6,
+     "h": 4,
+     "c": "#f0d8b8",
+     "a": 1
+    }
+   ],
+   "cat_whisker": [
+    {
+     "x": 212,
+     "y": 341.19,
+     "w": 5,
+     "h": 1,
+     "c": "#e2c9a8",
+     "a": 1
+    },
+    {
+     "x": 233,
+     "y": 341.19,
+     "w": 5,
+     "h": 1,
+     "c": "#e2c9a8",
+     "a": 1
+    }
+   ],
+   "cat_eye": [
+    {
+     "x": 220,
+     "y": 339.19,
+     "w": 4,
+     "h": 4,
+     "c": "#3a3020",
+     "a": 1
+    }
+   ],
+   "chandelier_shade": {
+    "x": 144,
+    "y": 103.19,
+    "w": 87,
+    "h": 20,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 184,
+    "y": 55.19,
+    "w": 7,
+    "h": 48,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "1280": {
+   "scale": 4.0,
+   "u": 64.0,
+   "ground": 461,
+   "desk": {
+    "x": 531,
+    "y": 333,
+    "w": 218,
+    "h": 16,
+    "c": "#8a6a4a",
+    "a": 1
+   },
+   "desk_edge": {
+    "x": 531,
+    "y": 349,
+    "w": 218,
+    "h": 4,
+    "c": "#4a3021",
+    "a": 1
+   },
+   "desk_legs": [
+    {
+     "x": 544,
+     "y": 353,
+     "w": 15,
+     "h": 136,
+     "c": "#6d5238",
+     "a": 1
+    },
+    {
+     "x": 721,
+     "y": 353,
+     "w": 15,
+     "h": 136,
+     "c": "#6d5238",
+     "a": 1
+    }
+   ],
+   "worker": {
+    "name": "worker-1.png",
+    "sx": 16,
+    "sy": 32,
+    "sw": 16,
+    "sh": 16,
+    "x": 577,
+    "y": 247,
+    "w": 96,
+    "h": 96,
+    "a": 1
+   },
+   "pc": {
+    "name": "computer.png",
+    "sx": 0,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 653,
+    "y": 256,
+    "w": 80,
+    "h": 80,
+    "a": 1
+   },
+   "cooler": {
+    "name": "watercooler.png",
+    "sx": 16,
+    "sy": 0,
+    "sw": 16,
+    "sh": 16,
+    "x": 952,
+    "y": 349,
+    "w": 112,
+    "h": 112,
+    "a": 1
+   },
+   "fridge": {
+    "x": 204,
+    "y": 330,
+    "w": 61,
+    "h": 131,
+    "c": "#d8e3ea",
+    "a": 1
+   },
+   "plant_pot": {
+    "x": 280,
+    "y": 422,
+    "w": 48,
+    "h": 39,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "plant_leaf": [
+    {
+     "cx": 303.92,
+     "cy": 396.7,
+     "r": 13.44,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 4
+    },
+    {
+     "cx": 290.48,
+     "cy": 382.62,
+     "r": 12.16,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 4
+    },
+    {
+     "cx": 317.36,
+     "cy": 382.62,
+     "r": 12.16,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 4
+    },
+    {
+     "cx": 297.52,
+     "cy": 368.54,
+     "r": 11.52,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 4
+    },
+    {
+     "cx": 312.24,
+     "cy": 369.82,
+     "r": 11.52,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 4
+    },
+    {
+     "cx": 304.56,
+     "cy": 356.38,
+     "r": 10.24,
+     "fill": "#4f8f53",
+     "stroke": "#262b42",
+     "lw": 4
+    }
+   ],
+   "lamp_shade": {
+    "x": 531,
+    "y": 246,
+    "w": 46,
+    "h": 21,
+    "c": "#ffd76e",
+    "a": 1
+   },
+   "lamp_pole": {
+    "x": 547,
+    "y": 266,
+    "w": 12,
+    "h": 76,
+    "c": "#8a8f9c",
+    "a": 1
+   },
+   "window": {
+    "x": 286,
+    "y": 126,
+    "w": 205,
+    "h": 122,
+    "c": "#5fa9d6",
+    "a": 1
+   },
+   "window_top": {
+    "x": 286,
+    "y": 126,
+    "w": 205,
+    "h": 51,
+    "c": "#8ec4e8",
+    "a": 1
+   },
+   "curtains": [
+    {
+     "x": 238,
+     "y": 94,
+     "w": 45,
+     "h": 179,
+     "c": "#9d4e4b",
+     "a": 1
+    },
+    {
+     "x": 494,
+     "y": 94,
+     "w": 45,
+     "h": 179,
+     "c": "#9d4e4b",
+     "a": 1
+    }
+   ],
+   "clock": {
+    "cx": 973.52,
+    "cy": 209.4,
+    "r": 28.8,
+    "fill": "#e8e2d0",
+    "stroke": "#262b42",
+    "lw": 4
+   },
+   "proj_body": null,
+   "proj_lens": null,
+   "proj_pole": null,
+   "board_outer": null,
+   "board_dark": null,
+   "board_inner": null,
+   "sticky": null,
+   "aqua": null,
+   "chair_body": {
+    "x": 576,
+    "y": 221,
+    "w": 128,
+    "h": 112,
+    "c": "#4a3b52",
+    "a": 1
+   },
+   "rug_outer": {
+    "x": 493,
+    "y": 496,
+    "w": 294,
+    "h": 102,
+    "c": "#8a5f4a",
+    "a": 0.82
+   },
+   "rug_surface": {
+    "x": 515,
+    "y": 506,
+    "w": 250,
+    "h": 83,
+    "c": "#a97556",
+    "a": 0.82
+   },
+   "mug": {
+    "x": 532,
+    "y": 305,
+    "w": 22,
+    "h": 28,
+    "c": "#ddd6c6",
+    "a": 1
+   },
+   "files": {
+    "x": 558,
+    "y": 316,
+    "w": 26,
+    "h": 17,
+    "c": "#cfd6e6",
+    "a": 1
+   },
+   "catbed_outline": {
+    "x": 621,
+    "y": 409,
+    "w": 96,
+    "h": 51,
+    "c": "#262b42",
+    "a": 1
+   },
+   "catbed_shadow": {
+    "x": 621,
+    "y": 471,
+    "w": 98,
+    "h": 14,
+    "c": "#262b42",
+    "a": 0.24
+   },
+   "catbed_base": {
+    "x": 625,
+    "y": 434,
+    "w": 89,
+    "h": 26,
+    "c": "#a4643f",
+    "a": 1
+   },
+   "catbed_rim": {
+    "x": 628,
+    "y": 412,
+    "w": 83,
+    "h": 29,
+    "c": "#c47a4f",
+    "a": 1
+   },
+   "cat_fur": [
+    {
+     "x": 644,
+     "y": 416,
+     "w": 48,
+     "h": 20,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 679,
+     "y": 410,
+     "w": 22,
+     "h": 20,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 681,
+     "y": 405,
+     "w": 6,
+     "h": 6,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 691,
+     "y": 405,
+     "w": 7,
+     "h": 6,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 628,
+     "y": 423,
+     "w": 22,
+     "h": 6,
+     "c": "#f0d8b8",
+     "a": 1
+    },
+    {
+     "x": 626,
+     "y": 418,
+     "w": 8,
+     "h": 6,
+     "c": "#f0d8b8",
+     "a": 1
+    }
+   ],
+   "cat_whisker": [
+    {
+     "x": 672,
+     "y": 418,
+     "w": 7,
+     "h": 2,
+     "c": "#e2c9a8",
+     "a": 1
+    },
+    {
+     "x": 701,
+     "y": 418,
+     "w": 7,
+     "h": 2,
+     "c": "#e2c9a8",
+     "a": 1
+    }
+   ],
+   "cat_eye": [
+    {
+     "x": 684,
+     "y": 416,
+     "w": 4,
+     "h": 5,
+     "c": "#3a3020",
+     "a": 1
+    }
+   ],
+   "chandelier_shade": {
+    "x": 582,
+    "y": 139,
+    "w": 116,
+    "h": 27,
+    "c": "#4b5271",
+    "a": 1
+   },
+   "chandelier_cord": {
+    "x": 636,
+    "y": 75,
+    "w": 8,
+    "h": 64,
+    "c": "#262b42",
+    "a": 1
+   }
+  },
+  "375quest": {},
+  "1280quest": {}
+ },
+ "warnings": []
+}

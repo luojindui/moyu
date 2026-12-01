@@ -220,6 +220,8 @@ body {
   font-size: 13px;
   color: #b8e0ff;
   line-height: 1.25;
+  /* 固定两行高：flavor 文案出现/消失时卡片不再长高（首购时画布不跳） */
+  min-height: 33px;
 }
 .shop-value {
   font-size: 13px;
@@ -1173,7 +1175,7 @@ body {
 .boss-box {
   width: min(360px, 92vw);
   padding: 10px;
-  background: rgba(40, 20, 30, 0.95);
+  background: #28141e;
   border: 3px solid #ff5a5a;
   border-radius: 8px;
   pointer-events: auto;
@@ -1664,6 +1666,8 @@ body.onboarding #btn-arcade .arcade-badge {
   top: 100%;
   margin-top: 2px;
   z-index: 4;
+  /* 关键：浮层不能吞掉画布点击（之前画布顶部 46px 变死区，7.3% 区域点不动） */
+  pointer-events: none;
 }
 /* 卡片 Lv 行固定占位：升级后商店高度不变，画布不抖 */
 .shop-level {

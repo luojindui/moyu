@@ -1,0 +1,578 @@
+[
+ {
+  "file": "z390-person-desk.png",
+  "label": "人物与桌沿：脚是否露出",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 105,
+   "y": 315,
+   "w": 180,
+   "h": 101
+  },
+  "netZoom": 8,
+  "size": [
+   1440,
+   808
+  ]
+ },
+ {
+  "file": "z390-monitor-face.png",
+  "label": "显示器与脸",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 140,
+   "y": 315,
+   "w": 137,
+   "h": 96
+  },
+  "netZoom": 8,
+  "size": [
+   1096,
+   768
+  ]
+ },
+ {
+  "file": "z390-lamp.png",
+  "label": "台灯：灯罩/灯杆/马克杯遮挡（本机 8×）",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 105,
+   "y": 323,
+   "w": 56,
+   "h": 88
+  },
+  "netZoom": 8,
+  "size": [
+   448,
+   704
+  ]
+ },
+ {
+  "file": "z390-clock-curtain.png",
+  "label": "挂钟 × 右窗帘",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 220,
+   "y": 115,
+   "w": 113.69999999999999,
+   "h": 160
+  },
+  "netZoom": 6,
+  "size": [
+   681,
+   960
+  ]
+ },
+ {
+  "file": "z390-wall-right.png",
+  "label": "挂钟/鱼缸/公告板/投影仪 互穿",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 192,
+   "y": 117,
+   "w": 199,
+   "h": 241
+  },
+  "netZoom": 4,
+  "size": [
+   792,
+   964
+  ]
+ },
+ {
+  "file": "z390-board-note.png",
+  "label": "公告板便签文字（8×）",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 196,
+   "y": 273,
+   "w": 119,
+   "h": 81
+  },
+  "netZoom": 8,
+  "size": [
+   952,
+   648
+  ]
+ },
+ {
+  "file": "z390-catbed.png",
+  "label": "猫窝贴地 + 自带阴影条 + 桌腿",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 113,
+   "y": 401,
+   "w": 164,
+   "h": 122
+  },
+  "netZoom": 8,
+  "size": [
+   1312,
+   976
+  ]
+ },
+ {
+  "file": "z390-fridge-plant.png",
+  "label": "冰箱/绿植 贴地",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 3,
+   "y": 385,
+   "w": 109.63999999999999,
+   "h": 115
+  },
+  "netZoom": 4,
+  "size": [
+   438,
+   460
+  ]
+ },
+ {
+  "file": "z390-cooler.png",
+  "label": "饮水机贴地 + 像素整数倍",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 277,
+   "y": 402,
+   "w": 100,
+   "h": 100
+  },
+  "netZoom": 8,
+  "size": [
+   800,
+   800
+  ]
+ },
+ {
+  "file": "z390-fabs-rug.png",
+  "label": "FAB 网格 × 地毯右上角",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 81,
+   "y": 514,
+   "w": 228,
+   "h": 85
+  },
+  "netZoom": 4,
+  "size": [
+   912,
+   340
+  ]
+ },
+ {
+  "file": "z390-fabs-rug.png",
+  "label": "FAB 2×2 × 地毯右上角",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 75,
+   "y": 508,
+   "w": 315,
+   "h": 159
+  },
+  "netZoom": 4,
+  "size": [
+   1260,
+   636
+  ]
+ },
+ {
+  "file": "z390-fab-badges.png",
+  "label": "FAB 角标（精力/天赋）是否出圆",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 280,
+   "y": 557,
+   "w": 104,
+   "h": 104
+  },
+  "netZoom": 8,
+  "size": [
+   832,
+   832
+  ]
+ },
+ {
+  "file": "z390-worker-pixels.png",
+  "label": "人物精灵 NEAREST 整数倍",
+  "src": "A11-main-decorated-390.png",
+  "rect": {
+   "x": 142,
+   "y": 317,
+   "w": 92,
+   "h": 92
+  },
+  "netZoom": 8,
+  "size": [
+   736,
+   736
+  ]
+ },
+ {
+  "file": "z390-quest-overlay.png",
+  "label": "新手任务条浮层：盖住画布顶部/吊灯线",
+  "src": "A00-main-boot-390.png",
+  "rect": {
+   "x": 0,
+   "y": 62,
+   "w": 390,
+   "h": 120
+  },
+  "netZoom": 4,
+  "size": [
+   1560,
+   480
+  ]
+ },
+ {
+  "file": "z390-firstbuy-before-ground.png",
+  "label": "首购前：地面线/画布下缘（同一裁切框）",
+  "src": "A03-first-buy-before-390.png",
+  "rect": {
+   "x": 0,
+   "y": 460,
+   "w": 390,
+   "h": 130
+  },
+  "netZoom": 4,
+  "size": [
+   1560,
+   520
+  ]
+ },
+ {
+  "file": "z390-firstbuy-after-ground.png",
+  "label": "首购后：同框 → 地面线上移 9px",
+  "src": "A04-first-buy-after-390.png",
+  "rect": {
+   "x": 0,
+   "y": 460,
+   "w": 390,
+   "h": 130
+  },
+  "netZoom": 4,
+  "size": [
+   1560,
+   520
+  ]
+ },
+ {
+  "file": "z390-boss-picked.png",
+  "label": "老板结算：选中行仅 brightness(1.15)+scale(.98)",
+  "src": "A13-boss-result-390.png",
+  "rect": {
+   "x": 20,
+   "y": 405,
+   "w": 350,
+   "h": 190
+  },
+  "netZoom": 4,
+  "size": [
+   1400,
+   760
+  ]
+ },
+ {
+  "file": "z-boss-result-green.png",
+  "label": "老板答对：绿色 +90 台词",
+  "src": "D02-boss-result-390.png",
+  "rect": {
+   "x": 20,
+   "y": 430,
+   "w": 350,
+   "h": 190
+  },
+  "netZoom": 4,
+  "size": [
+   1400,
+   760
+  ]
+ },
+ {
+  "file": "z375-lamp-window.png",
+  "label": "375 台灯（灯罩/灯杆/马克杯）× 窗/右帘",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 62,
+   "y": 59.19,
+   "w": 210,
+   "h": 235.0
+  },
+  "netZoom": 4,
+  "size": [
+   840,
+   940
+  ]
+ },
+ {
+  "file": "z375-clock-curtain.png",
+  "label": "375 挂钟描边 × 右窗帘（8×）",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 222,
+   "y": 63.19,
+   "w": 94.69999999999999,
+   "h": 147.0
+  },
+  "netZoom": 8,
+  "size": [
+   756,
+   1176
+  ]
+ },
+ {
+  "file": "z375-person-desk.png",
+  "label": "375 人物与桌沿",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 98,
+   "y": 196.19,
+   "w": 179,
+   "h": 101.0
+  },
+  "netZoom": 8,
+  "size": [
+   1432,
+   808
+  ]
+ },
+ {
+  "file": "z375-monitor-face.png",
+  "label": "375 显示器与脸",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 132,
+   "y": 196.19,
+   "w": 137,
+   "h": 96.0
+  },
+  "netZoom": 8,
+  "size": [
+   1096,
+   768
+  ]
+ },
+ {
+  "file": "z375-chandelier-window.png",
+  "label": "375 吊灯罩压窗玻璃（P3）",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 120,
+   "y": 80,
+   "w": 200,
+   "h": 80
+  },
+  "netZoom": 6,
+  "size": [
+   1200,
+   480
+  ]
+ },
+ {
+  "file": "z375-catbed.png",
+  "label": "375 猫窝贴地/阴影条",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 106,
+   "y": 282.19,
+   "w": 163,
+   "h": 122.0
+  },
+  "netZoom": 8,
+  "size": [
+   1304,
+   976
+  ]
+ },
+ {
+  "file": "z375-ground.png",
+  "label": "375 饮水机/冰箱/绿植 贴地",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 3,
+   "y": 266.19,
+   "w": 357,
+   "h": 115.0
+  },
+  "netZoom": 4,
+  "size": [
+   1428,
+   460
+  ]
+ },
+ {
+  "file": "z375-fabs-rug-cooler.png",
+  "label": "375 FAB 2×2 × 地毯/饮水机",
+  "src": "B01-main-375.png",
+  "rect": {
+   "x": 69,
+   "y": 391.19,
+   "w": 304,
+   "h": 113.81
+  },
+  "netZoom": 4,
+  "size": [
+   1216,
+   456
+  ]
+ },
+ {
+  "file": "z375-quest-overlay.png",
+  "label": "375 任务条浮层（吞点击带 46px）",
+  "src": "B00-quest-overlay-375.png",
+  "rect": {
+   "x": 0,
+   "y": 40,
+   "w": 375,
+   "h": 120
+  },
+  "netZoom": 4,
+  "size": [
+   1500,
+   480
+  ]
+ },
+ {
+  "file": "z1280-lamp-window.png",
+  "label": "1280 台灯/灯杆/马克杯 × 窗/右帘",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 274,
+   "y": 82,
+   "w": 322,
+   "h": 272
+  },
+  "netZoom": 4,
+  "size": [
+   1288,
+   1088
+  ]
+ },
+ {
+  "file": "z1280-clock-window.png",
+  "label": "1280 挂钟/窗/右帘",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 276,
+   "y": 84,
+   "w": 738.3000000000001,
+   "h": 199
+  },
+  "netZoom": 2,
+  "size": [
+   1477,
+   398
+  ]
+ },
+ {
+  "file": "z1280-person-desk.png",
+  "label": "1280 人物与桌沿",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 521,
+   "y": 237,
+   "w": 238,
+   "h": 122
+  },
+  "netZoom": 6,
+  "size": [
+   1428,
+   732
+  ]
+ },
+ {
+  "file": "z1280-wall-right.png",
+  "label": "1280 鱼缸/公告板/投影仪/挂钟 互穿",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 934.72,
+   "y": 170.6,
+   "w": 77.60000000000002,
+   "h": 77.6
+  },
+  "netZoom": 4,
+  "size": [
+   310,
+   310
+  ]
+ },
+ {
+  "file": "z1280-catbed.png",
+  "label": "1280 猫窝贴地/阴影条",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 611,
+   "y": 399,
+   "w": 118,
+   "h": 96
+  },
+  "netZoom": 6,
+  "size": [
+   708,
+   576
+  ]
+ },
+ {
+  "file": "z1280-right-blank.png",
+  "label": "1280 右侧空白（app 右缘）",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 1090,
+   "y": 300,
+   "w": 190,
+   "h": 200
+  },
+  "netZoom": 4,
+  "size": [
+   760,
+   800
+  ]
+ },
+ {
+  "file": "z1280-fabs-rug.png",
+  "label": "1280 FAB × 地毯",
+  "src": "C01-main-1280.png",
+  "rect": {
+   "x": 483,
+   "y": 486,
+   "w": 607,
+   "h": 137
+  },
+  "netZoom": 2,
+  "size": [
+   1214,
+   274
+  ]
+ },
+ {
+  "file": "z1280-quest-overlay.png",
+  "label": "1280 任务条浮层",
+  "src": "C00-quest-overlay-1280.png",
+  "rect": {
+   "x": 190,
+   "y": 60,
+   "w": 380,
+   "h": 110
+  },
+  "netZoom": 4,
+  "size": [
+   1520,
+   440
+  ]
+ },
+ {
+  "file": "z1280-firstbuy-after.png",
+  "label": "1280 首购后 HUD/画布顶部",
+  "src": "C02-first-buy-after-1280.png",
+  "rect": {
+   "x": 190,
+   "y": 60,
+   "w": 900,
+   "h": 120
+  },
+  "netZoom": 2,
+  "size": [
+   1800,
+   240
+  ]
+ }
+]

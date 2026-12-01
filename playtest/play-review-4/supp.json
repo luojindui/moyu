@@ -1,0 +1,3566 @@
+{
+ "startedAt": "2026-12-01T10:53:16.781Z",
+ "childProbe": {
+  "before": {
+   "card": {
+    "x": 8,
+    "y": 692.75,
+    "w": 140,
+    "h": 122.25,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 122.25,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 19,
+     "y": 703.75,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力",
+     "x": 19,
+     "y": 724.75,
+     "w": 118,
+     "h": 16.25,
+     "lh": "16.25px",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 19,
+     "y": 744,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "15 摸鱼值",
+     "x": 19,
+     "y": 765,
+     "w": 118,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "再戳 15 下",
+     "x": 19,
+     "y": 789,
+     "w": 118,
+     "h": 17,
+     "lh": "normal",
+     "fs": "12px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "",
+     "x": 139,
+     "y": 699.75,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 139,
+    "y": 699.75,
+    "w": 0,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 161.25,
+   "canvasH": 608,
+   "hudH": 75,
+   "fabsY": 575,
+   "shopNext": {
+    "text": "+1 点击力",
+    "h": 16.25,
+    "numLines": 1
+   }
+  },
+  "cardsAutoOpenAt390": false,
+  "before2": {
+   "card": {
+    "x": 8,
+    "y": 692.75,
+    "w": 140,
+    "h": 122.25,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 122.25,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 19,
+     "y": 703.75,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力",
+     "x": 19,
+     "y": 724.75,
+     "w": 118,
+     "h": 16.25,
+     "lh": "16.25px",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 19,
+     "y": 744,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "15 摸鱼值",
+     "x": 19,
+     "y": 768,
+     "w": 118,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "",
+     "x": 19,
+     "y": 792,
+     "w": 118,
+     "h": 14,
+     "lh": "normal",
+     "fs": "12px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "",
+     "x": 139,
+     "y": 699.75,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 139,
+    "y": 699.75,
+    "w": 0,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 161.25,
+   "canvasH": 608,
+   "hudH": 75,
+   "fabsY": 575,
+   "shopNext": {
+    "text": "+1 点击力",
+    "h": 16.25,
+    "numLines": 1
+   }
+  },
+  "after": {
+   "card": {
+    "x": 8,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 135.5,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 19,
+     "y": 690.5,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力 · 第一杯，回魂",
+     "x": 19,
+     "y": 711.5,
+     "w": 118,
+     "h": 32.5,
+     "lh": "16.25px",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 19,
+     "y": 747,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "18 摸鱼值",
+     "x": 19,
+     "y": 768,
+     "w": 118,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "",
+     "x": 19,
+     "y": 792,
+     "w": 118,
+     "h": 14,
+     "lh": "normal",
+     "fs": "12px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "Lv.1",
+     "x": 121.53,
+     "y": 686.5,
+     "w": 17.47,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 121.53,
+    "y": 686.5,
+    "w": 17.47,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 174.5,
+   "canvasH": 595,
+   "hudH": 75,
+   "fabsY": 561,
+   "shopNext": {
+    "text": "+1 点击力 · 第一杯，回魂",
+    "h": 32.5,
+    "numLines": 2
+   }
+  },
+  "buy": {
+   "rect": {
+    "x": 8,
+    "y": 692.75,
+    "w": 140,
+    "h": 122.25,
+    "cx": 78,
+    "cy": 753.875
+   },
+   "ok": true
+  },
+  "stateAfter": {
+   "moyu": 20.946608399885715,
+   "totalEarned": 35.946608399885825,
+   "levels": {
+    "coffee": 1
+   },
+   "decor": [],
+   "totalClicks": 30,
+   "cards": {
+    "date": "2026-12-01",
+    "offers": [
+     "ac_broken",
+     "deadline",
+     "intern_ask"
+    ],
+    "chosen": null,
+    "until": 0,
+    "nextDayGuaranteed": null,
+    "dismissed": false,
+    "chosenDate": ""
+   },
+   "dailyCardChoices": "",
+   "rankIndex": 1,
+   "onboarding": true
+  }
+ },
+ "jump375": {
+  "beforeProbe": {
+   "vw": 375,
+   "vh": 667,
+   "dpr": 2,
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.19,
+    "display": "flex",
+    "position": "relative",
+    "vis": true
+   },
+   "shop": {
+    "x": 0,
+    "y": 521.5,
+    "w": 375,
+    "h": 145.5,
+    "display": "block",
+    "position": "static",
+    "vis": true
+   },
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "fabs": {
+    "x": 269,
+    "y": 413,
+    "w": 96,
+    "h": 96,
+    "display": "grid",
+    "position": "fixed",
+    "vis": true
+   },
+   "stageWrap": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466.31,
+    "display": "block",
+    "position": "relative",
+    "vis": true
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 667,
+    "display": "flex",
+    "position": "static",
+    "vis": true
+   },
+   "quest": {
+    "rect": {
+     "x": 8,
+     "y": 55.19,
+     "w": 359,
+     "h": 46,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "hidden": false,
+    "pointerEvents": "auto",
+    "zIndex": "4",
+    "position": "absolute"
+   },
+   "questOverlapCanvas": {
+    "x": 8,
+    "y": 55.19,
+    "w": 359,
+    "h": 46,
+    "area": 16514
+   },
+   "shopLevelCss": {
+    "position": "absolute",
+    "display": "block",
+    "minHeight": "13px",
+    "height": 13
+   },
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+1 点击力",
+     "remain": "再戳 14 下"
+    },
+    {
+     "id": "phone",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+1/秒 · ×2差5级",
+     "remain": "约 10 秒 可买"
+    },
+    {
+     "id": "water",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+2 点击力",
+     "remain": "再戳 99 下"
+    },
+    {
+     "id": "toilet",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5/秒",
+     "remain": "约 2 分钟 可买"
+    },
+    {
+     "id": "chair",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5 点击力",
+     "remain": "约 3 分钟 可买"
+    },
+    {
+     "id": "group",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+15/秒",
+     "remain": "约 13 分钟 可买"
+    },
+    {
+     "id": "meeting",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+50/秒",
+     "remain": "约 1.3 小时 可买"
+    },
+    {
+     "id": "deep",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+180/秒 · ×2差5级",
+     "remain": "约 8.0 小时 可买"
+    },
+    {
+     "id": "retire",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+700/秒",
+     "remain": "约 2.2 天 可买"
+    }
+   ],
+   "shopHVar": "146px",
+   "bodyClass": "onboarding",
+   "totalClicks": 1,
+   "onboarding": true
+  },
+  "cardsAutoOpen": false,
+  "before": {
+   "card": {
+    "x": 6,
+    "y": 528.5,
+    "w": 140,
+    "h": 112.5,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 112.5,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 15,
+     "y": 537.5,
+     "w": 122,
+     "h": 17,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力",
+     "x": 15,
+     "y": 557.5,
+     "w": 122,
+     "h": 12.5,
+     "lh": "12.5px",
+     "fs": "10px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 15,
+     "y": 573,
+     "w": 122,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "15 摸鱼值",
+     "x": 15,
+     "y": 594,
+     "w": 122,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "",
+     "x": 15,
+     "y": 618,
+     "w": 122,
+     "h": 14,
+     "lh": "normal",
+     "fs": "10px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "",
+     "x": 137,
+     "y": 535.5,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 137,
+    "y": 535.5,
+    "w": 0,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 145.5,
+   "canvasH": 466,
+   "hudH": 55.1875,
+   "fabsY": 413,
+   "shopNext": {
+    "text": "+1 点击力",
+    "h": 12.5,
+    "numLines": 1
+   }
+  },
+  "beforeProbe2": {
+   "vw": 375,
+   "vh": 667,
+   "dpr": 2,
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.19,
+    "display": "flex",
+    "position": "relative",
+    "vis": true
+   },
+   "shop": {
+    "x": 0,
+    "y": 521.5,
+    "w": 375,
+    "h": 145.5,
+    "display": "block",
+    "position": "static",
+    "vis": true
+   },
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "fabs": {
+    "x": 269,
+    "y": 413,
+    "w": 96,
+    "h": 96,
+    "display": "grid",
+    "position": "fixed",
+    "vis": true
+   },
+   "stageWrap": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466.31,
+    "display": "block",
+    "position": "relative",
+    "vis": true
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 667,
+    "display": "flex",
+    "position": "static",
+    "vis": true
+   },
+   "quest": {
+    "rect": {
+     "x": 8,
+     "y": 55.19,
+     "w": 359,
+     "h": 46,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "hidden": false,
+    "pointerEvents": "auto",
+    "zIndex": "4",
+    "position": "absolute"
+   },
+   "questOverlapCanvas": {
+    "x": 8,
+    "y": 55.19,
+    "w": 359,
+    "h": 46,
+    "area": 16514
+   },
+   "shopLevelCss": {
+    "position": "absolute",
+    "display": "block",
+    "minHeight": "13px",
+    "height": 13
+   },
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 112.5,
+     "lv": "",
+     "disabled": false,
+     "next": "+1 点击力",
+     "remain": ""
+    },
+    {
+     "id": "phone",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+1/秒 · ×2差5级",
+     "remain": "约 3 秒 可买"
+    },
+    {
+     "id": "water",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+2 点击力",
+     "remain": "再戳 63 下"
+    },
+    {
+     "id": "toilet",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5/秒",
+     "remain": "约 2 分钟 可买"
+    },
+    {
+     "id": "chair",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5 点击力",
+     "remain": "约 2 分钟 可买"
+    },
+    {
+     "id": "group",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+15/秒",
+     "remain": "约 13 分钟 可买"
+    },
+    {
+     "id": "meeting",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+50/秒",
+     "remain": "约 1.3 小时 可买"
+    },
+    {
+     "id": "deep",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+180/秒 · ×2差5级",
+     "remain": "约 8.0 小时 可买"
+    },
+    {
+     "id": "retire",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+700/秒",
+     "remain": "约 2.2 天 可买"
+    }
+   ],
+   "shopHVar": "146px",
+   "bodyClass": "onboarding",
+   "totalClicks": 31,
+   "onboarding": true
+  },
+  "after": {
+   "card": {
+    "x": 6,
+    "y": 528.5,
+    "w": 140,
+    "h": 112.5,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 112.5,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 15,
+     "y": 537.5,
+     "w": 122,
+     "h": 17,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力 · 第一杯，回魂",
+     "x": 15,
+     "y": 557.5,
+     "w": 122,
+     "h": 12.5,
+     "lh": "12.5px",
+     "fs": "10px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 15,
+     "y": 573,
+     "w": 122,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "18 摸鱼值",
+     "x": 15,
+     "y": 594,
+     "w": 122,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "",
+     "x": 15,
+     "y": 618,
+     "w": 122,
+     "h": 14,
+     "lh": "normal",
+     "fs": "10px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "Lv.1",
+     "x": 119.53,
+     "y": 535.5,
+     "w": 17.47,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 119.53,
+    "y": 535.5,
+    "w": 17.47,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 145.5,
+   "canvasH": 466,
+   "hudH": 55.1875,
+   "fabsY": 413,
+   "shopNext": {
+    "text": "+1 点击力 · 第一杯，回魂",
+    "h": 12.5,
+    "numLines": 1
+   }
+  },
+  "afterProbe": {
+   "vw": 375,
+   "vh": 667,
+   "dpr": 2,
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.19,
+    "display": "flex",
+    "position": "relative",
+    "vis": true
+   },
+   "shop": {
+    "x": 0,
+    "y": 521.5,
+    "w": 375,
+    "h": 145.5,
+    "display": "block",
+    "position": "static",
+    "vis": true
+   },
+   "canvas": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "fabs": {
+    "x": 269,
+    "y": 413,
+    "w": 96,
+    "h": 96,
+    "display": "grid",
+    "position": "fixed",
+    "vis": true
+   },
+   "stageWrap": {
+    "x": 0,
+    "y": 55.19,
+    "w": 375,
+    "h": 466.31,
+    "display": "block",
+    "position": "relative",
+    "vis": true
+   },
+   "app": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 667,
+    "display": "flex",
+    "position": "static",
+    "vis": true
+   },
+   "quest": {
+    "rect": {
+     "x": 8,
+     "y": 55.19,
+     "w": 359,
+     "h": 46,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "hidden": false,
+    "pointerEvents": "auto",
+    "zIndex": "4",
+    "position": "absolute"
+   },
+   "questOverlapCanvas": {
+    "x": 8,
+    "y": 55.19,
+    "w": 359,
+    "h": 46,
+    "area": 16514
+   },
+   "shopLevelCss": {
+    "position": "absolute",
+    "display": "block",
+    "minHeight": "13px",
+    "height": 13
+   },
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 112.5,
+     "lv": "Lv.1",
+     "disabled": false,
+     "next": "+1 点击力 · 第一杯，回魂",
+     "remain": ""
+    },
+    {
+     "id": "phone",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+1/秒 · ×2差5级",
+     "remain": "约 3 秒 可买"
+    },
+    {
+     "id": "water",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+2 点击力",
+     "remain": "再戳 39 下"
+    },
+    {
+     "id": "toilet",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5/秒",
+     "remain": "约 57 秒 可买"
+    },
+    {
+     "id": "chair",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5 点击力",
+     "remain": "约 1 分钟 可买"
+    },
+    {
+     "id": "group",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+15/秒",
+     "remain": "约 6 分钟 可买"
+    },
+    {
+     "id": "meeting",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+50/秒",
+     "remain": "约 41 分钟 可买"
+    },
+    {
+     "id": "deep",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+180/秒 · ×2差5级",
+     "remain": "约 4.1 小时 可买"
+    },
+    {
+     "id": "retire",
+     "h": 112.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+700/秒",
+     "remain": "约 1.1 天 可买"
+    }
+   ],
+   "shopHVar": "146px",
+   "bodyClass": "onboarding",
+   "totalClicks": 31,
+   "onboarding": true
+  },
+  "buy": {
+   "rect": {
+    "x": 6,
+    "y": 528.5,
+    "w": 140,
+    "h": 112.5,
+    "cx": 76,
+    "cy": 584.75
+   },
+   "ok": true
+  }
+ },
+ "questBand375": {
+  "tag": "375",
+  "quest": {
+   "rect": {
+    "x": 8,
+    "y": 55.19,
+    "w": 359,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "hidden": false,
+   "pointerEvents": "auto",
+   "zIndex": "4",
+   "position": "absolute"
+  },
+  "canvas": {
+   "x": 0,
+   "y": 55.19,
+   "w": 375,
+   "h": 466,
+   "display": "block",
+   "position": "absolute",
+   "vis": true
+  },
+  "overlap": {
+   "x": 8,
+   "y": 55.19,
+   "w": 359,
+   "h": 46,
+   "area": 16514
+  },
+  "inBand": {
+   "x": 187.5,
+   "y": 78.2,
+   "hit": {
+    "tag": "SPAN",
+    "id": "quest-text",
+    "cls": "",
+    "rect": {
+     "x": 18,
+     "y": 63.1875,
+     "w": 339,
+     "h": 21
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "clicksDelta": 0
+  },
+  "belowBand": {
+   "x": 187.5,
+   "y": 115.2,
+   "hit": {
+    "tag": "CANVAS",
+    "id": "stage",
+    "cls": "",
+    "rect": {
+     "x": 0,
+     "y": 55.1875,
+     "w": 375,
+     "h": 466
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "clicksDelta": 1
+  },
+  "coveredAreaPctOfCanvas": 9.45
+ },
+ "questBand1280": {
+  "tag": "1280",
+  "quest": {
+   "rect": {
+    "x": 198,
+    "y": 75,
+    "w": 884,
+    "h": 46,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "hidden": false,
+   "pointerEvents": "auto",
+   "zIndex": "4",
+   "position": "absolute"
+  },
+  "canvas": {
+   "x": 190,
+   "y": 75,
+   "w": 900,
+   "h": 564,
+   "display": "block",
+   "position": "absolute",
+   "vis": true
+  },
+  "overlap": {
+   "x": 198,
+   "y": 75,
+   "w": 884,
+   "h": 46,
+   "area": 40664
+  },
+  "inBand": {
+   "x": 640,
+   "y": 98,
+   "hit": {
+    "tag": "SPAN",
+    "id": "quest-text",
+    "cls": "",
+    "rect": {
+     "x": 208,
+     "y": 83,
+     "w": 864,
+     "h": 21
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "clicksDelta": 0
+  },
+  "belowBand": {
+   "x": 640,
+   "y": 135,
+   "hit": {
+    "tag": "CANVAS",
+    "id": "stage",
+    "cls": "",
+    "rect": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 564
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "clicksDelta": 1
+  },
+  "coveredAreaPctOfCanvas": 8.01
+ },
+ "bossCorrect": [
+  {
+   "round": 1,
+   "pickedLabel": "切到工作界面",
+   "picked": "switch-screen",
+   "resultText": "王总：屏幕挺干净啊。 +90",
+   "visibleMs": 851,
+   "settleMs": 0.6,
+   "optionRects": [
+    {
+     "choice": "act-busy",
+     "text": "立刻装忙",
+     "x": 28.59,
+     "y": 482,
+     "w": 332.8,
+     "h": 48
+    },
+    {
+     "choice": "switch-screen",
+     "text": "切到工作界面",
+     "x": 28.59,
+     "y": 540,
+     "w": 332.8,
+     "h": 48
+    },
+    {
+     "choice": "keep-slacking",
+     "text": "继续摸鱼",
+     "x": 28.59,
+     "y": 598,
+     "w": 332.8,
+     "h": 48
+    }
+   ],
+   "resultUi": {
+    "bossResult": {
+     "text": "王总：屏幕挺干净啊。 +90",
+     "x": 28.59,
+     "y": 626,
+     "w": 332.8,
+     "h": 20,
+     "vis": true,
+     "hidden": false,
+     "display": "block",
+     "opacity": "1",
+     "color": "rgb(139, 226, 139)"
+    },
+    "panelButtons": [
+     {
+      "id": "",
+      "cls": "",
+      "act": "",
+      "did": "",
+      "text": "立刻装忙",
+      "x": 28.59,
+      "y": 444,
+      "w": 332.8,
+      "h": 48,
+      "vis": true,
+      "hidden": false,
+      "display": "block",
+      "opacity": "1",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "cls": "picked",
+      "act": "",
+      "did": "",
+      "text": "切到工作界面",
+      "x": 31.87,
+      "y": 502.47,
+      "w": 326.25,
+      "h": 47.06,
+      "vis": true,
+      "hidden": false,
+      "display": "block",
+      "opacity": "1",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "cls": "",
+      "act": "",
+      "did": "",
+      "text": "继续摸鱼",
+      "x": 28.59,
+      "y": 560,
+      "w": 332.8,
+      "h": 48,
+      "vis": true,
+      "hidden": false,
+      "display": "block",
+      "opacity": "1",
+      "disabled": false
+     }
+    ]
+   }
+  },
+  {
+   "round": 2,
+   "pickedLabel": "切到工作界面",
+   "picked": "switch-screen",
+   "resultText": "王总：屏幕挺干净啊。 +99",
+   "visibleMs": 850.5,
+   "settleMs": 0.7,
+   "optionRects": [
+    {
+     "choice": "act-busy",
+     "text": "立刻装忙",
+     "x": 28.59,
+     "y": 482,
+     "w": 332.8,
+     "h": 48
+    },
+    {
+     "choice": "switch-screen",
+     "text": "切到工作界面",
+     "x": 28.59,
+     "y": 540,
+     "w": 332.8,
+     "h": 48
+    },
+    {
+     "choice": "keep-slacking",
+     "text": "继续摸鱼",
+     "x": 28.59,
+     "y": 598,
+     "w": 332.8,
+     "h": 48
+    }
+   ],
+   "resultUi": {
+    "bossResult": {
+     "text": "王总：屏幕挺干净啊。 +99",
+     "x": 28.59,
+     "y": 626,
+     "w": 332.8,
+     "h": 20,
+     "vis": true,
+     "hidden": false,
+     "display": "block",
+     "opacity": "1",
+     "color": "rgb(139, 226, 139)"
+    },
+    "panelButtons": [
+     {
+      "id": "",
+      "cls": "",
+      "act": "",
+      "did": "",
+      "text": "立刻装忙",
+      "x": 28.59,
+      "y": 444,
+      "w": 332.8,
+      "h": 48,
+      "vis": true,
+      "hidden": false,
+      "display": "block",
+      "opacity": "1",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "cls": "picked",
+      "act": "",
+      "did": "",
+      "text": "切到工作界面",
+      "x": 31.87,
+      "y": 502.47,
+      "w": 326.25,
+      "h": 47.06,
+      "vis": true,
+      "hidden": false,
+      "display": "block",
+      "opacity": "1",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "cls": "",
+      "act": "",
+      "did": "",
+      "text": "继续摸鱼",
+      "x": 28.59,
+      "y": 560,
+      "w": 332.8,
+      "h": 48,
+      "vis": true,
+      "hidden": false,
+      "display": "block",
+      "opacity": "1",
+      "disabled": false
+     }
+    ]
+   }
+  }
+ ],
+ "shots": [
+  {
+   "file": "B00-quest-overlay-375.png",
+   "label": "任务条浮层(375)",
+   "type": "scene",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": false
+   },
+   "toast": false,
+   "attempt": 1
+  },
+  {
+   "file": "B02-first-buy-before-375.png",
+   "label": "375 首购前",
+   "type": "scene",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": false
+   },
+   "toast": false,
+   "attempt": 1
+  },
+  {
+   "file": "B03-first-buy-after-375.png",
+   "label": "375 首购后",
+   "type": "scene",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": false
+   },
+   "toast": false,
+   "attempt": 1
+  },
+  {
+   "file": "C00-quest-overlay-1280.png",
+   "label": "任务条浮层(1280)",
+   "type": "scene",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": false
+   },
+   "toast": false,
+   "attempt": 1
+  },
+  {
+   "file": "C02-first-buy-after-1280.png",
+   "label": "1280 首购后",
+   "type": "scene",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": false
+   },
+   "toast": false,
+   "attempt": 1
+  },
+  {
+   "file": "D01-boss-choice-390.png",
+   "label": "老板-选择（答对轮）",
+   "type": "panel",
+   "panel": "boss-choice",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": true
+   },
+   "attempt": 1
+  },
+  {
+   "file": "D02-boss-result-390.png",
+   "label": "老板-结算（答对 +90，第1轮）",
+   "type": "panel",
+   "panel": "boss-choice",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": true
+   },
+   "attempt": 1
+  },
+  {
+   "file": "D03-boss-result-390.png",
+   "label": "老板-结算（答对 +90，第2轮）",
+   "type": "panel",
+   "panel": "boss-choice",
+   "modals": {
+    "cards": false,
+    "team": false,
+    "journal": false,
+    "arcade": false,
+    "welcome": false,
+    "boss-choice": true
+   },
+   "attempt": 1
+  }
+ ],
+ "jump1280": {
+  "beforeProbe": {
+   "vw": 1280,
+   "vh": 800,
+   "dpr": 2,
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "display": "flex",
+    "position": "relative",
+    "vis": true
+   },
+   "shop": {
+    "x": 190,
+    "y": 638.75,
+    "w": 900,
+    "h": 161.25,
+    "display": "block",
+    "position": "static",
+    "vis": true
+   },
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 564,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "fabs": {
+    "x": 984,
+    "y": 531,
+    "w": 96,
+    "h": 96,
+    "display": "grid",
+    "position": "fixed",
+    "vis": true
+   },
+   "stageWrap": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 563.75,
+    "display": "block",
+    "position": "relative",
+    "vis": true
+   },
+   "app": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 800,
+    "display": "flex",
+    "position": "static",
+    "vis": true
+   },
+   "quest": {
+    "rect": {
+     "x": 198,
+     "y": 75,
+     "w": 884,
+     "h": 46,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "hidden": false,
+    "pointerEvents": "auto",
+    "zIndex": "4",
+    "position": "absolute"
+   },
+   "questOverlapCanvas": {
+    "x": 198,
+    "y": 75,
+    "w": 884,
+    "h": 46,
+    "area": 40664
+   },
+   "shopLevelCss": {
+    "position": "absolute",
+    "display": "block",
+    "minHeight": "13px",
+    "height": 13
+   },
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+1 点击力",
+     "remain": "再戳 14 下"
+    },
+    {
+     "id": "phone",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+1/秒 · ×2差5级",
+     "remain": "约 10 秒 可买"
+    },
+    {
+     "id": "water",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+2 点击力",
+     "remain": "再戳 99 下"
+    },
+    {
+     "id": "toilet",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+5/秒",
+     "remain": "约 2 分钟 可买"
+    },
+    {
+     "id": "chair",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+5 点击力",
+     "remain": "约 3 分钟 可买"
+    },
+    {
+     "id": "group",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+15/秒",
+     "remain": "约 13 分钟 可买"
+    },
+    {
+     "id": "meeting",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+50/秒",
+     "remain": "约 1.3 小时 可买"
+    },
+    {
+     "id": "deep",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+180/秒 · ×2差5级",
+     "remain": "约 8.0 小时 可买"
+    },
+    {
+     "id": "retire",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+700/秒",
+     "remain": "约 2.2 天 可买"
+    }
+   ],
+   "shopHVar": "161px",
+   "bodyClass": "onboarding",
+   "totalClicks": 1,
+   "onboarding": true
+  },
+  "cardsAutoOpen": false,
+  "before": {
+   "card": {
+    "x": 198,
+    "y": 648.75,
+    "w": 140,
+    "h": 122.25,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 122.25,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 209,
+     "y": 659.75,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力",
+     "x": 209,
+     "y": 680.75,
+     "w": 118,
+     "h": 16.25,
+     "lh": "16.25px",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 209,
+     "y": 700,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "15 摸鱼值",
+     "x": 209,
+     "y": 724,
+     "w": 118,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "",
+     "x": 209,
+     "y": 748,
+     "w": 118,
+     "h": 14,
+     "lh": "normal",
+     "fs": "12px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "",
+     "x": 329,
+     "y": 655.75,
+     "w": 0,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 329,
+    "y": 655.75,
+    "w": 0,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 161.25,
+   "canvasH": 564,
+   "hudH": 75,
+   "fabsY": 531,
+   "shopNext": {
+    "text": "+1 点击力",
+    "h": 16.25,
+    "numLines": 1
+   }
+  },
+  "beforeProbe2": {
+   "vw": 1280,
+   "vh": 800,
+   "dpr": 2,
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "display": "flex",
+    "position": "relative",
+    "vis": true
+   },
+   "shop": {
+    "x": 190,
+    "y": 638.75,
+    "w": 900,
+    "h": 161.25,
+    "display": "block",
+    "position": "static",
+    "vis": true
+   },
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 564,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "fabs": {
+    "x": 984,
+    "y": 531,
+    "w": 96,
+    "h": 96,
+    "display": "grid",
+    "position": "fixed",
+    "vis": true
+   },
+   "stageWrap": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 563.75,
+    "display": "block",
+    "position": "relative",
+    "vis": true
+   },
+   "app": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 800,
+    "display": "flex",
+    "position": "static",
+    "vis": true
+   },
+   "quest": {
+    "rect": {
+     "x": 198,
+     "y": 75,
+     "w": 884,
+     "h": 46,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "hidden": false,
+    "pointerEvents": "auto",
+    "zIndex": "4",
+    "position": "absolute"
+   },
+   "questOverlapCanvas": {
+    "x": 198,
+    "y": 75,
+    "w": 884,
+    "h": 46,
+    "area": 40664
+   },
+   "shopLevelCss": {
+    "position": "absolute",
+    "display": "block",
+    "minHeight": "13px",
+    "height": 13
+   },
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 122.25,
+     "lv": "",
+     "disabled": false,
+     "next": "+1 点击力",
+     "remain": ""
+    },
+    {
+     "id": "phone",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+1/秒 · ×2差5级",
+     "remain": "约 3 秒 可买"
+    },
+    {
+     "id": "water",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+2 点击力",
+     "remain": "再戳 63 下"
+    },
+    {
+     "id": "toilet",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+5/秒",
+     "remain": "约 2 分钟 可买"
+    },
+    {
+     "id": "chair",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+5 点击力",
+     "remain": "约 2 分钟 可买"
+    },
+    {
+     "id": "group",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+15/秒",
+     "remain": "约 13 分钟 可买"
+    },
+    {
+     "id": "meeting",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+50/秒",
+     "remain": "约 1.3 小时 可买"
+    },
+    {
+     "id": "deep",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+180/秒 · ×2差5级",
+     "remain": "约 8.0 小时 可买"
+    },
+    {
+     "id": "retire",
+     "h": 122.25,
+     "lv": "",
+     "disabled": true,
+     "next": "+700/秒",
+     "remain": "约 2.2 天 可买"
+    }
+   ],
+   "shopHVar": "161px",
+   "bodyClass": "onboarding",
+   "totalClicks": 31,
+   "onboarding": true
+  },
+  "after": {
+   "card": {
+    "x": 198,
+    "y": 635.5,
+    "w": 140,
+    "h": 135.5,
+    "lh": "normal",
+    "fs": "13.3333px",
+    "pos": "relative",
+    "disp": "flex"
+   },
+   "cardH": 135.5,
+   "children": [
+    {
+     "cls": "shop-top",
+     "text": "点了才赚咖啡续命",
+     "x": 209,
+     "y": 646.5,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13.3333px",
+     "pos": "static",
+     "disp": "flex"
+    },
+    {
+     "cls": "shop-next",
+     "text": "+1 点击力 · 第一杯，回魂",
+     "x": 209,
+     "y": 667.5,
+     "w": 118,
+     "h": 32.5,
+     "lh": "16.25px",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-value",
+     "text": "★ 点击最优",
+     "x": 209,
+     "y": 703,
+     "w": 118,
+     "h": 18,
+     "lh": "normal",
+     "fs": "13px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-cost",
+     "text": "18 摸鱼值",
+     "x": 209,
+     "y": 724,
+     "w": 118,
+     "h": 21,
+     "lh": "normal",
+     "fs": "15px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-remain",
+     "text": "",
+     "x": 209,
+     "y": 748,
+     "w": 118,
+     "h": 14,
+     "lh": "normal",
+     "fs": "12px",
+     "pos": "static",
+     "disp": "block"
+    },
+    {
+     "cls": "shop-level",
+     "text": "Lv.1",
+     "x": 311.53,
+     "y": 642.5,
+     "w": 17.47,
+     "h": 13,
+     "lh": "13px",
+     "fs": "10px",
+     "pos": "absolute",
+     "disp": "block"
+    }
+   ],
+   "level": {
+    "x": 311.53,
+    "y": 642.5,
+    "w": 17.47,
+    "h": 13,
+    "lh": "13px",
+    "fs": "10px",
+    "pos": "absolute",
+    "disp": "block",
+    "css": {
+     "position": "absolute",
+     "display": "block",
+     "minHeight": "13px"
+    }
+   },
+   "shopH": 174.5,
+   "canvasH": 551,
+   "hudH": 75,
+   "fabsY": 517,
+   "shopNext": {
+    "text": "+1 点击力 · 第一杯，回魂",
+    "h": 32.5,
+    "numLines": 2
+   }
+  },
+  "afterProbe": {
+   "vw": 1280,
+   "vh": 800,
+   "dpr": 2,
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "display": "flex",
+    "position": "relative",
+    "vis": true
+   },
+   "shop": {
+    "x": 190,
+    "y": 625.5,
+    "w": 900,
+    "h": 174.5,
+    "display": "block",
+    "position": "static",
+    "vis": true
+   },
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "display": "block",
+    "position": "absolute",
+    "vis": true
+   },
+   "fabs": {
+    "x": 984,
+    "y": 517,
+    "w": 96,
+    "h": 96,
+    "display": "grid",
+    "position": "fixed",
+    "vis": true
+   },
+   "stageWrap": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 550.5,
+    "display": "block",
+    "position": "relative",
+    "vis": true
+   },
+   "app": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 800,
+    "display": "flex",
+    "position": "static",
+    "vis": true
+   },
+   "quest": {
+    "rect": {
+     "x": 198,
+     "y": 75,
+     "w": 884,
+     "h": 46,
+     "display": "block",
+     "position": "absolute",
+     "vis": true
+    },
+    "hidden": false,
+    "pointerEvents": "auto",
+    "zIndex": "4",
+    "position": "absolute"
+   },
+   "questOverlapCanvas": {
+    "x": 198,
+    "y": 75,
+    "w": 884,
+    "h": 46,
+    "area": 40664
+   },
+   "shopLevelCss": {
+    "position": "absolute",
+    "display": "block",
+    "minHeight": "13px",
+    "height": 13
+   },
+   "cards": [
+    {
+     "id": "coffee",
+     "h": 135.5,
+     "lv": "Lv.1",
+     "disabled": false,
+     "next": "+1 点击力 · 第一杯，回魂",
+     "remain": ""
+    },
+    {
+     "id": "phone",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+1/秒 · ×2差5级",
+     "remain": "约 3 秒 可买"
+    },
+    {
+     "id": "water",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+2 点击力",
+     "remain": "再戳 39 下"
+    },
+    {
+     "id": "toilet",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5/秒",
+     "remain": "约 57 秒 可买"
+    },
+    {
+     "id": "chair",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+5 点击力",
+     "remain": "约 1 分钟 可买"
+    },
+    {
+     "id": "group",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+15/秒",
+     "remain": "约 6 分钟 可买"
+    },
+    {
+     "id": "meeting",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+50/秒",
+     "remain": "约 41 分钟 可买"
+    },
+    {
+     "id": "deep",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+180/秒 · ×2差5级",
+     "remain": "约 4.1 小时 可买"
+    },
+    {
+     "id": "retire",
+     "h": 135.5,
+     "lv": "",
+     "disabled": true,
+     "next": "+700/秒",
+     "remain": "约 1.1 天 可买"
+    }
+   ],
+   "shopHVar": "175px",
+   "bodyClass": "onboarding",
+   "totalClicks": 31,
+   "onboarding": true
+  },
+  "buy": {
+   "rect": {
+    "x": 198,
+    "y": 648.75,
+    "w": 140,
+    "h": 122.25,
+    "cx": 268,
+    "cy": 709.875
+   },
+   "ok": true
+  }
+ },
+ "errors": {
+  "cdp": [],
+  "page": []
+ },
+ "finishedAt": "2026-12-01T10:53:46.557Z",
+ "inputLog": [
+  {
+   "seq": 1,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#1",
+   "t": 1796122397988,
+   "dispatchMs": 55,
+   "downMs": 54,
+   "upMs": 1
+  },
+  {
+   "seq": 2,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#2",
+   "t": 1796122398113,
+   "dispatchMs": 13,
+   "downMs": 13,
+   "upMs": 0
+  },
+  {
+   "seq": 3,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#3",
+   "t": 1796122398231,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 4,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#4",
+   "t": 1796122398364,
+   "dispatchMs": 21,
+   "downMs": 21,
+   "upMs": 0
+  },
+  {
+   "seq": 5,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#5",
+   "t": 1796122398502,
+   "dispatchMs": 25,
+   "downMs": 25,
+   "upMs": 0
+  },
+  {
+   "seq": 6,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#6",
+   "t": 1796122398634,
+   "dispatchMs": 20,
+   "downMs": 19,
+   "upMs": 1
+  },
+  {
+   "seq": 7,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#7",
+   "t": 1796122398765,
+   "dispatchMs": 19,
+   "downMs": 18,
+   "upMs": 1
+  },
+  {
+   "seq": 8,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#8",
+   "t": 1796122398880,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 9,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#9",
+   "t": 1796122398998,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 10,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#10",
+   "t": 1796122399114,
+   "dispatchMs": 4,
+   "downMs": 3,
+   "upMs": 1
+  },
+  {
+   "seq": 11,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#11",
+   "t": 1796122399233,
+   "dispatchMs": 8,
+   "downMs": 8,
+   "upMs": 0
+  },
+  {
+   "seq": 12,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#12",
+   "t": 1796122399364,
+   "dispatchMs": 19,
+   "downMs": 18,
+   "upMs": 1
+  },
+  {
+   "seq": 13,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#13",
+   "t": 1796122399485,
+   "dispatchMs": 9,
+   "downMs": 9,
+   "upMs": 0
+  },
+  {
+   "seq": 14,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#14",
+   "t": 1796122399620,
+   "dispatchMs": 21,
+   "downMs": 20,
+   "upMs": 1
+  },
+  {
+   "seq": 15,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#15",
+   "t": 1796122399750,
+   "dispatchMs": 18,
+   "downMs": 17,
+   "upMs": 1
+  },
+  {
+   "seq": 16,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#16",
+   "t": 1796122399884,
+   "dispatchMs": 23,
+   "downMs": 22,
+   "upMs": 1
+  },
+  {
+   "seq": 17,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#17",
+   "t": 1796122400013,
+   "dispatchMs": 18,
+   "downMs": 17,
+   "upMs": 1
+  },
+  {
+   "seq": 18,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#18",
+   "t": 1796122400134,
+   "dispatchMs": 9,
+   "downMs": 4,
+   "upMs": 5
+  },
+  {
+   "seq": 19,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#19",
+   "t": 1796122400263,
+   "dispatchMs": 17,
+   "downMs": 16,
+   "upMs": 1
+  },
+  {
+   "seq": 20,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#20",
+   "t": 1796122400378,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 21,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#21",
+   "t": 1796122400496,
+   "dispatchMs": 8,
+   "downMs": 8,
+   "upMs": 0
+  },
+  {
+   "seq": 22,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#22",
+   "t": 1796122400613,
+   "dispatchMs": 5,
+   "downMs": 5,
+   "upMs": 0
+  },
+  {
+   "seq": 23,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#23",
+   "t": 1796122400733,
+   "dispatchMs": 7,
+   "downMs": 7,
+   "upMs": 0
+  },
+  {
+   "seq": 24,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#24",
+   "t": 1796122400863,
+   "dispatchMs": 18,
+   "downMs": 17,
+   "upMs": 1
+  },
+  {
+   "seq": 25,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#25",
+   "t": 1796122400985,
+   "dispatchMs": 10,
+   "downMs": 9,
+   "upMs": 1
+  },
+  {
+   "seq": 26,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#26",
+   "t": 1796122401116,
+   "dispatchMs": 19,
+   "downMs": 18,
+   "upMs": 1
+  },
+  {
+   "seq": 27,
+   "kind": "click",
+   "x": 214.5,
+   "y": 379,
+   "label": "戳#27",
+   "t": 1796122401251,
+   "dispatchMs": 23,
+   "downMs": 23,
+   "upMs": 0
+  },
+  {
+   "seq": 28,
+   "kind": "click",
+   "x": 253.5,
+   "y": 379,
+   "label": "戳#28",
+   "t": 1796122401384,
+   "dispatchMs": 20,
+   "downMs": 20,
+   "upMs": 0
+  },
+  {
+   "seq": 29,
+   "kind": "click",
+   "x": 136.5,
+   "y": 379,
+   "label": "戳#29",
+   "t": 1796122401513,
+   "dispatchMs": 15,
+   "downMs": 15,
+   "upMs": 0
+  },
+  {
+   "seq": 30,
+   "kind": "click",
+   "x": 175.5,
+   "y": 379,
+   "label": "戳#30",
+   "t": 1796122401632,
+   "dispatchMs": 6,
+   "downMs": 6,
+   "upMs": 0
+  },
+  {
+   "seq": 31,
+   "kind": "click",
+   "x": 78,
+   "y": 753.9,
+   "label": "真实首购(根因探针)",
+   "t": 1796122402469,
+   "dispatchMs": 18,
+   "downMs": 16,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+   "rect": {
+    "x": 8,
+    "y": 692.75,
+    "w": 140,
+    "h": 122.25,
+    "cx": 78,
+    "cy": 753.875
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 19,
+     "y": 747,
+     "w": 118,
+     "h": 18
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 32,
+   "kind": "click",
+   "x": 187.5,
+   "y": 507,
+   "label": "关掉今日摸鱼卡(375)",
+   "t": 1796122404762,
+   "dispatchMs": 9,
+   "downMs": 8,
+   "upMs": 1,
+   "selector": "#cards-skip",
+   "rect": {
+    "x": 33,
+    "y": 486,
+    "w": 309,
+    "h": 42,
+    "cx": 187.5,
+    "cy": 507
+   },
+   "hit": {
+    "tag": "CANVAS",
+    "id": "stage",
+    "cls": "",
+    "rect": {
+     "x": 0,
+     "y": 55.1875,
+     "w": 375,
+     "h": 466
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 33,
+   "kind": "click",
+   "x": 187.5,
+   "y": 78.2,
+   "label": "任务条覆盖带点击(375)",
+   "t": 1796122404977,
+   "dispatchMs": 8,
+   "downMs": 8,
+   "upMs": 0
+  },
+  {
+   "seq": 34,
+   "kind": "click",
+   "x": 187.5,
+   "y": 115.2,
+   "label": "任务条下方画布点击(375)",
+   "t": 1796122405145,
+   "dispatchMs": 4,
+   "downMs": 3,
+   "upMs": 1
+  },
+  {
+   "seq": 35,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#1",
+   "t": 1796122406110,
+   "dispatchMs": 14,
+   "downMs": 14,
+   "upMs": 0
+  },
+  {
+   "seq": 36,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#2",
+   "t": 1796122406227,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 37,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#3",
+   "t": 1796122406344,
+   "dispatchMs": 6,
+   "downMs": 6,
+   "upMs": 0
+  },
+  {
+   "seq": 38,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#4",
+   "t": 1796122406464,
+   "dispatchMs": 8,
+   "downMs": 8,
+   "upMs": 0
+  },
+  {
+   "seq": 39,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#5",
+   "t": 1796122406594,
+   "dispatchMs": 17,
+   "downMs": 17,
+   "upMs": 0
+  },
+  {
+   "seq": 40,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#6",
+   "t": 1796122406713,
+   "dispatchMs": 6,
+   "downMs": 5,
+   "upMs": 1
+  },
+  {
+   "seq": 41,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#7",
+   "t": 1796122406845,
+   "dispatchMs": 20,
+   "downMs": 19,
+   "upMs": 1
+  },
+  {
+   "seq": 42,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#8",
+   "t": 1796122406961,
+   "dispatchMs": 4,
+   "downMs": 3,
+   "upMs": 1
+  },
+  {
+   "seq": 43,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#9",
+   "t": 1796122407078,
+   "dispatchMs": 5,
+   "downMs": 5,
+   "upMs": 0
+  },
+  {
+   "seq": 44,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#10",
+   "t": 1796122407194,
+   "dispatchMs": 3,
+   "downMs": 3,
+   "upMs": 0
+  },
+  {
+   "seq": 45,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#11",
+   "t": 1796122407312,
+   "dispatchMs": 7,
+   "downMs": 6,
+   "upMs": 1
+  },
+  {
+   "seq": 46,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#12",
+   "t": 1796122407428,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 47,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#13",
+   "t": 1796122407544,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 48,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#14",
+   "t": 1796122407663,
+   "dispatchMs": 8,
+   "downMs": 8,
+   "upMs": 0
+  },
+  {
+   "seq": 49,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#15",
+   "t": 1796122407795,
+   "dispatchMs": 20,
+   "downMs": 19,
+   "upMs": 1
+  },
+  {
+   "seq": 50,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#16",
+   "t": 1796122407911,
+   "dispatchMs": 6,
+   "downMs": 5,
+   "upMs": 1
+  },
+  {
+   "seq": 51,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#17",
+   "t": 1796122408029,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 52,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#18",
+   "t": 1796122408144,
+   "dispatchMs": 3,
+   "downMs": 3,
+   "upMs": 0
+  },
+  {
+   "seq": 53,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#19",
+   "t": 1796122408262,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 54,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#20",
+   "t": 1796122408380,
+   "dispatchMs": 6,
+   "downMs": 4,
+   "upMs": 2
+  },
+  {
+   "seq": 55,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#21",
+   "t": 1796122408511,
+   "dispatchMs": 19,
+   "downMs": 18,
+   "upMs": 1
+  },
+  {
+   "seq": 56,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#22",
+   "t": 1796122408628,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 57,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#23",
+   "t": 1796122408744,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 58,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#24",
+   "t": 1796122408863,
+   "dispatchMs": 7,
+   "downMs": 7,
+   "upMs": 0
+  },
+  {
+   "seq": 59,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#25",
+   "t": 1796122408995,
+   "dispatchMs": 20,
+   "downMs": 19,
+   "upMs": 1
+  },
+  {
+   "seq": 60,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#26",
+   "t": 1796122409111,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 61,
+   "kind": "click",
+   "x": 206.3,
+   "y": 311.5,
+   "label": "戳#27",
+   "t": 1796122409229,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 62,
+   "kind": "click",
+   "x": 243.8,
+   "y": 311.5,
+   "label": "戳#28",
+   "t": 1796122409344,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 63,
+   "kind": "click",
+   "x": 131.3,
+   "y": 311.5,
+   "label": "戳#29",
+   "t": 1796122409460,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 64,
+   "kind": "click",
+   "x": 168.7,
+   "y": 311.5,
+   "label": "戳#30",
+   "t": 1796122409577,
+   "dispatchMs": 6,
+   "downMs": 6,
+   "upMs": 0
+  },
+  {
+   "seq": 65,
+   "kind": "click",
+   "x": 76,
+   "y": 584.8,
+   "label": "375 真实首购",
+   "t": 1796122410979,
+   "dispatchMs": 18,
+   "downMs": 16,
+   "upMs": 2,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+   "rect": {
+    "x": 6,
+    "y": 528.5,
+    "w": 140,
+    "h": 112.5,
+    "cx": 76,
+    "cy": 584.75
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 15,
+     "y": 573,
+     "w": 122,
+     "h": 18
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 66,
+   "kind": "click",
+   "x": 640,
+   "y": 573.5,
+   "label": "关掉今日摸鱼卡(1280)",
+   "t": 1796122413744,
+   "dispatchMs": 14,
+   "downMs": 13,
+   "upMs": 1,
+   "selector": "#cards-skip",
+   "rect": {
+    "x": 478,
+    "y": 552.5,
+    "w": 324,
+    "h": 42,
+    "cx": 640,
+    "cy": 573.5
+   },
+   "hit": {
+    "tag": "CANVAS",
+    "id": "stage",
+    "cls": "",
+    "rect": {
+     "x": 190,
+     "y": 75,
+     "w": 900,
+     "h": 564
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 67,
+   "kind": "click",
+   "x": 640,
+   "y": 98,
+   "label": "任务条覆盖带点击(1280)",
+   "t": 1796122413961,
+   "dispatchMs": 12,
+   "downMs": 12,
+   "upMs": 0
+  },
+  {
+   "seq": 68,
+   "kind": "click",
+   "x": 640,
+   "y": 135,
+   "label": "任务条下方画布点击(1280)",
+   "t": 1796122414130,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 69,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#1",
+   "t": 1796122414612,
+   "dispatchMs": 8,
+   "downMs": 7,
+   "upMs": 1
+  },
+  {
+   "seq": 70,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#2",
+   "t": 1796122414728,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 71,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#3",
+   "t": 1796122414845,
+   "dispatchMs": 6,
+   "downMs": 5,
+   "upMs": 1
+  },
+  {
+   "seq": 72,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#4",
+   "t": 1796122414962,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 73,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#5",
+   "t": 1796122415079,
+   "dispatchMs": 6,
+   "downMs": 5,
+   "upMs": 1
+  },
+  {
+   "seq": 74,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#6",
+   "t": 1796122415196,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 75,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#7",
+   "t": 1796122415312,
+   "dispatchMs": 4,
+   "downMs": 3,
+   "upMs": 1
+  },
+  {
+   "seq": 76,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#8",
+   "t": 1796122415428,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 77,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#9",
+   "t": 1796122415545,
+   "dispatchMs": 5,
+   "downMs": 5,
+   "upMs": 0
+  },
+  {
+   "seq": 78,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#10",
+   "t": 1796122415662,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 79,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#11",
+   "t": 1796122415779,
+   "dispatchMs": 6,
+   "downMs": 5,
+   "upMs": 1
+  },
+  {
+   "seq": 80,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#12",
+   "t": 1796122415895,
+   "dispatchMs": 6,
+   "downMs": 6,
+   "upMs": 0
+  },
+  {
+   "seq": 81,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#13",
+   "t": 1796122416011,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 82,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#14",
+   "t": 1796122416129,
+   "dispatchMs": 5,
+   "downMs": 5,
+   "upMs": 0
+  },
+  {
+   "seq": 83,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#15",
+   "t": 1796122416245,
+   "dispatchMs": 4,
+   "downMs": 3,
+   "upMs": 1
+  },
+  {
+   "seq": 84,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#16",
+   "t": 1796122416362,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 85,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#17",
+   "t": 1796122416478,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 86,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#18",
+   "t": 1796122416595,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 87,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#19",
+   "t": 1796122416712,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 88,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#20",
+   "t": 1796122416829,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 89,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#21",
+   "t": 1796122416945,
+   "dispatchMs": 5,
+   "downMs": 5,
+   "upMs": 0
+  },
+  {
+   "seq": 90,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#22",
+   "t": 1796122417062,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 91,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#23",
+   "t": 1796122417178,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 92,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#24",
+   "t": 1796122417296,
+   "dispatchMs": 7,
+   "downMs": 6,
+   "upMs": 1
+  },
+  {
+   "seq": 93,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#25",
+   "t": 1796122417412,
+   "dispatchMs": 5,
+   "downMs": 4,
+   "upMs": 1
+  },
+  {
+   "seq": 94,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#26",
+   "t": 1796122417530,
+   "dispatchMs": 6,
+   "downMs": 5,
+   "upMs": 1
+  },
+  {
+   "seq": 95,
+   "kind": "click",
+   "x": 685,
+   "y": 357,
+   "label": "戳#27",
+   "t": 1796122417662,
+   "dispatchMs": 20,
+   "downMs": 20,
+   "upMs": 0
+  },
+  {
+   "seq": 96,
+   "kind": "click",
+   "x": 775,
+   "y": 357,
+   "label": "戳#28",
+   "t": 1796122417778,
+   "dispatchMs": 4,
+   "downMs": 4,
+   "upMs": 0
+  },
+  {
+   "seq": 97,
+   "kind": "click",
+   "x": 505,
+   "y": 357,
+   "label": "戳#29",
+   "t": 1796122417895,
+   "dispatchMs": 6,
+   "downMs": 6,
+   "upMs": 0
+  },
+  {
+   "seq": 98,
+   "kind": "click",
+   "x": 595,
+   "y": 357,
+   "label": "戳#30",
+   "t": 1796122418013,
+   "dispatchMs": 6,
+   "downMs": 6,
+   "upMs": 0
+  },
+  {
+   "seq": 99,
+   "kind": "click",
+   "x": 268,
+   "y": 709.9,
+   "label": "1280 真实首购",
+   "t": 1796122419415,
+   "dispatchMs": 19,
+   "downMs": 18,
+   "upMs": 1,
+   "selector": "#shop-cards .shop-card[data-upgrade=\"coffee\"]",
+   "rect": {
+    "x": 198,
+    "y": 648.75,
+    "w": 140,
+    "h": 122.25,
+    "cx": 268,
+    "cy": 709.875
+   },
+   "hit": {
+    "tag": "SPAN",
+    "id": "",
+    "cls": "shop-value",
+    "rect": {
+     "x": 209,
+     "y": 703,
+     "w": 118,
+     "h": 18
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 100,
+   "kind": "click",
+   "x": 195,
+   "y": 595.5,
+   "label": "关掉今日摸鱼卡(pre-boss)",
+   "t": 1796122422211,
+   "dispatchMs": 10,
+   "downMs": 9,
+   "upMs": 1,
+   "selector": "#cards-skip",
+   "rect": {
+    "x": 33.59375,
+    "y": 574.5,
+    "w": 322.796875,
+    "h": 42,
+    "cx": 194.9921875,
+    "cy": 595.5
+   },
+   "hit": {
+    "tag": "CANVAS",
+    "id": "stage",
+    "cls": "",
+    "rect": {
+     "x": 0,
+     "y": 75,
+     "w": 390,
+     "h": 608
+    },
+    "disabled": false,
+    "pe": "auto"
+   },
+   "ok": true
+  },
+  {
+   "seq": 101,
+   "kind": "click",
+   "x": 195,
+   "y": 564,
+   "label": "真实点击正确选项(切到工作界面)",
+   "t": 1796122423480,
+   "dispatchMs": 15,
+   "downMs": 15,
+   "upMs": 0
+  },
+  {
+   "seq": 102,
+   "kind": "click",
+   "x": 195,
+   "y": 564,
+   "label": "真实点击正确选项(切到工作界面)",
+   "t": 1796122425230,
+   "dispatchMs": 13,
+   "downMs": 12,
+   "upMs": 1
+  }
+ ]
+}

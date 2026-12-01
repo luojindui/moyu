@@ -375,6 +375,25 @@ export class Scene {
     R(deskX + 0.42 * u, deskY - 0.26 * u, 0.40 * u, 0.26 * u, "#cfd6e6"); // 文件堆
     R(deskX + 0.47 * u, deskY - 0.38 * u, 0.30 * u, 0.16 * u, "#e8eefc"); // 最上面一张
 
+    // 护眼台灯（桌面上方，挂在桌板右侧）
+    if (this.decor.includes("lamp")) {
+      const lx = vw / 2 - 1.45 * u; // 固定在桌面左侧（窗抬高后不再压窗帘；放右侧会被显示器挡住）
+      const ly = groundY - 3.05 * u; // 杆底 ≈ 桌面（groundY-2u），略低避开窗帘
+      R(lx, ly, 0.18 * u, 1.2 * u, "#8a8f9c"); // 灯杆
+      R(lx - 0.25 * u, ly - 0.3 * u, 0.72 * u, 0.32 * u, "#ffd76e"); // 灯罩
+      ctx.globalAlpha = 0.12;
+      ctx.fillStyle = "#ffe9a8";
+      ctx.beginPath();
+      ctx.moveTo((lx - 0.2 * u) * s, (ly - 0.02 * u) * s);
+      ctx.lineTo((lx + 0.5 * u) * s, (ly - 0.02 * u) * s);
+      ctx.lineTo((lx + 0.85 * u) * s, (ly + 1.5 * u) * s);
+      ctx.lineTo((lx - 0.55 * u) * s, (ly + 1.5 * u) * s);
+      ctx.closePath();
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    }
+
+
     // ===== 前景层（在桌子之后绘制，形成"靠近镜头"的层次）=====
     // 桌面小物接触阴影（让马克杯/文件不"贴"在桌面上）
     ctx.globalAlpha = 0.2;
@@ -462,23 +481,6 @@ export class Scene {
     const shortView = groundY < 7 * 16;
     const deskY = (): number => groundY - 2 * u;
 
-    // 护眼台灯（桌面上方，挂在桌板右侧）
-    if (has("lamp")) {
-      const lx = vw / 2 - 1.45 * u; // 固定在桌面左侧（窗抬高后不再压窗帘；放右侧会被显示器挡住）
-      const ly = groundY - 3.05 * u; // 杆底 ≈ 桌面（groundY-2u），略低避开窗帘
-      R(lx, ly, 0.18 * u, 1.2 * u, "#8a8f9c"); // 灯杆
-      R(lx - 0.25 * u, ly - 0.3 * u, 0.72 * u, 0.32 * u, "#ffd76e"); // 灯罩
-      ctx.globalAlpha = 0.12;
-      ctx.fillStyle = "#ffe9a8";
-      ctx.beginPath();
-      ctx.moveTo((lx - 0.2 * u) * s, (ly - 0.02 * u) * s);
-      ctx.lineTo((lx + 0.5 * u) * s, (ly - 0.02 * u) * s);
-      ctx.lineTo((lx + 0.85 * u) * s, (ly + 1.5 * u) * s);
-      ctx.lineTo((lx - 0.55 * u) * s, (ly + 1.5 * u) * s);
-      ctx.closePath();
-      ctx.fill();
-      ctx.globalAlpha = 1;
-    }
 
     // 迷你冰箱（右墙脚，饮水机左侧）
     if (has("fridge")) {
