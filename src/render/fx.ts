@@ -18,7 +18,6 @@ interface Particle {
   color: string;
 }
 
-const MAX_TEXTS = 14;
 const MAX_PARTICLES = 64;
 const TEXT_LIFE = 0.65;
 
@@ -27,11 +26,30 @@ export class Fx {
   private particles: Particle[] = [];
 
   floatText(x: number, y: number, text: string): void {
-    // 轻微错位，避免高 cps 时相邻飘字完全重叠
-    const jitterX = (Math.random() - 0.5) * 26;
-    const jitterY = (Math.random() - 0.5) * 18;
-    this.texts.push({ x: x + jitterX, y: y + jitterY, vy: -34, alpha: 1, text, born: performance.now() });
-    if (this.texts.length > MAX_TEXTS) this.texts.shift();
+    const now = performance.now();
+    // 高频连点：把 300ms 内、位置相近的飘字合并成一条（否则会在人物脸上叠 6 条糊成一片）
+    const near = this.texts.find(
+      (t) => now - t.born < 300 && Math.abs(t.x - x) < 40 && Math.abs(t.y - y) < 40,
+    );
+    if (near) {
+      // 数字类合并为「×N」，其它文本保持最新
+      const m = text.match(/^([^\d+-]*)([+-]?[\d.]+.?)$/);
+      if (m) {
+        const prev = near.text.match(/×\s*(\d+)$/);
+        const count = prev ? Number(prev[1]) + 1 : 2;
+        near.text = `${m[1]}×${count}`;
+      } else {
+        near.text = text;
+      }
+      near.born = now;
+      near.alpha = 1;
+      return;
+    }
+    // 稍微上移 + 轻微错位：避免压住人物脸部
+    const jitterX = (Math.random() - 0.5) * 20;
+    const jitterY = -10 - Math.random() * 10;
+    this.texts.push({ x: x + jitterX, y: y + jitterY, vy: -34, alpha: 1, text, born: now });
+    if (this.texts.length > 6) this.texts.shift();
     for (let i = 0; i < 5; i++) {
       this.particles.push({
         x,

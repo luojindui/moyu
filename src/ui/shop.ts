@@ -149,6 +149,8 @@ export class Shop {
         btn.classList.remove("just-unlocked");
         void btn.offsetWidth; // 重启动画
         btn.classList.add("just-unlocked");
+        // 动画结束就移除类：否则"全部可买"后所有卡片会常驻绿边（评审 F2）
+        window.setTimeout(() => btn.classList.remove("just-unlocked"), 1600);
       }
       const remain = btn.querySelector(".shop-remain")!;
       if (state.moyu < price) {

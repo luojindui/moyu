@@ -610,6 +610,12 @@ async function boot(): Promise<void> {
     ab.setAttribute("aria-label", leftN > 0 ? `摸鱼站，今天还剩 ${leftN} 次` : "摸鱼站，今天已玩完");
   };
 
+  /** 商店高度写入 CSS 变量：右下入口与老板弹层据此定位，避免硬编码魔法数 */
+  const syncShopHeight = (): void => {
+    const shop = document.getElementById("shop");
+    if (shop) document.documentElement.style.setProperty("--shop-h", `${Math.round(shop.getBoundingClientRect().height)}px`);
+  };
+
   const frame = (now: number): void => {
     // 任何一帧内的异常都不允许停掉主循环（否则游戏"卡死"）
     try {
@@ -715,6 +721,7 @@ async function boot(): Promise<void> {
     if (now - lastHud >= 150) {
       lastHud = now;
       scene.hideHint = state.totalEarned > 500;
+      scene.showTapHint = state.totalClicks < 40; // 新手前 40 次点击给"点这里"引导
       // 每日首开 +1 天赋点（碎片党每次打开都有 1 个决策）
       {
         const today = new Date().toLocaleDateString("sv-SE");
@@ -931,6 +938,7 @@ async function boot(): Promise<void> {
         const ri = RANKS.findIndex((r) => r.name === rankFor(state.lifetimeEarned).current) + 1;
         if (ri > state.rankIndex) state = { ...state, rankIndex: ri };
       }
+      syncShopHeight();
       hud.refresh(state, combo);
       shop.refresh(state);
       journal.refresh(state);

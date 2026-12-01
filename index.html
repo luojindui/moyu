@@ -27,16 +27,18 @@
           <span id="hud-card" class="hidden"></span>
           <span id="hud-combo" class="hidden"></span>
           <span id="hud-streak" class="hidden"></span>
-          <button id="btn-arcade" aria-label="摸鱼站小游戏">🎮</button>
-          <button id="btn-team" aria-label="摸鱼小队">👥</button>
-          <button id="btn-mute" aria-label="音效开关">🔊</button>
-          <button id="btn-journal" aria-label="日报与图鉴">📔</button>
         </div>
         <div id="quest" class="hidden">
           <span id="quest-text"></span>
           <div class="quest-track"><i id="quest-bar"></i></div>
         </div>
       </header>
+      <div id="fabs" aria-label="功能入口">
+        <button id="btn-arcade" class="fab" aria-label="摸鱼站小游戏">🎮</button>
+        <button id="btn-team" class="fab" aria-label="摸鱼小队">👥</button>
+        <button id="btn-mute" class="fab" aria-label="音效开关">🔊</button>
+        <button id="btn-journal" class="fab" aria-label="日报与图鉴">📔</button>
+      </div>
       <main id="stage-wrap"><canvas id="stage" tabindex="0" role="button" aria-label="点击摸鱼" aria-describedby="decor-summary"></canvas>
         <div id="decor-summary" class="sr-only">工位尚未装修</div></main>
       <footer id="shop"><div id="shop-wrap"><div id="shop-cards"></div><span id="shop-hint">← 滑动查看更多 →</span></div></footer>

@@ -70,6 +70,24 @@ body {
   white-space: nowrap;
   overflow: hidden;
 }
+/* 连击/今日卡/连胜：浮层徽章（原来挤在副行里把段位压成省略号） */
+#hud-combo,
+#hud-card,
+#hud-streak {
+  position: absolute;
+  right: 10px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 18px;
+  background: #262b36;
+  border: 1px solid #43435c;
+}
+#hud-combo { top: 44px; color: #7ec8ff; }
+#hud-card { top: 66px; color: #ffd76e; max-width: 150px; }
+#hud-streak { top: 88px; color: #ffd76e; }
+#hud-combo.hidden, #hud-card.hidden, #hud-streak.hidden { display: none; }
+#hud { position: relative; }
 #hud-rank {
   overflow: hidden;
   text-overflow: ellipsis;
@@ -293,43 +311,12 @@ body {
 }
 
 /* ---------- 日报 / 图鉴 ---------- */
-#btn-journal {
-  position: fixed;
-  right: 10px;
-  bottom: 186px;
-  z-index: 5;
-  width: 44px;
-  height: 44px;
-  font-size: 20px;
-  line-height: 1;
-  padding: 2px 8px;
-  font-size: 15px;
-  background: #3a3a52;
-  color: #f4f1e8;
-  border: 2px solid #55557a;
-  border-radius: 4px;
-  font-family: inherit;
-}
 #btn-journal.has-reward {
   border-color: #ffd76e;
   animation: journalPulse 1.4s ease-in-out infinite;
 }
 #btn-journal::before {
   content: none;
-}
-#btn-journal.has-reward::after {
-  content: "★";
-  position: absolute;
-  top: -6px;
-  right: -6px;
-  width: 16px;
-  height: 16px;
-  border-radius: 3px;
-  background: #ff5a5a;
-  color: #fff;
-  font-size: 11px;
-  line-height: 16px;
-  text-align: center;
 }
 @keyframes journalPulse {
   0%, 100% { box-shadow: 0 0 0 rgba(255, 215, 110, 0); }
@@ -695,20 +682,6 @@ body {
 #hud-combo.hidden {
   display: none;
 }
-#btn-mute {
-  position: fixed;
-  right: 10px;
-  bottom: 238px;
-  z-index: 5;
-  width: 44px;
-  height: 44px;
-  font-size: 18px;
-  background: #3a3a52;
-  color: #f4f1e8;
-  border: 2px solid #55557a;
-  border-radius: 50%;
-  font-family: inherit;
-}
 
 /* ---------- 大屏/桌面 ---------- */
 #stage {
@@ -810,20 +783,6 @@ body {
 }
 
 /* ---------- 摸鱼小队面板 ---------- */
-#btn-team {
-  position: fixed;
-  right: 10px;
-  bottom: 290px;
-  z-index: 5;
-  width: 44px;
-  height: 44px;
-  font-size: 20px;
-  background: #3a3a52;
-  color: #f4f1e8;
-  border: 2px solid #55557a;
-  border-radius: 50%;
-  font-family: inherit;
-}
 #btn-team .badge {
   position: absolute;
   top: -4px;
@@ -1126,18 +1085,6 @@ body {
   transform: translate(-50%, 0);
 }
 /* 天赋点角标 */
-#btn-team .talent-badge {
-  position: absolute;
-  left: -30px;
-  top: 12px;
-  padding: 2px 5px;
-  font-size: 10px;
-  line-height: 1.2;
-  color: #10241a;
-  background: #ffd76e;
-  border-radius: 3px;
-  white-space: nowrap;
-}
 
 /* 面板内浮动提示（领奖反馈） */
 .team-flash {
@@ -1215,7 +1162,7 @@ body {
 #boss-choice {
   position: fixed;
   left: 0; right: 0;
-  bottom: 200px;
+  bottom: calc(var(--shop-h, 161px) + 16px);
   z-index: 18;
   display: flex;
   justify-content: center;
@@ -1302,18 +1249,6 @@ body.choice-open .shop-row {
 .row-tap[data-disabled="1"] .talent-desc {
   color: #c9d2ea;
 }
-#btn-team .energy-badge {
-  position: absolute;
-  left: -48px;
-  top: 40px;
-  padding: 2px 5px;
-  font-size: 10px;
-  line-height: 1.2;
-  color: #10241a;
-  background: #8be28b;
-  border-radius: 3px;
-  white-space: nowrap;
-}
 
 /* 无障碍：工位/精力控件尺寸、对比度、动效偏好 */
 .talent button {
@@ -1350,20 +1285,6 @@ body.choice-open .shop-row {
 }
 
 /* ---------- 摸鱼站（小游戏） ---------- */
-#btn-arcade {
-  position: fixed;
-  right: 10px;
-  bottom: 342px;
-  z-index: 5;
-  width: 44px;
-  height: 44px;
-  font-size: 20px;
-  background: #3a3a52;
-  color: #f4f1e8;
-  border: 2px solid #55557a;
-  border-radius: 50%;
-  font-family: inherit;
-}
 #arcade {
   position: fixed;
   inset: 0;
@@ -1519,21 +1440,6 @@ body.choice-open .shop-row {
 .judge-text.miss { color: #ff8a8a; }
 .beat.missed { background: #6b3f22; opacity: 0.5; }
 
-#btn-arcade .arcade-badge {
-  position: absolute;
-  top: -4px;
-  right: -4px;
-  min-width: 18px;
-  height: 18px;
-  padding: 0 4px;
-  border-radius: 9px;
-  background: #8be28b;
-  color: #10241a;
-  font-size: 11px;
-  line-height: 18px;
-  text-align: center;
-  font-weight: 700;
-}
 
 /* 省心组合：禁用态要明显区别于可用态（管理党反馈：两者视觉全等） */
 .mate-actions button.ghost:disabled {
@@ -1649,4 +1555,88 @@ body.onboarding #btn-arcade .arcade-badge {
 }
 @media (prefers-reduced-motion: reduce) {
   #hud-streak.prestige-hint { animation: none; }
+}
+
+/* ---------- 右下悬浮入口（统一 44px / 圆形 / 贴 #app 右缘） ---------- */
+#fabs {
+  position: fixed;
+  right: max(10px, calc((100vw - 900px) / 2 + 10px));
+  bottom: calc(var(--shop-h, 161px) + 12px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 6;
+}
+.fab {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  font-size: 20px;
+  line-height: 1;
+  font-family: inherit;
+  background: #3a3a52;
+  color: #f4f1e8;
+  border: 2px solid #55557a;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.fab:active { transform: scale(0.94); filter: brightness(1.1); }
+/* 角标统一收进按钮右上角 */
+.fab .energy-badge,
+.fab .talent-badge,
+.fab .arcade-badge,
+#btn-journal.has-reward::after {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  left: auto;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.fab .energy-badge { background: #8be28b; color: #10241a; }
+.fab .talent-badge { background: #ffd76e; color: #10241a; }
+.fab .arcade-badge { background: #7ec8ff; color: #10241a; }
+
+/* 日报/面板内部滚动：底部渐隐提示可继续滚 */
+#journal #journal-scroll {
+  mask-image: linear-gradient(to bottom, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 92%, transparent 100%);
+}
+
+/* ---------- 模态边框语义（评审 F4）：信息蓝 / 奖励金 / 危险红 / 娱乐绿 ---------- */
+:root {
+  --modal-info: #7ec8ff;
+  --modal-reward: #ffd76e;
+  --modal-danger: #ff6b6b;
+  --modal-fun: #8be28b;
+}
+#journal, #team { border-color: var(--modal-info) !important; }
+#cards { border-color: var(--modal-reward) !important; }
+#arcade { border-color: var(--modal-fun) !important; }
+#boss-choice .boss-box { border-color: var(--modal-danger) !important; }
+
+/* ---------- 短屏布局压缩（评审 C3/F2：375×667 与桌面横屏） ---------- */
+@media (max-height: 760px) {
+  #hud { padding: 4px 10px; }
+  .hud-moyu { font-size: 22px; }
+  .hud-sub { font-size: 12px; gap: 8px; }
+  #quest { margin-top: 3px; }
+  #shop { padding: 5px 6px; }
+  .shop-card { min-height: 112px; padding: 6px; }
+  .shop-name { font-size: 12px; }
+  .shop-next, .shop-remain { font-size: 10px; }
+}
+@media (max-height: 700px) {
+  .shop-card { min-height: 100px; }
+  .shop-desc { display: none; }
 }

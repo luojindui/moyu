@@ -25,6 +25,8 @@ export const SCENE_METRICS = {
   pcOffsetU: 0.85,
   /** 饮水机边长（原 1u，用户反馈太小；与冰箱 2.05u 等高，符合真实比例） */
   coolerSizeU: 1.8,
+  /** 人物底边压进桌沿多少 u（必须 > 桌板厚度，否则腿露在桌面上＝"站在桌子上"） */
+  workerSeatOverlapU: 0.22,
 } as const;
 
 export const SPRITE_MAP = {
@@ -36,7 +38,7 @@ export const SPRITE_MAP = {
 const TYPING_FPS = 7;
 const SCREEN_FPS = 2;
 const COOLER_FPS = 3;
-const DRINK_EVERY = 22; // 平均每 22 秒切到喝水动画
+const DRINK_EVERY = 14; // 平均每 14 秒切到喝水动画（原 22s，多数时间看不到）
 const DRINK_FOR = 2.5;
 
 export interface SceneSprites {
@@ -72,6 +74,8 @@ export class Scene {
   note = "";
   /** 已购工位家具 id（批次 3：看得见的成长） */
   decor: string[] = [];
+  /** 是否显示"点这里"的跳动提示（新手期/少点击时） */
+  showTapHint = true;
   /** 累计摸鱼值达标后隐藏新手引导字 */
   hideHint = false;
   /** 丢梗目标位置（虚拟坐标），由 main 设置 */
@@ -91,12 +95,16 @@ export class Scene {
   update(dt: number): void {
     this.t += dt;
     const { worker, computer, cooler } = this.sprites;
-    if (worker) this.workerCol = Math.floor(this.t * TYPING_FPS) % worker.cols;
+    if (worker) {
+      // 帧 0 与帧 2 内容相同，直接跳过 → 避免循环时"顿一下"
+      const seq = [0, 1, 3];
+      this.workerCol = seq[Math.floor(this.t * TYPING_FPS) % seq.length]!;
+    }
     if (computer) this.screenCol = Math.floor(this.t * SCREEN_FPS) % computer.cols;
     if (cooler) this.coolerCol = Math.floor(this.t * COOLER_FPS) % cooler.cols;
     if (this.drinkUntil < 0 && this.t >= this.nextDrink) {
       this.drinkUntil = this.t + DRINK_FOR;
-      this.nextDrink = this.t + DRINK_EVERY + Math.random() * 8;
+      this.nextDrink = this.t + DRINK_EVERY + Math.random() * 6;
     } else if (this.drinkUntil >= 0 && this.t >= this.drinkUntil) {
       this.drinkUntil = -1;
     }
@@ -152,10 +160,10 @@ export class Scene {
     }
 
     // 窗户（左）
-    const winX = 1.6 * u;
-    const winY = 1.4 * u;
-    const winW = 3.6 * u;
-    const winH = 2.4 * u;
+    const winX = 1.5 * u;
+    const winY = 1.5 * u;
+    const winW = 3.2 * u; // 原 3.6u：画面最大最亮物体，缩小降抢戏
+    const winH = 2.1 * u;
     R(winX - 0.35 * u, winY - 0.35 * u, winW + 0.7 * u, winH + 0.7 * u, "#262b42");
     R(winX, winY, winW, winH, "#5fa9d6");
     R(winX, winY, winW, winH * 0.42, "#8ec4e8");
@@ -169,7 +177,7 @@ export class Scene {
 
     // 挂钟（右上）
     const clockX = vw - 1.9 * u;
-    const clockY = 2 * u;
+    const clockY = (this.w / this.scale < 120 ? 1.2 : 2) * u;
     ctx.fillStyle = "#e8e2d0";
     ctx.beginPath();
     ctx.arc(clockX * s, clockY * s, 0.45 * u * s, 0, Math.PI * 2);
@@ -179,6 +187,14 @@ export class Scene {
     ctx.beginPath();
     ctx.arc(clockX * s, clockY * s, 0.45 * u * s, 0, Math.PI * 2);
     ctx.stroke();
+    // 秒针：60 秒一圈（原来钟是死的）
+    const secAng = ((performance.now() / 1000) % 60) / 60 * Math.PI * 2 - Math.PI / 2;
+    ctx.strokeStyle = "#c05a4a";
+    ctx.beginPath();
+    ctx.moveTo(clockX * s, clockY * s);
+    ctx.lineTo((clockX + Math.cos(secAng) * 0.34 * u) * s, (clockY + Math.sin(secAng) * 0.34 * u) * s);
+    ctx.stroke();
+    ctx.strokeStyle = "#262b42";
     ctx.beginPath();
     ctx.moveTo(clockX * s, clockY * s);
     ctx.lineTo(clockX * s + 0.2 * u * s, clockY * s - 0.14 * u * s);
@@ -198,9 +214,11 @@ export class Scene {
     // 矮屏（桌面/平板横屏）：墙饰整体上移，把墙面下半区让给家具，避免墙饰与家具互压
     const boardX = shortView ? vw - 5.7 * u : vw - 3.9 * u;
     const boardY = shortView ? 2.2 * u : Math.min(4.6 * u, groundY - 4.4 * u);
-    const bws = shortView ? 0.72 : 1; // 短屏墙饰等比缩小，避免压满整个墙面
-    R(boardX, boardY, 2.5 * u * bws, 1.6 * u * bws, "#5f4529");
-    R(boardX + 0.1 * u * bws, boardY + 0.1 * u * bws, 2.3 * u * bws, 1.4 * u * bws, "#b8a982");
+    const bws = 1; // 短屏不画公告板（评审：短屏墙饰只留 1-2 件）
+    if (!shortView) {
+    R(boardX - 0.06 * u, boardY - 0.06 * u, 2.32 * u * bws, 1.52 * u * bws, "#262b42"); // 描边
+    R(boardX, boardY, 2.2 * u * bws, 1.4 * u * bws, "#5f4529");
+    R(boardX + 0.1 * u * bws, boardY + 0.1 * u * bws, 2.0 * u * bws, 1.2 * u * bws, "#b8a982");
     R(boardX + 0.25 * u * bws, boardY + 0.28 * u * bws, 0.75 * u * bws, 0.18 * u * bws, "#c05a4a");
     R(boardX + 0.25 * u * bws, boardY + 0.6 * u * bws, 1.3 * u * bws, 0.11 * u * bws, "#8a7a58");
     R(boardX + 0.25 * u * bws, boardY + 0.8 * u * bws, 1 * u * bws, 0.11 * u * bws, "#8a7a58");
@@ -211,6 +229,7 @@ export class Scene {
       ctx.font = `${Math.max(9, 1.6 * s)}px system-ui`;
       ctx.textAlign = "left";
       ctx.fillText(this.note.slice(0, 8), (boardX + 1.6 * u * bws) * s, (boardY + 0.62 * u * bws) * s);
+    }
     }
 
     // 吊灯
@@ -234,6 +253,10 @@ export class Scene {
     if (this.decor.includes("plant")) {
     const plantX = 0.75 * u;
     const potTop = groundY - 0.6 * u; // 盆口
+    ctx.globalAlpha = 0.24;
+    R(plantX - 0.05 * u, groundY - 0.08 * u, 0.85 * u, 0.2 * u, "#262b42"); // 盆阴影
+    ctx.globalAlpha = 1;
+    R(plantX - 0.05 * u, potTop - 0.05 * u, 0.85 * u, 0.7 * u, "#262b42"); // 描边
     R(plantX, potTop, 0.75 * u, 0.6 * u, "#a4643f"); // 盆身
     R(plantX - 0.06 * u, potTop - 0.1 * u, 0.87 * u, 0.13 * u, "#8a4f2f"); // 盆沿
     R(plantX + 0.1 * u, potTop + 0.05 * u, 0.55 * u, 0.08 * u, "#4a3021"); // 土
@@ -283,7 +306,8 @@ export class Scene {
     // 人物底部落在桌沿下方一点（被桌板自然遮住），整体比原来大 75%
     // 人物略偏左，显示器偏右：形成"坐在桌前偏一侧"的自然构图，互不遮挡太多
     const wkrX = vw / 2 - WORKER_SIZE / 2 - 0.18 * u;
-    const wkrY = deskY - 0.05 * u - WORKER_SIZE;
+    // 坐在桌后：底边压进桌板下方 0.22u（> 桌板 0.26u 厚度的一半），腿被桌面自然遮住
+    const wkrY = deskY + SCENE_METRICS.workerSeatOverlapU * u - WORKER_SIZE;
     const activeWorker = this.sprites.workers?.[this.palette % (this.sprites.workers.length || 1)] ?? worker;
     if (activeWorker) {
       activeWorker.draw(ctx, this.workerCol, row, wkrX, wkrY, s, WORKER_SIZE);
@@ -292,6 +316,10 @@ export class Scene {
     }
 
     // 桌面 + 桌腿 + 横撑
+    ctx.globalAlpha = 0.22;
+    R(deskX + 0.1 * u, groundY + 0.05 * u, deskW - 0.2 * u, 0.35 * u, "#262b42"); // 桌子落地阴影
+    ctx.globalAlpha = 1;
+    R(deskX - 0.06 * u, deskY - 0.06 * u, deskW + 0.12 * u, 0.38 * u, "#262b42"); // 桌板描边
     R(deskX, deskY, deskW, 0.26 * u, "#8a6a4a"); // 桌面（原 0.5u 太厚）
     R(deskX, deskY, deskW, 0.08 * u, "#a5825c"); // 高光
     R(deskX, deskY + 0.26 * u, deskW, 0.06 * u, "#4a3021"); // 桌沿描边
@@ -326,15 +354,15 @@ export class Scene {
 
     // ================= 提示 / 事件横幅 =================
     ctx.textAlign = "center";
-    if (this.events && this.events.bossUntil > this.gameTime) {
-      // 老板巡逻：变体决定横幅文案与玩法
+    if (this.events && this.events.bossUntil > this.gameTime && this.events.bossVariant !== "choice") {
+      // 老板巡逻横幅：choice 变体有自己的弹层（按钮+倒计时），不再重复画横幅
       const remain = Math.ceil(this.events.bossUntil - this.gameTime);
       const { bossVariant, bossTaps } = this.events;
       const bw = vw * 0.72;
       const bx = (vw - bw) / 2;
       const by = 0.5 * u;
-      R(bx, by, bw, 1.5 * u, bossVariant === "hold" ? "#b3413c" : "#2f7a4f");
-      R(bx, by, bw, 0.12 * u, bossVariant === "hold" ? "#d4564f" : "#3f9563");
+      R(bx, by, bw, 1.5 * u, "#b3413c"); // 统一用危险红（原按变体绿/红混用，语义冲突）
+      R(bx, by, bw, 0.12 * u, "#d4564f");
       ctx.fillStyle = "#fff";
       ctx.font = `bold ${Math.max(16, 3.4 * s)}px system-ui`;
       ctx.fillText(bossBannerText(bossVariant, remain, bossTaps), (vw / 2) * s, (by + 0.98 * u) * s);
@@ -357,10 +385,30 @@ export class Scene {
       ctx.font = `bold ${Math.max(14, 2.8 * s)}px system-ui`;
       ctx.fillText(`戳它 +${MEME_REWARD_CLICKS}×点击力`, (vw / 2) * s, 2.3 * u * s);
     } else {
+      if (!this.hideHint && this.showTapHint !== false) {
+        // 点击引导：桌面上方上下浮动的「+1」提示，明确"点这里"
+        const bob = Math.sin(performance.now() / 380) * 0.18 * u;
+        const hx = (vw / 2) * s;
+        const hy = (deskY - 0.75 * u + bob) * s;
+        ctx.globalAlpha = 0.9;
+        ctx.fillStyle = "#ffd76e";
+        ctx.strokeStyle = "#262b42";
+        ctx.lineWidth = Math.max(2, s * 0.7);
+        const fs2 = Math.round(Math.max(14, 2.6 * s));
+        ctx.font = `bold ${fs2}px system-ui`;
+        ctx.textAlign = "center";
+        ctx.strokeText("▾", hx, Math.round(hy));
+        ctx.fillText("▾", hx, Math.round(hy));
+        ctx.globalAlpha = 1;
+      }
       if (!this.hideHint) {
-        ctx.fillStyle = "rgba(255,255,255,0.75)";
-        ctx.font = `bold ${Math.max(16, 3 * s)}px system-ui`;
-        ctx.fillText("戳屏幕摸鱼", (vw / 2) * s, (groundY + 2.8 * u) * s);
+        const fs = Math.round(Math.max(16, 3 * s));
+        ctx.font = `bold ${fs}px system-ui`;
+        ctx.lineWidth = Math.max(2, s * 0.8);
+        ctx.strokeStyle = "rgba(20,22,36,0.8)";
+        ctx.strokeText("戳屏幕摸鱼", Math.round((vw / 2) * s), Math.round((groundY + 2.8 * u) * s));
+        ctx.fillStyle = "rgba(255,255,255,0.9)";
+        ctx.fillText("戳屏幕摸鱼", Math.round((vw / 2) * s), Math.round((groundY + 2.8 * u) * s));
       }
     }
 
@@ -403,21 +451,22 @@ export class Scene {
 
     // 迷你冰箱（右墙脚，饮水机左侧）
     if (has("fridge")) {
-      const fx = 0.1 * u;
+      const fx = 0.22 * u;
       const fy = groundY - 2.05 * u;
       ctx.globalAlpha = 0.26;
-      R(fx + 0.05 * u, groundY - 0.1 * u, 0.86 * u, 0.26 * u, "#262b42"); // 接触阴影
+      R(fx + 0.04 * u, groundY - 0.1 * u, 1.02 * u, 0.26 * u, "#262b42"); // 接触阴影
       ctx.globalAlpha = 1;
-      R(fx, fy, 0.78 * u, 2.05 * u, "#d8e3ea");
-      R(fx, fy + 0.85 * u, 0.78 * u, 0.09 * u, "#9fb0bb");
-      R(fx + 0.62 * u, fy + 0.3 * u, 0.1 * u, 0.35 * u, "#8a9aa5"); // 上把手
-      R(fx + 0.62 * u, fy + 1.05 * u, 0.1 * u, 0.45 * u, "#8a9aa5"); // 下把手
+      R(fx - 0.05 * u, fy - 0.05 * u, 1.05 * u, 2.15 * u, "#262b42"); // 描边
+      R(fx, fy, 0.95 * u, 2.05 * u, "#d8e3ea");
+      R(fx, fy + 0.85 * u, 0.95 * u, 0.09 * u, "#9fb0bb");
+      R(fx + 0.78 * u, fy + 0.3 * u, 0.1 * u, 0.35 * u, "#8a9aa5"); // 上把手
+      R(fx + 0.78 * u, fy + 1.05 * u, 0.1 * u, 0.45 * u, "#8a9aa5"); // 下把手
     }
 
     // 按摩椅：做成"人物身后的椅背+头枕+扶手"，不占地面空间（避免与饮水机/桌腿抢位）
     if (has("chair")) {
       const cbX = vw / 2 - 1.0 * u;
-      const cbTop = groundY - 4.05 * u; // 顶部高过头顶
+      const cbTop = deskY() - 1.75 * u; // 略高于头顶（人物头顶在 deskY-1.38u 附近）
       const cbBottom = deskY(); // 底边藏在桌面下
       // 椅背主体
       R(cbX, cbTop, 2.0 * u, cbBottom - cbTop, "#4a3b52");
@@ -433,33 +482,37 @@ export class Scene {
     if (has("aquarium")) {
       // 高度自适应：矮屏时挂在右侧墙面下方（公告板已上移），避免与公告板/挂钟重叠
       const tws = shortView ? 0.75 : 1; // 短屏等比缩小
-      const ax = shortView ? vw - 5.4 * u : vw - 2.9 * u;
-      const ay = shortView ? Math.max(1.6 * u, groundY - 4.6 * u) : Math.max(0.6 * u, Math.min(groundY - 6.1 * u, groundY - 4.6 * u));
-      R(ax, ay, 1.5 * u * tws, 1.1 * u * tws, "#3f6f8a"); // 水
-      R(ax - 0.07 * u * tws, ay - 0.1 * u * tws, 1.64 * u * tws, 0.12 * u * tws, "#8a9aa5");
-      R(ax - 0.07 * u * tws, ay + 1.06 * u * tws, 1.64 * u * tws, 0.16 * u * tws, "#6b7880");
+      const ax = shortView ? vw - 2.9 * u : vw - 2.9 * u;
+      const ay = shortView ? 4.6 * u : Math.max(0.6 * u, Math.min(groundY - 6.1 * u, groundY - 4.6 * u));
+      R(ax - 0.08 * u * tws, ay - 0.14 * u * tws, 1.66 * u * tws, 1.34 * u * tws, "#262b42"); // 描边
+      R(ax, ay, 1.6 * u * tws, 1.2 * u * tws, "#3f6f8a"); // 水
+      R(ax - 0.06 * u * tws, ay - 0.1 * u * tws, 1.72 * u * tws, 0.12 * u * tws, "#8a9aa5");
+      R(ax - 0.06 * u * tws, ay + 1.16 * u * tws, 1.72 * u * tws, 0.16 * u * tws, "#6b7880");
       // 两条小鱼（带轻微游动）
       const swim = Math.sin(performance.now() / 1400) * 0.12 * u;
       R(ax + 0.3 * u * tws + swim, ay + 0.35 * u * tws, 0.28 * u * tws, 0.16 * u * tws, "#ffd76e");
       R(ax + 0.95 * u * tws - swim, ay + 0.7 * u * tws, 0.28 * u * tws, 0.16 * u * tws, "#ff9e9e");
     }
 
-    // 投影仪（吊在天花板）
-    if (has("projector")) {
+    // 投影仪（吊在天花板）：短屏不画，避免与挂钟/鱼缸/窗打架
+    if (has("projector") && !shortView) {
       const pws = shortView ? 0.8 : 1;
-      const px = shortView ? vw - 2.6 * u : vw / 2 + 1.4 * u;
-      const py = 0.2 * u;
-      R(px, py, 0.45 * u, 1.0 * u, "#55596b"); // 吊杆
-      R(px - 0.7 * u * pws, py + 0.9 * u, 1.7 * u * pws, 0.55 * u * pws, "#6f7488"); // 机身
-      R(px + 0.85 * u * pws, py + 1.02 * u, 0.3 * u * pws, 0.3 * u * pws, "#9fe0ff"); // 镜头
+      const px = shortView ? vw - 2.6 * u : vw / 2 + 2.6 * u; // 原居中偏右会压窗户，挪到窗右侧
+      const py = 0.25 * u;
+      R(px - 0.04 * u, py, 0.38 * u, 0.9 * u, "#262b42"); // 吊杆描边
+      R(px, py, 0.3 * u, 0.9 * u, "#55596b"); // 吊杆
+      R(px - 0.55 * u * pws, py + 0.8 * u, 1.2 * u * pws, 0.5 * u * pws, "#6f7488"); // 机身
+      R(px + 0.6 * u * pws, py + 0.92 * u, 0.26 * u * pws, 0.26 * u * pws, "#9fe0ff"); // 镜头
       // 投到地面的光斑
-      ctx.globalAlpha = 0.08;
+      // 光斑：轻微漂移（原来完全静止）
+      const drift = Math.sin(performance.now() / 2400) * 0.35 * u;
+      ctx.globalAlpha = 0.07 + Math.sin(performance.now() / 1700) * 0.02;
       ctx.fillStyle = "#cfe8ff";
       ctx.beginPath();
-      ctx.moveTo((px + 1.2 * u) * s, (1.5 * u) * s);
-      ctx.lineTo((px + 2.6 * u) * s, (1.5 * u) * s);
-      ctx.lineTo((px + 4.2 * u) * s, groundY * s);
-      ctx.lineTo((px - 0.4 * u) * s, groundY * s);
+      ctx.moveTo((px + 0.9 * u + drift) * s, (1.5 * u) * s);
+      ctx.lineTo((px + 2.3 * u + drift) * s, (1.5 * u) * s);
+      ctx.lineTo((px + 3.9 * u + drift) * s, groundY * s);
+      ctx.lineTo((px - 0.7 * u + drift) * s, groundY * s);
       ctx.closePath();
       ctx.fill();
       ctx.globalAlpha = 1;
@@ -467,20 +520,21 @@ export class Scene {
 
     // 工位猫窝（桌下地面）：窝 + 一只猫
     if (has("catbed")) {
-      const bx = vw / 2 - 0.6 * u;
-      const by = groundY - 0.75 * u;
+      const bx = vw / 2 - 0.15 * u; // 中偏右一点，避开桌下横撑
+      const by = groundY - 0.78 * u;
       ctx.globalAlpha = 0.24;
-      R(bx - 0.05 * u, groundY + 0.18 * u, 1.65 * u, 0.24 * u, "#262b42"); // 接触阴影
+      R(bx - 0.05 * u, groundY + 0.16 * u, 1.52 * u, 0.22 * u, "#262b42"); // 接触阴影
       ctx.globalAlpha = 1;
-      R(bx, by + 0.35 * u, 1.5 * u, 0.42 * u, "#a4643f"); // 窝底
-      R(bx + 0.05 * u, by, 1.4 * u, 0.45 * u, "#c47a4f"); // 窝沿
+      R(bx - 0.05 * u, by - 0.05 * u, 1.5 * u, 0.8 * u, "#262b42"); // 描边
+      R(bx, by + 0.35 * u, 1.4 * u, 0.4 * u, "#a4643f"); // 窝底
+      R(bx + 0.05 * u, by, 1.3 * u, 0.45 * u, "#c47a4f"); // 窝沿
       // 猫（趴着，尾巴动）
       const reduceMotion = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
       const wobble = reduceMotion ? 0 : Math.sin(performance.now() / 420) * 0.06;
-      R(bx + 0.35 * u, by + 0.06 * u, 0.8 * u, 0.32 * u, "#f0d8b8"); // 身体
-      R(bx + 0.95 * u, by - 0.02 * u, 0.35 * u, 0.3 * u, "#f0d8b8"); // 头
-      R(bx + 1.02 * u, by + 0.06 * u, 0.07 * u, 0.09 * u, "#3a3020"); // 眼
-      R(bx + 0.1 * u, by + 0.18 * u + wobble * u, 0.35 * u, 0.1 * u, "#f0d8b8"); // 尾巴
+      R(bx + 0.3 * u, by + 0.06 * u, 0.75 * u, 0.32 * u, "#f0d8b8"); // 身体
+      R(bx + 0.85 * u, by - 0.02 * u, 0.34 * u, 0.3 * u, "#f0d8b8"); // 头
+      R(bx + 0.92 * u, by + 0.06 * u, 0.07 * u, 0.09 * u, "#3a3020"); // 眼
+      R(bx + 0.06 * u, by + 0.18 * u + wobble * u, 0.34 * u, 0.1 * u, "#f0d8b8"); // 尾巴
     }
   }
 
