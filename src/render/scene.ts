@@ -193,7 +193,7 @@ export class Scene {
     R(winX + winW + 0.05 * u, winY - 0.5 * u, 0.7 * u, winH + 0.9 * u, "#9d4e4b"); // 右帘
 
     // 挂钟（右上）
-    const clockX = vw - 1.9 * u;
+    const clockX = vw - 1.82 * u;
     // 2.1u：与吊装投影仪机身（body bottom = 1.55u）留 0.1u 余量，避免相切（P3）
     const clockY = (this.w / this.scale < 120 ? 1.3 : 2.1) * u;
     ctx.fillStyle = "#e8e2d0";
@@ -464,8 +464,8 @@ export class Scene {
 
     // 护眼台灯（桌面上方，挂在桌板右侧）
     if (has("lamp")) {
-      const lx = vw / 2 + (shortView ? 1.15 * u : -1.45 * u); // 矮墙放桌右（避开窗）、正常放桌左
-      const ly = groundY - 3.15 * u; // 杆底 = 桌面（groundY-2u）
+      const lx = vw / 2 - 1.45 * u; // 固定在桌面左侧（窗抬高后不再压窗帘；放右侧会被显示器挡住）
+      const ly = groundY - 3.05 * u; // 杆底 ≈ 桌面（groundY-2u），略低避开窗帘
       R(lx, ly, 0.18 * u, 1.2 * u, "#8a8f9c"); // 灯杆
       R(lx - 0.25 * u, ly - 0.3 * u, 0.72 * u, 0.32 * u, "#ffd76e"); // 灯罩
       ctx.globalAlpha = 0.12;

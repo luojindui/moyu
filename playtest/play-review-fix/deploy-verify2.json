@@ -1,0 +1,478 @@
+{
+ "url": "https://luojindui.github.io/moyu/",
+ "startedAt": "2026-12-01T09:54:51.546Z",
+ "taps": 40,
+ "affordable": [
+  {
+   "id": "coffee",
+   "ok": true,
+   "cost": "15"
+  }
+ ],
+ "bought": {
+  "id": "coffee",
+  "hitOk": true
+ },
+ "onboarding": true,
+ "ui": {
+  "vp": {
+   "w": 390,
+   "h": 844,
+   "dpr": 2,
+   "scrollW": 390
+  },
+  "app": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "radius": "0px",
+   "fontSize": "16px",
+   "display": "flex",
+   "overflow": "visible",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 844,
+   "clientH": 844
+  },
+  "hud": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 131,
+   "radius": "0px",
+   "fontSize": "16px",
+   "display": "flex",
+   "overflow": "visible",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 129,
+   "clientH": 129
+  },
+  "shop": {
+   "x": 0,
+   "y": 669.5,
+   "w": 390,
+   "h": 174.5,
+   "radius": "0px",
+   "fontSize": "16px",
+   "display": "block",
+   "overflow": "visible",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 173,
+   "clientH": 173
+  },
+  "canvas": {
+   "x": 0,
+   "y": 131,
+   "w": 390,
+   "h": 539,
+   "radius": "0px",
+   "fontSize": "16px",
+   "display": "block",
+   "overflow": "clip",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 539,
+   "clientH": 539
+  },
+  "canvasScaleGuess": {
+   "byWidth": 3,
+   "byHeight": 4,
+   "scale": 3
+  },
+  "hudSub": {
+   "x": 12,
+   "y": 45,
+   "w": 366,
+   "h": 20,
+   "radius": "0px",
+   "fontSize": "14px",
+   "display": "flex",
+   "overflow": "hidden",
+   "scrollW": 366,
+   "clientW": 366,
+   "scrollH": 20,
+   "clientH": 20
+  },
+  "hudSubOverflow": false,
+  "hudRank": {
+   "x": 167.4,
+   "y": 45,
+   "w": 67.3,
+   "h": 20,
+   "radius": "0px",
+   "fontSize": "14px",
+   "display": "block",
+   "overflow": "hidden",
+   "scrollW": 67,
+   "clientW": 67,
+   "scrollH": 20,
+   "clientH": 20
+  },
+  "rankClipped": false,
+  "hudCombo": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "radius": "999px",
+   "fontSize": "12px",
+   "display": "none",
+   "overflow": "visible",
+   "scrollW": 0,
+   "clientW": 0,
+   "scrollH": 0,
+   "clientH": 0
+  },
+  "fabBox": {
+   "x": 284,
+   "y": 561,
+   "w": 96,
+   "h": 96,
+   "radius": "0px",
+   "fontSize": "16px",
+   "display": "grid",
+   "overflow": "visible",
+   "scrollW": 96,
+   "clientW": 96,
+   "scrollH": 96,
+   "clientH": 96
+  },
+  "fabs": [
+   {
+    "id": "btn-arcade",
+    "text": "🎮3",
+    "x": 284,
+    "y": 561,
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px",
+    "hit": {
+     "tag": "BUTTON",
+     "id": "btn-arcade",
+     "cls": "fab"
+    },
+    "badges": [
+     {
+      "cls": "arcade-badge",
+      "text": "3",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "inside": false
+     }
+    ]
+   },
+   {
+    "id": "btn-team",
+    "text": "👥精力10",
+    "x": 336,
+    "y": 561,
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px",
+    "hit": {
+     "tag": "BUTTON",
+     "id": "btn-team",
+     "cls": "fab"
+    },
+    "badges": [
+     {
+      "cls": "energy-badge",
+      "text": "精力100",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "inside": false
+     },
+     {
+      "cls": "talent-badge",
+      "text": "天赋",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "inside": false
+     }
+    ]
+   },
+   {
+    "id": "btn-mute",
+    "text": "🔊",
+    "x": 284,
+    "y": 613,
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px",
+    "hit": {
+     "tag": "BUTTON",
+     "id": "btn-mute",
+     "cls": "fab"
+    },
+    "badges": []
+   },
+   {
+    "id": "btn-journal",
+    "text": "📔",
+    "x": 336,
+    "y": 613,
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px",
+    "hit": {
+     "tag": "BUTTON",
+     "id": "btn-journal",
+     "cls": "fab"
+    },
+    "badges": []
+   }
+  ],
+  "shopCards": [
+   {
+    "id": "coffee",
+    "x": 8,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": true,
+    "disabled": false,
+    "level": "Lv.1",
+    "cost": "18"
+   },
+   {
+    "id": "phone",
+    "x": 156,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "50"
+   },
+   {
+    "id": "water",
+    "x": 304,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "100"
+   },
+   {
+    "id": "toilet",
+    "x": 452,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "600"
+   },
+   {
+    "id": "chair",
+    "x": 600,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "800"
+   },
+   {
+    "id": "group",
+    "x": 748,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "4000"
+   },
+   {
+    "id": "meeting",
+    "x": 896,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "2.50万"
+   },
+   {
+    "id": "deep",
+    "x": 1044,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "15.00万"
+   },
+   {
+    "id": "retire",
+    "x": 1192,
+    "y": 679.5,
+    "w": 140,
+    "h": 135.5,
+    "affordable": false,
+    "disabled": true,
+    "level": "",
+    "cost": "100.00万"
+   }
+  ],
+  "shopHint": {
+   "x": 8,
+   "y": 815,
+   "w": 374,
+   "h": 21,
+   "radius": "0px",
+   "fontSize": "12px",
+   "display": "block",
+   "overflow": "visible",
+   "scrollW": 374,
+   "clientW": 374,
+   "scrollH": 21,
+   "clientH": 21
+  },
+  "toasts": {
+   "y": 142,
+   "h": 60.6,
+   "show": false
+  },
+  "modalRects": {
+   "cards": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "team": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "journal": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "arcade": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "welcome": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "boss-choice": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   }
+  },
+  "cardHeightSet": [
+   136
+  ]
+ },
+ "badgeCheck": [
+  {
+   "id": "btn-arcade",
+   "rect": {
+    "x": 284,
+    "y": 561,
+    "w": 44,
+    "h": 44
+   },
+   "badges": [
+    {
+     "cls": "arcade-badge",
+     "text": "3",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+     },
+     "inside": false
+    }
+   ]
+  },
+  {
+   "id": "btn-team",
+   "rect": {
+    "x": 336,
+    "y": 561,
+    "w": 44,
+    "h": 44
+   },
+   "badges": [
+    {
+     "cls": "energy-badge",
+     "text": "精力100",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+     },
+     "inside": false
+    },
+    {
+     "cls": "talent-badge",
+     "text": "天赋",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+     },
+     "inside": false
+    }
+   ]
+  },
+  {
+   "id": "btn-mute",
+   "rect": {
+    "x": 284,
+    "y": 613,
+    "w": 44,
+    "h": 44
+   },
+   "badges": []
+  },
+  {
+   "id": "btn-journal",
+   "rect": {
+    "x": 336,
+    "y": 613,
+    "w": 44,
+    "h": 44
+   },
+   "badges": []
+  }
+ ],
+ "errors": []
+}

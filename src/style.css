@@ -44,6 +44,7 @@ body {
   padding: 8px 12px;
   display: flex;
   flex-direction: column;
+  position: relative; /* 任务条改为浮层，HUD 高度不再随任务条出现/消失变化 */
   gap: 4px;
   background: #232332;
   border-bottom: 2px solid #43435c;
@@ -1653,4 +1654,20 @@ body.onboarding #btn-arcade .arcade-badge {
 @media (max-height: 700px) {
   .shop-card { min-height: 100px; }
   .shop-desc { display: none; }
+}
+
+/* 新手任务条：浮层（不占 HUD 高度）——否则首购时 HUD −56px、画布 +43px，场景会跳一下 */
+#quest {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 100%;
+  margin-top: 2px;
+  z-index: 4;
+}
+/* 卡片 Lv 行固定占位：升级后商店高度不变，画布不抖 */
+.shop-level {
+  display: block;
+  min-height: 13px;
+  line-height: 13px;
 }
