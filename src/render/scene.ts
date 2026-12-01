@@ -25,8 +25,10 @@ export const SCENE_METRICS = {
   pcOffsetU: 0.85,
   /** 饮水机边长（原 1u，用户反馈太小；与冰箱 2.05u 等高，符合真实比例） */
   coolerSizeU: 1.8,
+  /** 桌板厚度（u） */
+  deskTopThicknessU: 0.26,
   /** 人物底边压进桌沿多少 u（必须 > 桌板厚度，否则腿露在桌面上＝"站在桌子上"） */
-  workerSeatOverlapU: 0.22,
+  workerSeatOverlapU: 0.34, // 必须 > 桌板厚度 0.26，留 0.08 余量（测试守着）
 } as const;
 
 export const SPRITE_MAP = {
@@ -210,7 +212,7 @@ export class Scene {
     }
 
     // 公告板（右墙中部，避开饮水机）
-    const shortView = groundY < 90;
+    const shortView = groundY < 7 * 16;
     // 矮屏（桌面/平板横屏）：墙饰整体上移，把墙面下半区让给家具，避免墙饰与家具互压
     const boardX = shortView ? vw - 5.7 * u : vw - 3.9 * u;
     const boardY = shortView ? 2.2 * u : Math.min(4.6 * u, groundY - 4.4 * u);
@@ -319,12 +321,12 @@ export class Scene {
     ctx.globalAlpha = 0.22;
     R(deskX + 0.1 * u, groundY + 0.05 * u, deskW - 0.2 * u, 0.35 * u, "#262b42"); // 桌子落地阴影
     ctx.globalAlpha = 1;
-    R(deskX - 0.06 * u, deskY - 0.06 * u, deskW + 0.12 * u, 0.38 * u, "#262b42"); // 桌板描边
-    R(deskX, deskY, deskW, 0.26 * u, "#8a6a4a"); // 桌面（原 0.5u 太厚）
+    R(deskX - 0.06 * u, deskY - 0.06 * u, deskW + 0.12 * u, (SCENE_METRICS.deskTopThicknessU + 0.12) * u, "#262b42"); // 桌板描边
+    R(deskX, deskY, deskW, SCENE_METRICS.deskTopThicknessU * u, "#8a6a4a"); // 桌面（原 0.5u 太厚）
     R(deskX, deskY, deskW, 0.08 * u, "#a5825c"); // 高光
-    R(deskX, deskY + 0.26 * u, deskW, 0.06 * u, "#4a3021"); // 桌沿描边
-    R(deskX + 0.2 * u, deskY + 0.32 * u, 0.24 * u, 2.18 * u, "#6d5238");
-    R(deskX + deskW - 0.44 * u, deskY + 0.32 * u, 0.24 * u, 2.18 * u, "#6d5238");
+    R(deskX, deskY + SCENE_METRICS.deskTopThicknessU * u, deskW, 0.06 * u, "#4a3021"); // 桌沿描边
+    R(deskX + 0.2 * u, deskY + SCENE_METRICS.deskTopThicknessU * u + 0.06 * u, 0.24 * u, 2.12 * u, "#6d5238");
+    R(deskX + deskW - 0.44 * u, deskY + SCENE_METRICS.deskTopThicknessU * u + 0.06 * u, 0.24 * u, 2.12 * u, "#6d5238");
     R(deskX + 0.2 * u, deskY + 2.1 * u, deskW - 0.4 * u, 0.16 * u, "#5d4630");
 
     // 显示器（桌上正对职员，放大到 1.25u 并坐在桌板上）
@@ -428,13 +430,13 @@ export class Scene {
     R: (x: number, y: number, w: number, h: number, color: string) => void,
   ): void {
     const has = (id: string): boolean => this.decor.includes(id);
-    const shortView = groundY < 90;
+    const shortView = groundY < 7 * 16;
     const deskY = (): number => groundY - 2 * u;
 
     // 护眼台灯（桌面上方，挂在桌板右侧）
     if (has("lamp")) {
-      const lx = vw / 2 + (shortView ? 1.7 * u : -1.5 * u);
-      const ly = groundY - 3.2 * u; // 杆底 = 桌面（groundY-2u）
+      const lx = vw / 2 - 1.45 * u; // 固定在桌面左侧（矮墙分支挪到右侧会悬空在桌外）
+      const ly = groundY - 3.15 * u; // 杆底 = 桌面（groundY-2u）
       R(lx, ly, 0.18 * u, 1.2 * u, "#8a8f9c"); // 灯杆
       R(lx - 0.25 * u, ly - 0.3 * u, 0.72 * u, 0.32 * u, "#ffd76e"); // 灯罩
       ctx.globalAlpha = 0.12;
@@ -482,8 +484,9 @@ export class Scene {
     if (has("aquarium")) {
       // 高度自适应：矮屏时挂在右侧墙面下方（公告板已上移），避免与公告板/挂钟重叠
       const tws = shortView ? 0.75 : 1; // 短屏等比缩小
-      const ax = shortView ? vw - 2.9 * u : vw - 2.9 * u;
-      const ay = shortView ? 4.6 * u : Math.max(0.6 * u, Math.min(groundY - 6.1 * u, groundY - 4.6 * u));
+      // 正常高度：挂在公告板右侧（避开挂钟）；矮墙：挪到左墙绿植上方，避免墙饰互压
+      const ax = shortView ? 0.3 * u : vw - 1.75 * u;
+      const ay = shortView ? Math.max(1 * u, groundY - 3.5 * u) : 2.9 * u;
       R(ax - 0.08 * u * tws, ay - 0.14 * u * tws, 1.66 * u * tws, 1.34 * u * tws, "#262b42"); // 描边
       R(ax, ay, 1.6 * u * tws, 1.2 * u * tws, "#3f6f8a"); // 水
       R(ax - 0.06 * u * tws, ay - 0.1 * u * tws, 1.72 * u * tws, 0.12 * u * tws, "#8a9aa5");
