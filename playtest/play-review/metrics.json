@@ -1,0 +1,2782 @@
+{
+ "spriteInteger": {
+  "390dsf1": {
+   "shot": "D01-pixel-390-dsf1.png",
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "sprites": {
+    "worker": {
+     "rect": {
+      "x": 148,
+      "y": 312,
+      "w": 80,
+      "h": 80
+     },
+     "wOver16": 5,
+     "integerScale": true,
+     "allowedRows": 60,
+     "allowedCols": 57,
+     "best": {
+      "file": "worker-1.png",
+      "row": 2,
+      "col": 3,
+      "k": 5,
+      "opaqueCompared": 2625,
+      "mismatch": 86,
+      "mismatchRatio": 0.03276
+     }
+    },
+    "computer": {
+     "rect": {
+      "x": 205,
+      "y": 315,
+      "w": 64,
+      "h": 64
+     },
+     "wOver16": 4,
+     "integerScale": true,
+     "allowedRows": 64,
+     "allowedCols": 64,
+     "best": {
+      "file": "computer.png",
+      "row": 0,
+      "col": 2,
+      "k": 4,
+      "opaqueCompared": 3072,
+      "mismatch": 329,
+      "mismatchRatio": 0.1071
+     }
+    },
+    "cooler": {
+     "rect": {
+      "x": 287,
+      "y": 382,
+      "w": 80,
+      "h": 80
+     },
+     "wOver16": 5,
+     "integerScale": true,
+     "allowedRows": 80,
+     "allowedCols": 80,
+     "best": {
+      "file": "watercooler.png",
+      "row": 0,
+      "col": 5,
+      "k": 5,
+      "opaqueCompared": 3200,
+      "mismatch": 0,
+      "mismatchRatio": 0.0
+     }
+    }
+   }
+  },
+  "1280dsf1": {
+   "shot": "D02-pixel-1280-dsf1.png",
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   },
+   "sprites": {
+    "worker": {
+     "rect": {
+      "x": 577,
+      "y": 219,
+      "w": 96,
+      "h": 96
+     },
+     "wOver16": 6,
+     "integerScale": true,
+     "allowedRows": 81,
+     "allowedCols": 76,
+     "best": {
+      "file": "worker-1.png",
+      "row": 2,
+      "col": 3,
+      "k": 6,
+      "opaqueCompared": 4734,
+      "mismatch": 232,
+      "mismatchRatio": 0.04901
+     }
+    },
+    "computer": {
+     "rect": {
+      "x": 653,
+      "y": 223,
+      "w": 80,
+      "h": 80
+     },
+     "wOver16": 5,
+     "integerScale": true,
+     "allowedRows": 80,
+     "allowedCols": 80,
+     "best": {
+      "file": "computer.png",
+      "row": 0,
+      "col": 4,
+      "k": 5,
+      "opaqueCompared": 4800,
+      "mismatch": 639,
+      "mismatchRatio": 0.13312
+     }
+    },
+    "cooler": {
+     "rect": {
+      "x": 952,
+      "y": 312,
+      "w": 112,
+      "h": 112
+     },
+     "wOver16": 7,
+     "integerScale": true,
+     "allowedRows": 112,
+     "allowedCols": 112,
+     "best": {
+      "file": "watercooler.png",
+      "row": 0,
+      "col": 2,
+      "k": 7,
+      "opaqueCompared": 6272,
+      "mismatch": 0,
+      "mismatchRatio": 0.0
+     }
+    }
+   }
+  }
+ },
+ "aa": {
+  "390dsf1": {
+   "deskRightEdge": {
+    "point": [
+     277,
+     378
+    ],
+    "dir": [
+     1,
+     0
+    ],
+    "colors": [
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ]
+    ],
+    "sequence": [
+     "surface",
+     "surface",
+     "surface",
+     "surface",
+     "surface",
+     "outline",
+     "outline",
+     "other:(87, 90, 109)",
+     "other:(87, 90, 109)",
+     "other:(87, 90, 109)",
+     "other:(87, 90, 109)"
+    ],
+    "intermediateCount": 4,
+    "verdict": "有 4 个非调色板中间色"
+   },
+   "deskTopEdge": {
+    "point": [
+     269,
+     372
+    ],
+    "dir": [
+     0,
+     1
+    ],
+    "colors": [
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ]
+    ],
+    "sequence": [
+     "other:(87, 90, 109)",
+     "other:(87, 90, 109)",
+     "other:(87, 90, 109)",
+     "outline",
+     "outline",
+     "desk",
+     "desk",
+     "desk",
+     "desk",
+     "desk",
+     "desk"
+    ],
+    "intermediateCount": 3,
+    "verdict": "有 3 个非调色板中间色"
+   },
+   "fridgeLeftEdge": {
+    "point": [
+     11,
+     409
+    ],
+    "dir": [
+     1,
+     0
+    ],
+    "colors": [
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ]
+    ],
+    "sequence": [
+     "other:(63, 70, 101)",
+     "outline",
+     "outline",
+     "outline",
+     "body",
+     "body",
+     "body",
+     "body",
+     "body"
+    ],
+    "intermediateCount": 1,
+    "verdict": "有 1 个非调色板中间色"
+   },
+   "wallFloorBoundary": {
+    "groundYPage": 468,
+    "cleanTrimColumns": 2,
+    "scanned": 191,
+    "cleanRatio": 0.01,
+    "columnsWithNonFloorBelow": [
+     {
+      "x": 4,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     },
+     {
+      "x": 6,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     }
+    ],
+    "verdict": "分界行有混色"
+   },
+   "firstFloorRow": {
+    "samples": 191,
+    "exactFloorPaletteRatio": 0.0
+   }
+  },
+  "1280dsf1": {
+   "deskRightEdge": {
+    "point": [
+     749,
+     308
+    ],
+    "dir": [
+     1,
+     0
+    ],
+    "colors": [
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      138,
+      106,
+      74
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      87,
+      90,
+      109
+     ]
+    ],
+    "sequence": [
+     "surface",
+     "surface",
+     "surface",
+     "surface",
+     "surface",
+     "outline",
+     "outline",
+     "outline",
+     "outline",
+     "other:(87, 90, 109)",
+     "other:(87, 90, 109)"
+    ],
+    "intermediateCount": 2,
+    "verdict": "有 2 个非调色板中间色"
+   },
+   "deskTopEdge": {
+    "point": [
+     741,
+     300
+    ],
+    "dir": [
+     0,
+     1
+    ],
+    "colors": [
+     [
+      87,
+      90,
+      109
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      165,
+      130,
+      92
+     ],
+     [
+      138,
+      106,
+      74
+     ]
+    ],
+    "sequence": [
+     "other:(87, 90, 109)",
+     "outline",
+     "outline",
+     "outline",
+     "outline",
+     "desk",
+     "desk",
+     "desk",
+     "desk",
+     "desk",
+     "desk"
+    ],
+    "intermediateCount": 1,
+    "verdict": "有 1 个非调色板中间色"
+   },
+   "fridgeLeftEdge": {
+    "point": [
+     204,
+     349
+    ],
+    "dir": [
+     1,
+     0
+    ],
+    "colors": [
+     [
+      63,
+      70,
+      101
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      38,
+      43,
+      66
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ],
+     [
+      216,
+      227,
+      234
+     ]
+    ],
+    "sequence": [
+     "other:(63, 70, 101)",
+     "outline",
+     "outline",
+     "outline",
+     "body",
+     "body",
+     "body",
+     "body",
+     "body"
+    ],
+    "intermediateCount": 1,
+    "verdict": "有 1 个非调色板中间色"
+   },
+   "wallFloorBoundary": {
+    "groundYPage": 428,
+    "cleanTrimColumns": 176,
+    "scanned": 446,
+    "cleanRatio": 0.395,
+    "columnsWithNonFloorBelow": [
+     {
+      "x": 194,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     },
+     {
+      "x": 196,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     },
+     {
+      "x": 198,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     },
+     {
+      "x": 200,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     },
+     {
+      "x": 318,
+      "below": [
+       76,
+       63,
+       55
+      ]
+     }
+    ],
+    "verdict": "分界行有混色"
+   },
+   "firstFloorRow": {
+    "samples": 446,
+    "exactFloorPaletteRatio": 0.379
+   }
+  }
+ },
+ "coolerGround": {
+  "390dsf1": {
+   "coolerRect": {
+    "x": 287,
+    "y": 382,
+    "w": 80,
+    "h": 80
+   },
+   "spriteBottomPage": 462,
+   "groundPage": 468,
+   "gapPx": 6,
+   "gapU": 0.125,
+   "rowsBelowSprite": [
+    [
+     57,
+     64,
+     90
+    ],
+    [
+     52,
+     58,
+     83
+    ],
+    [
+     52,
+     58,
+     83
+    ],
+    [
+     52,
+     58,
+     83
+    ],
+    [
+     52,
+     58,
+     83
+    ],
+    [
+     52,
+     58,
+     83
+    ],
+    [
+     68,
+     61,
+     62
+    ],
+    [
+     65,
+     57,
+     57
+    ],
+    [
+     65,
+     57,
+     57
+    ],
+    [
+     65,
+     57,
+     57
+    ]
+   ]
+  }
+ },
+ "fabOverlap": {
+  "v390_newbie": {
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "x": 336,
+     "y": 471,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-team",
+     "x": 336,
+     "y": 523,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-mute",
+     "x": 336,
+     "y": 575,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-journal",
+     "x": 336,
+     "y": 627,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    }
+   ],
+   "overlapsWithScene": [
+    {
+     "fab": "btn-arcade",
+     "prop": "cooler",
+     "overlapW": 31,
+     "overlapH": 7
+    }
+   ],
+   "fabBottomGapToShop": 11.8,
+   "fabRightVsAppRight": 10
+  },
+  "v375": {
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "x": 321,
+     "y": 297,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-team",
+     "x": 321,
+     "y": 349,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-mute",
+     "x": 321,
+     "y": 401,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-journal",
+     "x": 321,
+     "y": 453,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    }
+   ],
+   "overlapsWithScene": [
+    {
+     "fab": "btn-arcade",
+     "prop": "cooler",
+     "overlapW": 31,
+     "overlapH": 42.2
+    }
+   ],
+   "fabBottomGapToShop": 12,
+   "fabRightVsAppRight": 10
+  },
+  "v1280": {
+   "fabs": [
+    {
+     "id": "btn-arcade",
+     "x": 1036,
+     "y": 413,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-team",
+     "x": 1036,
+     "y": 465,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-mute",
+     "x": 1036,
+     "y": 517,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    },
+    {
+     "id": "btn-journal",
+     "x": 1036,
+     "y": 569,
+     "w": 44,
+     "h": 44,
+     "radius": "50%"
+    }
+   ],
+   "overlapsWithScene": [
+    {
+     "fab": "btn-arcade",
+     "prop": "cooler",
+     "overlapW": 28,
+     "overlapH": 11
+    }
+   ],
+   "fabBottomGapToShop": 12.5,
+   "fabRightVsAppRight": 10
+  }
+ },
+ "geometry": {
+  "v390_newbie": {
+   "scale": 3,
+   "u": 48,
+   "groundY": 353,
+   "worker": {
+    "x": 148,
+    "y": 328,
+    "w": 80,
+    "h": 80
+   },
+   "desk": {
+    "x": 113,
+    "y": 388,
+    "w": 164,
+    "h": 13
+   },
+   "pc": {
+    "x": 205,
+    "y": 331,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "x": 287,
+    "y": 398,
+    "w": 80,
+    "h": 80
+   },
+   "fridge": null,
+   "catbed": null,
+   "plantPot": null,
+   "aquarium": null,
+   "board": {
+    "x": 208,
+    "y": 278,
+    "w": 96,
+    "h": 57
+   },
+   "clock": {
+    "x": 277.19999999999993,
+    "y": 205.4,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "projector": null,
+   "windowGlass": {
+    "x": 72,
+    "y": 203,
+    "w": 154,
+    "h": 101
+   },
+   "lamp": null,
+   "rug": null,
+   "workerBottomBelowDeskBoard": 7,
+   "workerBottomBelowDeskBoardU": 0.146,
+   "workerSeatOverlapVu": 0.417,
+   "monitorOverlapWorker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.479,
+    "hU": 1.333
+   },
+   "coolerBottomAboveGround": 6,
+   "coolerBottomAboveGroundU": 0.125,
+   "fridgeBottomVsGroundU": null,
+   "catbedBottomVsGroundU": null,
+   "plantBottomVsGroundU": null,
+   "aquariumOnWall": null,
+   "boardOnWall": 3.1,
+   "clockOnWall": 4.9,
+   "overlaps": {
+    "clockAquarium": null,
+    "boardAquarium": null,
+    "boardClock": {
+     "w": 26.8,
+     "h": -29.4,
+     "area": 0,
+     "positive": false
+    },
+    "aquariumWindow": null,
+    "projectorWindow": null,
+    "coolerFridge": null,
+    "chairWorker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "lampDesk": null,
+    "catbedDeskLegs": null,
+    "plantFridge": null,
+    "catbedCooler": null
+   },
+   "drawOrder": {
+    "worker": 71,
+    "desk": 74,
+    "pc": 80,
+    "cooler": 70,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "contactShadowCount": 1,
+   "contactShadowSample": [
+    {
+     "x": 294,
+     "y": 348,
+     "w": 65,
+     "h": 13,
+     "a": 0.28
+    }
+   ]
+  },
+  "v375": {
+   "scale": 3,
+   "u": 48,
+   "groundY": 291,
+   "worker": {
+    "x": 140,
+    "y": 189.2,
+    "w": 80,
+    "h": 80
+   },
+   "desk": {
+    "x": 106,
+    "y": 250.2,
+    "w": 163,
+    "h": 12
+   },
+   "pc": {
+    "x": 197,
+    "y": 192.2,
+    "w": 64,
+    "h": 64
+   },
+   "cooler": {
+    "x": 272,
+    "y": 259.2,
+    "w": 80,
+    "h": 80
+   },
+   "fridge": {
+    "x": 11,
+    "y": 247.2,
+    "w": 45,
+    "h": 99
+   },
+   "catbed": {
+    "x": 183,
+    "y": 308.2,
+    "w": 62,
+    "h": 22
+   },
+   "plantPot": {
+    "x": 36,
+    "y": 317.2,
+    "w": 36,
+    "h": 29
+   },
+   "aquarium": {
+    "x": 14,
+    "y": 178.2,
+    "w": 58,
+    "h": 43
+   },
+   "board": null,
+   "clock": {
+    "x": 262.19999999999993,
+    "y": 129.60000000000002,
+    "w": 43.2,
+    "h": 43.2
+   },
+   "projector": null,
+   "windowGlass": {
+    "x": 72,
+    "y": 127.2,
+    "w": 154,
+    "h": 101
+   },
+   "lamp": {
+    "x": 106,
+    "y": 180.2,
+    "w": 34,
+    "h": 15
+   },
+   "rug": {
+    "x": 94,
+    "y": 379.2,
+    "w": 187,
+    "h": 63
+   },
+   "workerBottomBelowDeskBoard": 7,
+   "workerBottomBelowDeskBoardU": 0.146,
+   "workerSeatOverlapVu": 0.396,
+   "monitorOverlapWorker": {
+    "w": 23,
+    "h": 64,
+    "area": 1472,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.479,
+    "hU": 1.333
+   },
+   "coolerBottomAboveGround": 7,
+   "coolerBottomAboveGroundU": 0.146,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.333,
+   "plantBottomVsGroundU": 0,
+   "aquariumOnWall": 2.6,
+   "boardOnWall": null,
+   "clockOnWall": 3.61,
+   "overlaps": {
+    "clockAquarium": {
+     "w": -190.2,
+     "h": -5.4,
+     "area": 0,
+     "positive": false
+    },
+    "boardAquarium": null,
+    "boardClock": null,
+    "aquariumWindow": {
+     "w": 0,
+     "h": 43,
+     "area": 0,
+     "positive": false
+    },
+    "projectorWindow": null,
+    "coolerFridge": {
+     "w": -216,
+     "h": 80,
+     "area": 0,
+     "positive": false
+    },
+    "chairWorker": {
+     "w": 23,
+     "h": 64,
+     "area": 1472,
+     "positive": true
+    },
+    "lampDesk": {
+     "w": 34,
+     "h": -55,
+     "area": 0,
+     "positive": false
+    },
+    "catbedDeskLegs": null,
+    "plantFridge": {
+     "w": 20,
+     "h": 29,
+     "area": 580,
+     "positive": true
+    },
+    "catbedCooler": {
+     "w": -27,
+     "h": 22,
+     "area": 0,
+     "positive": false
+    }
+   },
+   "drawOrder": {
+    "worker": 95,
+    "desk": 98,
+    "pc": 104,
+    "cooler": 94,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "contactShadowCount": 3,
+   "contactShadowSample": [
+    {
+     "x": 12,
+     "y": 286,
+     "w": 49,
+     "h": 12,
+     "a": 0.26
+    },
+    {
+     "x": 34,
+     "y": 287,
+     "w": 40,
+     "h": 9,
+     "a": 0.24
+    },
+    {
+     "x": 279,
+     "y": 285,
+     "w": 65,
+     "h": 13,
+     "a": 0.28
+    }
+   ]
+  },
+  "v1280": {
+   "scale": 4,
+   "u": 64,
+   "groundY": 353,
+   "worker": {
+    "x": 577,
+    "y": 219,
+    "w": 96,
+    "h": 96
+   },
+   "desk": {
+    "x": 531,
+    "y": 300,
+    "w": 218,
+    "h": 16
+   },
+   "pc": {
+    "x": 653,
+    "y": 223,
+    "w": 80,
+    "h": 80
+   },
+   "cooler": {
+    "x": 952,
+    "y": 312,
+    "w": 112,
+    "h": 112
+   },
+   "fridge": {
+    "x": 204,
+    "y": 296,
+    "w": 61,
+    "h": 132
+   },
+   "catbed": {
+    "x": 634,
+    "y": 378,
+    "w": 83,
+    "h": 29
+   },
+   "plantPot": {
+    "x": 238,
+    "y": 389,
+    "w": 48,
+    "h": 39
+   },
+   "aquarium": {
+    "x": 209,
+    "y": 204,
+    "w": 77,
+    "h": 57
+   },
+   "board": null,
+   "clock": {
+    "x": 939.6,
+    "y": 174.2,
+    "w": 57.6,
+    "h": 57.6
+   },
+   "projector": null,
+   "windowGlass": {
+    "x": 286,
+    "y": 171,
+    "w": 205,
+    "h": 134
+   },
+   "lamp": {
+    "x": 531,
+    "y": 207,
+    "w": 46,
+    "h": 20
+   },
+   "rug": {
+    "x": 515,
+    "y": 472,
+    "w": 250,
+    "h": 84
+   },
+   "workerBottomBelowDeskBoard": -1,
+   "workerBottomBelowDeskBoardU": -0.016,
+   "workerSeatOverlapVu": 0.234,
+   "monitorOverlapWorker": {
+    "w": 20,
+    "h": 80,
+    "area": 1600,
+    "positive": true
+   },
+   "monitorOverlapWorkerU": {
+    "wU": 0.313,
+    "hU": 1.25
+   },
+   "coolerBottomAboveGround": 4,
+   "coolerBottomAboveGroundU": 0.063,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.328,
+   "plantBottomVsGroundU": 0,
+   "aquariumOnWall": 2.61,
+   "boardOnWall": null,
+   "clockOnWall": 3.07,
+   "overlaps": {
+    "clockAquarium": {
+     "w": -653.6,
+     "h": 27.8,
+     "area": 0,
+     "positive": false
+    },
+    "boardAquarium": null,
+    "boardClock": null,
+    "aquariumWindow": {
+     "w": 0,
+     "h": 57,
+     "area": 0,
+     "positive": false
+    },
+    "projectorWindow": null,
+    "coolerFridge": {
+     "w": -687,
+     "h": 112,
+     "area": 0,
+     "positive": false
+    },
+    "chairWorker": {
+     "w": 20,
+     "h": 80,
+     "area": 1600,
+     "positive": true
+    },
+    "lampDesk": {
+     "w": 46,
+     "h": -73,
+     "area": 0,
+     "positive": false
+    },
+    "catbedDeskLegs": null,
+    "plantFridge": {
+     "w": 27,
+     "h": 39,
+     "area": 1053,
+     "positive": true
+    },
+    "catbedCooler": {
+     "w": -235,
+     "h": 29,
+     "area": 0,
+     "positive": false
+    }
+   },
+   "drawOrder": {
+    "worker": 115,
+    "desk": 118,
+    "pc": 124,
+    "cooler": 114,
+    "workerBeforeDesk": true,
+    "pcAfterWorker": true
+   },
+   "contactShadowCount": 3,
+   "contactShadowSample": [
+    {
+     "x": 17,
+     "y": 346,
+     "w": 65,
+     "h": 17,
+     "a": 0.26
+    },
+    {
+     "x": 45,
+     "y": 348,
+     "w": 54,
+     "h": 12,
+     "a": 0.24
+    },
+    {
+     "x": 772,
+     "y": 345,
+     "w": 86,
+     "h": 18,
+     "a": 0.28
+    }
+   ]
+  }
+ },
+ "fromEvidence": {
+  "latency": {
+   "taps390": {
+    "downs": 30,
+    "hudMutations": 19,
+    "median": 49.69999980926514,
+    "p90": 199.19999980926514,
+    "max": 231.39999961853027,
+    "samples": [
+     32.9,
+     98,
+     49.8,
+     32.5,
+     15.8,
+     82.6,
+     81.5,
+     231.4,
+     82.3,
+     49.7,
+     32.5,
+     15.4,
+     82.6,
+     65.6,
+     49.5,
+     32.4,
+     32.5,
+     32.5,
+     199.2
+    ]
+   }
+  },
+  "play": {
+   "hudDuringCombo": {
+    "subW": 366,
+    "overflow": false,
+    "comboText": "连×9",
+    "comboHidden": false,
+    "comboRect": {
+     "x": 335.734375,
+     "y": 44,
+     "w": 44.265625,
+     "h": 22
+    },
+    "rankText": "实习生 0%",
+    "rankClipped": false
+   },
+   "fxTexts": [
+    {
+     "x": 183,
+     "y": 186,
+     "text": "连点×11 +1"
+    },
+    {
+     "x": 205,
+     "y": 212,
+     "text": "连点×10 +1"
+    },
+    {
+     "x": 192,
+     "y": 99,
+     "text": "✓ 戳屏幕完成！"
+    }
+   ],
+   "tap390": {
+    "taps": 30,
+    "totalClicksBefore": 0,
+    "totalClicksAfter": 30,
+    "deltaClicks": 30,
+    "pageElapsedMs": 2831,
+    "dispatchMsAvg": 8.53,
+    "dispatched": [
+     {
+      "i": 1,
+      "x": 188,
+      "y": 372,
+      "dispatchMs": 21
+     },
+     {
+      "i": 2,
+      "x": 173.6,
+      "y": 360,
+      "dispatchMs": 17
+     },
+     {
+      "i": 3,
+      "x": 202.4,
+      "y": 377.6,
+      "dispatchMs": 6
+     },
+     {
+      "i": 4,
+      "x": 181.6,
+      "y": 385.6,
+      "dispatchMs": 22
+     },
+     {
+      "i": 5,
+      "x": 194.4,
+      "y": 366.4,
+      "dispatchMs": 18
+     },
+     {
+      "i": 6,
+      "x": 188,
+      "y": 372,
+      "dispatchMs": 5
+     },
+     {
+      "i": 7,
+      "x": 173.6,
+      "y": 360,
+      "dispatchMs": 5
+     },
+     {
+      "i": 8,
+      "x": 202.4,
+      "y": 377.6,
+      "dispatchMs": 20
+     },
+     {
+      "i": 9,
+      "x": 181.6,
+      "y": 385.6,
+      "dispatchMs": 4
+     },
+     {
+      "i": 10,
+      "x": 194.4,
+      "y": 366.4,
+      "dispatchMs": 5
+     },
+     {
+      "i": 11,
+      "x": 188,
+      "y": 372,
+      "dispatchMs": 6
+     },
+     {
+      "i": 12,
+      "x": 173.6,
+      "y": 360,
+      "dispatchMs": 4
+     },
+     {
+      "i": 13,
+      "x": 202.4,
+      "y": 377.6,
+      "dispatchMs": 16
+     },
+     {
+      "i": 14,
+      "x": 181.6,
+      "y": 385.6,
+      "dispatchMs": 6
+     },
+     {
+      "i": 15,
+      "x": 194.4,
+      "y": 366.4,
+      "dispatchMs": 19
+     },
+     {
+      "i": 16,
+      "x": 188,
+      "y": 372,
+      "dispatchMs": 4
+     },
+     {
+      "i": 17,
+      "x": 173.6,
+      "y": 360,
+      "dispatchMs": 5
+     },
+     {
+      "i": 18,
+      "x": 202.4,
+      "y": 377.6,
+      "dispatchMs": 4
+     },
+     {
+      "i": 19,
+      "x": 181.6,
+      "y": 385.6,
+      "dispatchMs": 4
+     },
+     {
+      "i": 20,
+      "x": 194.4,
+      "y": 366.4,
+      "dispatchMs": 4
+     },
+     {
+      "i": 21,
+      "x": 188,
+      "y": 372,
+      "dispatchMs": 6
+     },
+     {
+      "i": 22,
+      "x": 173.6,
+      "y": 360,
+      "dispatchMs": 20
+     },
+     {
+      "i": 23,
+      "x": 202.4,
+      "y": 377.6,
+      "dispatchMs": 5
+     },
+     {
+      "i": 24,
+      "x": 181.6,
+      "y": 385.6,
+      "dispatchMs": 4
+     },
+     {
+      "i": 25,
+      "x": 194.4,
+      "y": 366.4,
+      "dispatchMs": 5
+     },
+     {
+      "i": 26,
+      "x": 188,
+      "y": 372,
+      "dispatchMs": 4
+     },
+     {
+      "i": 27,
+      "x": 173.6,
+      "y": 360,
+      "dispatchMs": 5
+     },
+     {
+      "i": 28,
+      "x": 202.4,
+      "y": 377.6,
+      "dispatchMs": 4
+     },
+     {
+      "i": 29,
+      "x": 181.6,
+      "y": 385.6,
+      "dispatchMs": 3
+     },
+     {
+      "i": 30,
+      "x": 194.4,
+      "y": 366.4,
+      "dispatchMs": 5
+     }
+    ]
+   },
+   "cardsAutoOpen": {
+    "openedAtMs": 1796112772007,
+    "modals": {
+     "cards": true,
+     "team": false,
+     "journal": false,
+     "arcade": false,
+     "welcome": false,
+     "boss-choice": false
+    }
+   },
+   "cardsInfo": {
+    "title": "今日摸鱼卡",
+    "options": [
+     {
+      "name": "空调坏了",
+      "rarity": "普通",
+      "desc": "今天挂机 +10%，但离线效率 -5%"
+     },
+     {
+      "name": "老板出差",
+      "rarity": "普通",
+      "desc": "今天巡逻奖励 +50%，且巡逻来得多 30%"
+     },
+     {
+      "name": "手速上头",
+      "rarity": "普通",
+      "desc": "今天点击力 +80%"
+     }
+    ],
+    "skipRect": {
+     "x": 33.59375,
+     "y": 574.5,
+     "w": 322.796875,
+     "h": 42
+    },
+    "panelRect": {
+     "x": 15.59375,
+     "y": 209.5,
+     "w": 358.796875,
+     "h": 425
+    }
+   },
+   "cardsSkip": {
+    "seq": 31,
+    "kind": "click",
+    "x": 195,
+    "y": 595.5,
+    "label": "今天先不选（真实点击）",
+    "t": 1796112772100,
+    "dispatchMs": 6,
+    "downMs": 1,
+    "upMs": 1,
+    "selector": "#cards-skip",
+    "rect": {
+     "x": 33.59375,
+     "y": 574.5,
+     "w": 322.796875,
+     "h": 42,
+     "cx": 194.9921875,
+     "cy": 595.5
+    },
+    "hit": {
+     "tag": "BUTTON",
+     "id": "cards-skip",
+     "cls": "ghost",
+     "rect": {
+      "x": 33.59375,
+      "y": 574.5,
+      "w": 322.796875,
+      "h": 42
+     },
+     "disabled": false,
+     "role": ""
+    },
+    "ok": true,
+    "closed": true
+   },
+   "buy3": {
+    "bought": [
+     {
+      "id": "coffee",
+      "level": 1,
+      "moyuBefore": 1000000000036.1467,
+      "moyuAfter": 1000000000021.2175,
+      "hitOk": true,
+      "rect": {
+       "x": 8,
+       "y": 695.75,
+       "w": 140,
+       "h": 119.25,
+       "cx": 78,
+       "cy": 755.375
+      }
+     },
+     {
+      "id": "phone",
+      "level": 1,
+      "moyuBefore": 1000000000036.1467,
+      "moyuAfter": 999999999971.6461,
+      "hitOk": true,
+      "rect": {
+       "x": 156,
+       "y": 679.5,
+       "w": 140,
+       "h": 135.5,
+       "cx": 226,
+       "cy": 747.25
+      }
+     },
+     {
+      "id": "water",
+      "level": 1,
+      "moyuBefore": 1000000000036.1467,
+      "moyuAfter": 999999999872.1823,
+      "hitOk": true,
+      "rect": {
+       "x": 304,
+       "y": 679.5,
+       "w": 140,
+       "h": 135.5,
+       "cx": 374,
+       "cy": 747.25
+      }
+     }
+    ],
+    "levels": {
+     "coffee": 1,
+     "phone": 1,
+     "water": 1
+    },
+    "moyuBefore": 1000000000036.1467,
+    "moyuAfter": 999999999872.2894
+   },
+   "decor": {
+    "bought": [
+     {
+      "id": "plant",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 288.390625,
+       "y": 672.578125,
+       "w": 64,
+       "h": 44,
+       "cx": 320.390625,
+       "cy": 694.578125
+      },
+      "scrolls": 0
+     },
+     {
+      "id": "lamp",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 288.390625,
+       "y": 466.578125,
+       "w": 64,
+       "h": 44,
+       "cx": 320.390625,
+       "cy": 488.578125
+      },
+      "scrolls": 1
+     },
+     {
+      "id": "rug",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 287.546875,
+       "y": 520.578125,
+       "w": 64.84375,
+       "h": 44,
+       "cx": 319.96875,
+       "cy": 542.578125
+      },
+      "scrolls": 0
+     },
+     {
+      "id": "fridge",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 285.4375,
+       "y": 574.578125,
+       "w": 66.953125,
+       "h": 44,
+       "cx": 318.9140625,
+       "cy": 596.578125
+      },
+      "scrolls": 0
+     },
+     {
+      "id": "chair",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 277.796875,
+       "y": 628.578125,
+       "w": 74.59375,
+       "h": 44,
+       "cx": 315.09375,
+       "cy": 650.578125
+      },
+      "scrolls": 0
+     },
+     {
+      "id": "aquarium",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 270.4375,
+       "y": 682.578125,
+       "w": 81.953125,
+       "h": 44,
+       "cx": 311.4140625,
+       "cy": 704.578125
+      },
+      "scrolls": 0
+     },
+     {
+      "id": "projector",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 288.390625,
+       "y": 667.578125,
+       "w": 64,
+       "h": 44,
+       "cx": 320.390625,
+       "cy": 689.578125
+      },
+      "scrolls": 1
+     },
+     {
+      "id": "catbed",
+      "ok": true,
+      "hitOk": true,
+      "rect": {
+       "x": 285.84375,
+       "y": 722.078125,
+       "w": 66.546875,
+       "h": 44,
+       "cx": 319.1171875,
+       "cy": 744.078125
+      },
+      "scrolls": 0
+     }
+    ],
+    "owned": [
+     "plant",
+     "lamp",
+     "rug",
+     "fridge",
+     "chair",
+     "aquarium",
+     "projector",
+     "catbed"
+    ],
+    "all8": true,
+    "moyu": 997765256881.1208
+   },
+   "welcome": {
+    "text": "欢迎回来摸鱼\n\n你离开的 1 小时 0 分 里，悄悄摸了\n\n1.23万 摸鱼值\n\n离线效率 95%｜12 小时封顶\n\n继续摸鱼",
+    "okRect": {
+     "x": 59,
+     "y": 475,
+     "w": 272,
+     "h": 48
+    },
+    "panel": {
+     "x": 35,
+     "y": 297,
+     "w": 320,
+     "h": 250
+    },
+    "click": {
+     "ok": true,
+     "closed": true
+    }
+   },
+   "afterReload": {
+    "decor": [
+     "plant",
+     "lamp",
+     "rug",
+     "fridge",
+     "chair",
+     "aquarium",
+     "projector",
+     "catbed"
+    ],
+    "levels": {
+     "coffee": 1,
+     "phone": 1,
+     "water": 1
+    },
+    "totalClicks": 30
+   },
+   "tap375": {
+    "taps": 5,
+    "totalClicksBefore": 30,
+    "totalClicksAfter": 35,
+    "delta": 5
+   },
+   "tap1280": {
+    "taps": 5,
+    "totalClicksBefore": 35,
+    "totalClicksAfter": 40,
+    "delta": 5
+   },
+   "rotateHint": {
+    "display": "none",
+    "visible": false,
+    "text": "横屏下场景较矮，建议竖屏游玩",
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   },
+   "tapInput": [
+    {
+     "i": 1,
+     "x": 188,
+     "y": 372,
+     "dispatchMs": 21
+    },
+    {
+     "i": 2,
+     "x": 173.6,
+     "y": 360,
+     "dispatchMs": 17
+    },
+    {
+     "i": 3,
+     "x": 202.4,
+     "y": 377.6,
+     "dispatchMs": 6
+    },
+    {
+     "i": 4,
+     "x": 181.6,
+     "y": 385.6,
+     "dispatchMs": 22
+    },
+    {
+     "i": 5,
+     "x": 194.4,
+     "y": 366.4,
+     "dispatchMs": 18
+    },
+    {
+     "i": 6,
+     "x": 188,
+     "y": 372,
+     "dispatchMs": 5
+    },
+    {
+     "i": 7,
+     "x": 173.6,
+     "y": 360,
+     "dispatchMs": 5
+    },
+    {
+     "i": 8,
+     "x": 202.4,
+     "y": 377.6,
+     "dispatchMs": 20
+    },
+    {
+     "i": 9,
+     "x": 181.6,
+     "y": 385.6,
+     "dispatchMs": 4
+    },
+    {
+     "i": 10,
+     "x": 194.4,
+     "y": 366.4,
+     "dispatchMs": 5
+    },
+    {
+     "i": 11,
+     "x": 188,
+     "y": 372,
+     "dispatchMs": 6
+    },
+    {
+     "i": 12,
+     "x": 173.6,
+     "y": 360,
+     "dispatchMs": 4
+    },
+    {
+     "i": 13,
+     "x": 202.4,
+     "y": 377.6,
+     "dispatchMs": 16
+    },
+    {
+     "i": 14,
+     "x": 181.6,
+     "y": 385.6,
+     "dispatchMs": 6
+    },
+    {
+     "i": 15,
+     "x": 194.4,
+     "y": 366.4,
+     "dispatchMs": 19
+    },
+    {
+     "i": 16,
+     "x": 188,
+     "y": 372,
+     "dispatchMs": 4
+    },
+    {
+     "i": 17,
+     "x": 173.6,
+     "y": 360,
+     "dispatchMs": 5
+    },
+    {
+     "i": 18,
+     "x": 202.4,
+     "y": 377.6,
+     "dispatchMs": 4
+    },
+    {
+     "i": 19,
+     "x": 181.6,
+     "y": 385.6,
+     "dispatchMs": 4
+    },
+    {
+     "i": 20,
+     "x": 194.4,
+     "y": 366.4,
+     "dispatchMs": 4
+    },
+    {
+     "i": 21,
+     "x": 188,
+     "y": 372,
+     "dispatchMs": 6
+    },
+    {
+     "i": 22,
+     "x": 173.6,
+     "y": 360,
+     "dispatchMs": 20
+    },
+    {
+     "i": 23,
+     "x": 202.4,
+     "y": 377.6,
+     "dispatchMs": 5
+    },
+    {
+     "i": 24,
+     "x": 181.6,
+     "y": 385.6,
+     "dispatchMs": 4
+    },
+    {
+     "i": 25,
+     "x": 194.4,
+     "y": 366.4,
+     "dispatchMs": 5
+    },
+    {
+     "i": 26,
+     "x": 188,
+     "y": 372,
+     "dispatchMs": 4
+    },
+    {
+     "i": 27,
+     "x": 173.6,
+     "y": 360,
+     "dispatchMs": 5
+    },
+    {
+     "i": 28,
+     "x": 202.4,
+     "y": 377.6,
+     "dispatchMs": 4
+    },
+    {
+     "i": 29,
+     "x": 181.6,
+     "y": 385.6,
+     "dispatchMs": 3
+    },
+    {
+     "i": 30,
+     "x": 194.4,
+     "y": 366.4,
+     "dispatchMs": 5
+    }
+   ],
+   "modalAssertion": {
+    "rule": "所有场景截图前后均断言 6 个模态全部 hidden；面板截图为评审对象本身，断言仅目标面板可见",
+    "shots": 25,
+    "dirty": 0
+   }
+  },
+  "boss": {
+   "choice": {
+    "tell": "有人过来了——他一路盯着别人的屏幕走过来",
+    "opts": [
+     {
+      "choice": "act-busy",
+      "label": "立刻装忙",
+      "rect": {
+       "x": 28.59375,
+       "y": 465,
+       "w": 332.796875,
+       "h": 48
+      }
+     },
+     {
+      "choice": "switch-screen",
+      "label": "切到工作界面",
+      "rect": {
+       "x": 28.59375,
+       "y": 523,
+       "w": 332.796875,
+       "h": 48
+      }
+     },
+     {
+      "choice": "keep-slacking",
+      "label": "继续摸鱼",
+      "rect": {
+       "x": 28.59375,
+       "y": 581,
+       "w": 332.796875,
+       "h": 48
+      }
+     }
+    ],
+    "box": {
+     "x": 15.59375,
+     "y": 426,
+     "w": 358.796875,
+     "h": 227
+    },
+    "timerAt300ms": "94%",
+    "showDelayMs": 146.8,
+    "timerAt700ms": "92.3%",
+    "picked": {
+     "seq": 52,
+     "kind": "click",
+     "x": 195,
+     "y": 547,
+     "label": "老板选「切到工作界面」（真实点击）",
+     "t": 1796112782305,
+     "dispatchMs": 14,
+     "downMs": 7,
+     "upMs": 0,
+     "selector": "#boss-opts button[data-choice=\"switch-screen\"]",
+     "rect": {
+      "x": 28.59375,
+      "y": 523,
+      "w": 332.796875,
+      "h": 48,
+      "cx": 194.9921875,
+      "cy": 547
+     },
+     "hit": {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "",
+      "rect": {
+       "x": 28.59375,
+       "y": 523,
+       "w": 332.796875,
+       "h": 48
+      },
+      "disabled": false,
+      "role": ""
+     },
+     "ok": true
+    },
+    "pickedAtMs": 403.1,
+    "result": {
+     "picked": "switch-screen",
+     "result": "王总：屏幕挺干净啊。 +90",
+     "hidden": false
+    },
+    "hideAfterPickMs": 263.4,
+    "readAndDecideMs": 403.1,
+    "moyuBefore": 997765256884.5531,
+    "moyuAfter": 997765256976.3613,
+    "surviveStreakAfter": 1,
+    "hitOk": true
+   },
+   "timeout": {
+    "windowMs": 5102.6,
+    "midTimerAt2300ms": "54%",
+    "tell": "有人过来了——他一路盯着别人的屏幕走过来",
+    "moyuBefore": 997765256980.9373,
+    "moyuAfter": 997765256992.304,
+    "surviveStreakAfter": 1,
+    "notCaught": true
+   }
+  },
+  "panels": {
+   "arcade": {
+    "openMs": 10.7,
+    "closeMs": 11.1,
+    "closeBtn": {
+     "w": 44,
+     "h": 44,
+     "x": 323.390625,
+     "y": 169
+    },
+    "panelRect": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 844
+    }
+   },
+   "team": {
+    "openMs": 19.8,
+    "closeMs": 11.9,
+    "tabs": true,
+    "body": {
+     "x": 33.59375,
+     "y": 164.078125,
+     "w": 322.796875,
+     "h": 602.828125,
+     "scrollH": 932
+    }
+   },
+   "journal": {
+    "openMs": 24.6,
+    "closeMs": 16.3
+   },
+   "arcade375": {
+    "openMs": 7.1,
+    "closeMs": 19.7
+   },
+   "journal1280": {
+    "openMs": 24.2,
+    "closeMs": 5.5
+   }
+  },
+  "stability": {
+   "v390_newbie": {
+    "samples": 17,
+    "canvasY": [
+     131
+    ],
+    "canvasH": [
+     552
+    ],
+    "hudH": [
+     131
+    ],
+    "shopH": [
+     161.3
+    ],
+    "canvasJumps": 0
+   },
+   "v390_afterBuy": {
+    "samples": 14,
+    "canvasY": [
+     75
+    ],
+    "canvasH": [
+     595
+    ],
+    "hudH": [
+     75
+    ],
+    "shopH": [
+     174.5
+    ],
+    "canvasJumps": 0
+   },
+   "v375": {
+    "samples": 14,
+    "canvasY": [
+     55.2
+    ],
+    "canvasH": [
+     454
+    ],
+    "hudH": [
+     55.2
+    ],
+    "shopH": [
+     158
+    ],
+    "canvasJumps": 0
+   },
+   "v1280": {
+    "samples": 14,
+    "canvasY": [
+     75
+    ],
+    "canvasH": [
+     551
+    ],
+    "hudH": [
+     75
+    ],
+    "shopH": [
+     174.5
+    ],
+    "canvasJumps": 0
+   }
+  },
+  "version": {
+   "aboutVersion": "v1.0.5 · 2026-11-27",
+   "appVersion": "dev-hooks-present"
+  },
+  "errors": []
+ },
+ "uiCards": {
+  "v390_newbie": {
+   "shop": {
+    "x": 0,
+    "y": 682.8,
+    "w": 390,
+    "h": 161.3,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 159,
+    "clientH": 159
+   },
+   "cardHeightSet": [
+    122
+   ],
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 131,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 129,
+    "clientH": 129
+   },
+   "canvas": {
+    "x": 0,
+    "y": 131,
+    "w": 390,
+    "h": 552,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 552,
+    "clientH": 552
+   }
+  },
+  "v390_afterGrant": {
+   "shop": {
+    "x": 0,
+    "y": 685.8,
+    "w": 390,
+    "h": 158.3,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 156,
+    "clientH": 156
+   },
+   "cardHeightSet": [
+    119,
+    122
+   ],
+   "hud": null,
+   "canvas": null
+  },
+  "v390_afterBuy": {
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "cardHeightSet": [
+    136
+   ],
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   }
+  },
+  "v390_arcade": {
+   "shop": null,
+   "cardHeightSet": null,
+   "hud": null,
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   }
+  },
+  "v390_teamDecor": {
+   "shop": null,
+   "cardHeightSet": null,
+   "hud": null,
+   "canvas": null
+  },
+  "v390_journal": {
+   "shop": null,
+   "cardHeightSet": null,
+   "hud": null,
+   "canvas": null
+  },
+  "v390_afterReload": {
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "cardHeightSet": [
+    136
+   ],
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   }
+  },
+  "v375": {
+   "shop": {
+    "x": 0,
+    "y": 509,
+    "w": 375,
+    "h": 158,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 156,
+    "clientH": 156
+   },
+   "cardHeightSet": [
+    125
+   ],
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 55.2,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 110,
+    "clientH": 53
+   },
+   "canvas": {
+    "x": 0,
+    "y": 55.2,
+    "w": 375,
+    "h": 454,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 454,
+    "clientH": 454
+   }
+  },
+  "v375_arcade": {
+   "shop": null,
+   "cardHeightSet": null,
+   "hud": null,
+   "canvas": null
+  },
+  "v1280": {
+   "shop": {
+    "x": 190,
+    "y": 625.5,
+    "w": 900,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "cardHeightSet": [
+    136
+   ],
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   }
+  },
+  "v1280_journal": {
+   "shop": null,
+   "cardHeightSet": null,
+   "hud": null,
+   "canvas": null
+  },
+  "v390_dsf1": {
+   "shop": {
+    "x": 0,
+    "y": 669.5,
+    "w": 390,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "cardHeightSet": [
+    136
+   ],
+   "hud": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "canvas": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   }
+  },
+  "v1280_dsf1": {
+   "shop": {
+    "x": 190,
+    "y": 625.5,
+    "w": 900,
+    "h": 174.5,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 173,
+    "clientH": 173
+   },
+   "cardHeightSet": [
+    136
+   ],
+   "hud": {
+    "x": 190,
+    "y": 0,
+    "w": 900,
+    "h": 75,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "flex",
+    "overflow": "visible",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 110,
+    "clientH": 73
+   },
+   "canvas": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   }
+  }
+ }
+}

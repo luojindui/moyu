@@ -1603,7 +1603,15 @@ body.onboarding #btn-arcade .arcade-badge {
   font-weight: 700;
   white-space: nowrap;
 }
-.fab .energy-badge { background: #8be28b; color: #10241a; }
+.fab .energy-badge {
+  background: #8be28b;
+  color: #10241a;
+  /* 精力角标较宽（"精力 100"），放左下避免与天赋角标（右上）重叠 */
+  top: auto;
+  bottom: -4px;
+  right: auto;
+  left: -4px;
+}
 .fab .talent-badge { background: #ffd76e; color: #10241a; }
 .fab .arcade-badge { background: #7ec8ff; color: #10241a; }
 

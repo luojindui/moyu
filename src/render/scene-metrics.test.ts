@@ -22,8 +22,10 @@ describe("场景比例（用户反馈：桌子别太大、人物电脑别太小�
     expect(SCENE_METRICS.pcSizeU).toBeGreaterThanOrEqual(1.2);
   });
 
-  it("人物必须坐在桌后：底边压进桌沿的深度 > 桌板厚度（否则腿露在桌面上=站在桌子上）", () => {
-    expect(SCENE_METRICS.workerSeatOverlapU).toBeGreaterThan(SCENE_METRICS.deskTopThicknessU);
+  it("人物坐姿：底边必须落在桌板厚度之内（0 < overlap < 桌板厚度）", () => {
+    // 小于桌板厚度 → 整个人藏在桌后；大于它 → 脚会从桌板下面露出来（上轮就是这样翻车的）
+    expect(SCENE_METRICS.workerSeatOverlapU).toBeGreaterThan(0.08);
+    expect(SCENE_METRICS.workerSeatOverlapU).toBeLessThan(SCENE_METRICS.deskTopThicknessU);
   });
 
   it("桌板不能太厚（原 0.5u 像 20cm 厚木板，评审建议 ≈0.25u）", () => {

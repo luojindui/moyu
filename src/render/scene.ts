@@ -28,7 +28,7 @@ export const SCENE_METRICS = {
   /** 桌板厚度（u） */
   deskTopThicknessU: 0.26,
   /** 人物底边压进桌沿多少 u（必须 > 桌板厚度，否则腿露在桌面上＝"站在桌子上"） */
-  workerSeatOverlapU: 0.34, // 必须 > 桌板厚度 0.26，留 0.08 余量（测试守着）
+  workerSeatOverlapU: 0.16, // 必须 < 桌板厚度 0.26：底边藏在桌板内，超出就会把脚露到桌下
 } as const;
 
 export const SPRITE_MAP = {
@@ -122,7 +122,7 @@ export class Scene {
     const vw = this.w / this.scale;
     const vh = this.h / this.scale;
     // 地面高度自适应：短屏（375×667 / 桌面横屏）地板不再固定占 4.2u，否则墙面被压扁、场景挤成一团
-    const groundY = vh - Math.min(4.2 * 16, vh * 0.36);
+    const groundY = vh - Math.min(4.2 * 16, vh * 0.30);
     const deskX = vw / 2 - 2.2 * 16;
     const deskY = groundY - 1.9 * 16;
     return { vw, vh, groundY, deskX, deskY };
@@ -227,10 +227,22 @@ export class Scene {
     R(boardX + 1.55 * u * bws, boardY + 0.3 * u * bws, 0.75 * u * bws, 0.55 * u * bws, "#f3e27a");
     R(boardX + 1.62 * u * bws, boardY + 0.85 * u * bws, 0.4 * u * bws, 0.36 * u * bws, "#9fe0a0");
     if (this.note) {
-      ctx.fillStyle = "#3a3020";
-      ctx.font = `${Math.max(9, 1.6 * s)}px system-ui`;
+      // 便签文字按便签内宽截断（原来固定 8 字会溢出 25px、压到深色墙上读不清）
+      const noteMaxW = 0.7 * u * bws * s - 4 * s;
+      ctx.font = `bold ${Math.max(8, Math.round(1.1 * s))}px system-ui`;
       ctx.textAlign = "left";
-      ctx.fillText(this.note.slice(0, 8), (boardX + 1.6 * u * bws) * s, (boardY + 0.62 * u * bws) * s);
+      let txt = "";
+      for (const ch of this.note) {
+        if (ctx.measureText(txt + ch).width > noteMaxW) break;
+        txt += ch;
+      }
+      const nx = Math.round((boardX + 1.62 * u * bws) * s);
+      const ny = Math.round((boardY + 0.42 * u * bws) * s);
+      ctx.lineWidth = Math.max(1, s * 0.4);
+      ctx.strokeStyle = "rgba(58,48,32,0.55)";
+      ctx.strokeText(txt, nx, ny);
+      ctx.fillStyle = "#3a3020";
+      ctx.fillText(txt, nx, ny);
     }
     }
 
@@ -253,7 +265,7 @@ export class Scene {
 
     // 绿植（左下）：矮圆盆 + 分叶（需购买「绿萝」）
     if (this.decor.includes("plant")) {
-    const plantX = 0.75 * u;
+    const plantX = 1.4 * u;
     const potTop = groundY - 0.6 * u; // 盆口
     ctx.globalAlpha = 0.24;
     R(plantX - 0.05 * u, groundY - 0.08 * u, 0.85 * u, 0.2 * u, "#262b42"); // 盆阴影
@@ -292,7 +304,9 @@ export class Scene {
     // 饮水机（右墙脚，桌子右侧）：2u 高、底边贴地（用户反馈：之前太小）
     const COOLER_SIZE = SCENE_METRICS.coolerSizeU * u;
     const coolerX = vw - 2.15 * u;
-    const coolerY = groundY - COOLER_SIZE;
+    const coolerSnapK = Math.max(1, Math.round((COOLER_SIZE * s) / 16));
+    const coolerDrawnH = (16 * coolerSnapK) / s;
+    const coolerY = groundY - coolerDrawnH; // 精确贴地（原来会浮 4-7px）
     // 接触阴影
     ctx.globalAlpha = 0.28;
     R(coolerX + 0.15 * u, groundY - 0.12 * u, COOLER_SIZE * 0.75, 0.28 * u, "#262b42");
@@ -308,8 +322,10 @@ export class Scene {
     // 人物底部落在桌沿下方一点（被桌板自然遮住），整体比原来大 75%
     // 人物略偏左，显示器偏右：形成"坐在桌前偏一侧"的自然构图，互不遮挡太多
     const wkrX = vw / 2 - WORKER_SIZE / 2 - 0.18 * u;
-    // 坐在桌后：底边压进桌板下方 0.22u（> 桌板 0.26u 厚度的一半），腿被桌面自然遮住
-    const wkrY = deskY + SCENE_METRICS.workerSeatOverlapU * u - WORKER_SIZE;
+    // 坐姿锚定：按"整数吸附后的真实高度"算 y，保证底边精确落在桌板厚度之内（不会露出脚）
+    const wkrSnapK = Math.max(1, Math.round((WORKER_SIZE * s) / 16));
+    const wkrDrawnH = (16 * wkrSnapK) / s; // 实际绘制高度（虚拟单位）
+    const wkrY = deskY + SCENE_METRICS.workerSeatOverlapU * u - wkrDrawnH;
     const activeWorker = this.sprites.workers?.[this.palette % (this.sprites.workers.length || 1)] ?? worker;
     if (activeWorker) {
       activeWorker.draw(ctx, this.workerCol, row, wkrX, wkrY, s, WORKER_SIZE);
@@ -435,7 +451,7 @@ export class Scene {
 
     // 护眼台灯（桌面上方，挂在桌板右侧）
     if (has("lamp")) {
-      const lx = vw / 2 - 1.45 * u; // 固定在桌面左侧（矮墙分支挪到右侧会悬空在桌外）
+      const lx = vw / 2 + (shortView ? 1.15 * u : -1.45 * u); // 矮墙放桌右（避开窗）、正常放桌左
       const ly = groundY - 3.15 * u; // 杆底 = 桌面（groundY-2u）
       R(lx, ly, 0.18 * u, 1.2 * u, "#8a8f9c"); // 灯杆
       R(lx - 0.25 * u, ly - 0.3 * u, 0.72 * u, 0.32 * u, "#ffd76e"); // 灯罩
@@ -481,12 +497,12 @@ export class Scene {
     }
 
     // 鱼缸（左墙，绿植上方）
-    if (has("aquarium")) {
+    if (has("aquarium") && !shortView) {
       // 高度自适应：矮屏时挂在右侧墙面下方（公告板已上移），避免与公告板/挂钟重叠
       const tws = shortView ? 0.75 : 1; // 短屏等比缩小
       // 正常高度：挂在公告板右侧（避开挂钟）；矮墙：挪到左墙绿植上方，避免墙饰互压
-      const ax = shortView ? 0.3 * u : vw - 1.75 * u;
-      const ay = shortView ? Math.max(1 * u, groundY - 3.5 * u) : 2.9 * u;
+      const ax = vw - 1.75 * u;
+      const ay = 2.9 * u;
       R(ax - 0.08 * u * tws, ay - 0.14 * u * tws, 1.66 * u * tws, 1.34 * u * tws, "#262b42"); // 描边
       R(ax, ay, 1.6 * u * tws, 1.2 * u * tws, "#3f6f8a"); // 水
       R(ax - 0.06 * u * tws, ay - 0.1 * u * tws, 1.72 * u * tws, 0.12 * u * tws, "#8a9aa5");
@@ -524,7 +540,7 @@ export class Scene {
     // 工位猫窝（桌下地面）：窝 + 一只猫
     if (has("catbed")) {
       const bx = vw / 2 - 0.15 * u; // 中偏右一点，避开桌下横撑
-      const by = groundY - 0.78 * u;
+      const by = groundY - 0.78 * u; // 底边 0.03u 内贴地
       ctx.globalAlpha = 0.24;
       R(bx - 0.05 * u, groundY + 0.16 * u, 1.52 * u, 0.22 * u, "#262b42"); // 接触阴影
       ctx.globalAlpha = 1;

@@ -1,0 +1,57 @@
+启动模态清理：[]  clean=true
+
+=== P0 初始量测/首屏截图(390) ===
+canvas={"x":0,"y":131,"w":390,"h":552,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":390,"clientW":390,"scrollH":552,"clientH":552} scale=3 groundY=353
+worker={"x":148,"y":328,"w":80,"h":80} desk={"x":113,"y":388,"w":164,"h":13} pc={"x":205,"y":331,"w":64,"h":64}
+A01 截图完成；FAB=[["btn-arcade",44,44],["btn-team",44,44],["btn-mute",44,44],["btn-journal",44,44]]
+
+=== P1 连戳30下+输入延迟 ===
+连击 HUD={"subW":366,"overflow":false,"comboText":"连×9","comboHidden":false,"comboRect":{"x":335.734375,"y":44,"w":44.265625,"h":22},"rankText":"实习生 0%","rankClipped":false}
+戳 30 下：totalClicks 0 → 30（+30）；输入延迟 {"downs":30,"hudMutations":19,"median":49.69999980926514,"p90":199.19999980926514,"max":231.39999961853027,"samples":[32.9,98,49.8,32.5,15.8,82.6,81.5,231.4,82.3,49.7,32.5,15.4,82.6,65.6,49.5,32.4,32.5,32.5,199.2]}
+摸鱼卡：3 张可选，已真实点击「今天先不选」关闭
+
+=== P2 购买3次升级 ===
+买 coffee: level=1 点击命中=true
+买 phone: level=1 点击命中=true
+买 water: level=1 点击命中=true
+升级后 levels={"coffee":1,"phone":1,"water":1} 卡片高度集合=[136]
+
+=== P3a 摸鱼站面板 ===
+摸鱼站 开=10.7ms 关=11.1ms 关闭按钮={"w":44,"h":44,"x":323.390625,"y":169}
+
+=== P3b 摸鱼小队+买齐8件家具 ===
+家具 plant: owned=true 点击命中=true 滚动0次
+家具 lamp: owned=true 点击命中=true 滚动1次
+家具 rug: owned=true 点击命中=true 滚动0次
+家具 fridge: owned=true 点击命中=true 滚动0次
+家具 chair: owned=true 点击命中=true 滚动0次
+家具 aquarium: owned=true 点击命中=true 滚动0次
+家具 projector: owned=true 点击命中=true 滚动1次
+家具 catbed: owned=true 点击命中=true 滚动0次
+小队 开=19.8ms 关=11.9ms；家具 8/8
+
+=== P3c 日报面板 ===
+日报 开=24.6ms 关=16.3ms；版本=v1.0.5 · 2026-11-27
+
+=== P4a 老板choice-真实点击 ===
+老板(choice)：弹层延迟=146.8ms 点击时刻=+403.1ms 结果={"picked":"switch-screen","result":"王总：屏幕挺干净啊。 +90","hidden":false} 选项=[["act-busy",48],["switch-screen",48],["keep-slacking",48]]
+
+=== P4b 老板choice-5秒窗口超时实测 ===
+老板超时：窗口 5102.6ms（2300ms 时倒计时条=54%）
+
+=== P5 离线欢迎面板 ===
+欢迎面板：已打开并真实点击关闭。文本=欢迎回来摸鱼 |  | 你离开的 1 小时 0 分 里，悄悄摸了 |  | 1.23万 摸鱼值 |  | 离线效率 95%｜12 小时封顶 |  | 继续摸鱼
+重载后：decor=8/8 levels={"coffee":1,"phone":1,"water":1}
+
+=== P6 375x667 小屏试玩+截图 ===
+375：canvas={"x":0,"y":55.2,"w":375,"h":454,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":375,"clientW":375,"scrollH":454,"clientH":454} scale=3 groundY=291 FAB=[["btn-arcade",44,44,321,297],["btn-team",44,44,321,349],["btn-mute",44,44,321,401],["btn-journal",44,44,321,453]]
+375 戳5下 delta=5，面板开=7.1ms
+
+=== P7 1280x800 桌面试玩+截图 ===
+1280：canvas={"x":190,"y":75,"w":900,"h":551,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":900,"clientW":900,"scrollH":551,"clientH":551} app={"x":190,"y":0,"w":900,"h":800,"radius":"0px","fontSize":"16px","display":"flex","overflow":"visible","scrollW":900,"clientW":900,"scrollH":800,"clientH":800} scale=4 FAB右缘=[["btn-arcade",1080,413],["btn-team",1080,465],["btn-mute",1080,517],["btn-journal",1080,569]] app右缘=1090.0
+1280 戳5下 delta=5，面板开=24.2ms，rotateHint={"display":"none","visible":false,"text":"横屏下场景较矮，建议竖屏游玩","rect":{"x":0,"y":0,"w":0,"h":0}}
+
+=== P8 像素网格截图(dsf=1) ===
+像素截图完成 dsf1：390 canvas={"x":0,"y":75,"w":390,"h":595,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":390,"clientW":390,"scrollH":595,"clientH":595} / 1280 canvas={"x":190,"y":75,"w":900,"h":551,"radius":"0px","fontSize":"16px","display":"block","overflow":"clip","scrollW":900,"clientW":900,"scrollH":551,"clientH":551}
+
+完成：场景/面板截图 25 张，输入事件 67 次（全部真实 Input 事件），错误 0

@@ -1,0 +1,658 @@
+{
+ "monitor_face": {
+  "workerRect": {
+   "x": 148,
+   "y": 312,
+   "w": 80,
+   "h": 80
+  },
+  "pcRect": {
+   "x": 205,
+   "y": 315,
+   "w": 64,
+   "h": 64
+  },
+  "workerOpaqueBBox_page": {
+   "x": 153,
+   "y": 317,
+   "x1": 218,
+   "y1": 392
+  },
+  "monitorOpaqueBBox_page": {
+   "x": 205,
+   "y": 315,
+   "x1": 269,
+   "y1": 379
+  },
+  "eyeBBox_page": {
+   "x": 168,
+   "y": 337,
+   "x1": 213,
+   "y1": 377
+  },
+  "monitorOpaque_vs_workerOpaque": {
+   "w": 13,
+   "h": 62,
+   "area": 806,
+   "positive": true
+  },
+  "monitorOpaque_vs_eyes": {
+   "w": 8,
+   "h": 40,
+   "area": 320,
+   "positive": true
+  },
+  "verdict": "显示器盖到眼睛"
+ },
+ "seat_rows": {
+  "workerRect": {
+   "x": 148,
+   "y": 312,
+   "w": 80,
+   "h": 80
+  },
+  "deskRect": {
+   "x": 113,
+   "y": 372,
+   "w": 164,
+   "h": 13
+  },
+  "boardBottom": 385,
+  "deskOutlineTop": 369,
+  "workerBottom": 392,
+  "visibleBelowBoardCss": 7,
+  "visibleBelowBoardU": 0.146,
+  "bottomRows": [
+   {
+    "row": 12,
+    "topPage": 372,
+    "colors": {
+     "(0, 0, 0)": 7,
+     "(255, 255, 255)": 3,
+     "(178, 178, 178)": 1
+    }
+   },
+   {
+    "row": 13,
+    "topPage": 377,
+    "colors": {
+     "(133, 133, 133)": 6,
+     "(121, 65, 0)": 3,
+     "(0, 0, 0)": 2
+    }
+   },
+   {
+    "row": 14,
+    "topPage": 382,
+    "colors": {
+     "(0, 0, 0)": 6,
+     "(121, 65, 0)": 2,
+     "(133, 133, 133)": 2
+    }
+   },
+   {
+    "row": 15,
+    "topPage": 387,
+    "colors": {
+     "(0, 0, 0)": 2,
+     "(133, 133, 133)": 2
+    }
+   }
+  ]
+ },
+ "board_note": {
+  "textBBox": {
+   "x": 285,
+   "y": 280,
+   "x1": 329,
+   "y1": 287
+  },
+  "boardRect": {
+   "x": 208,
+   "y": 262,
+   "w": 96,
+   "h": 58
+  },
+  "textOverflowRightPx": 25,
+  "textStartOffsetFromBoardRight": 44,
+  "boardRight": 304,
+  "verdict": "文字溢出公告板右缘",
+  "contrastVsWall": 1.55
+ },
+ "fab_badges": {
+  "greenEnergy": {
+   "x": 332.0,
+   "y": 507.0,
+   "x1": 359.5,
+   "y1": 523.0,
+   "n": 938
+  },
+  "yellowTalent": {
+   "x": 354.0,
+   "y": 507.0,
+   "x1": 382.0,
+   "y1": 523.0,
+   "n": 1034
+  },
+  "overlap": {
+   "w": 5.5,
+   "h": 16.0,
+   "area": 88.0,
+   "positive": true
+  },
+  "note": "A10 截图 390×844 dsf=2，区域 x320-390 y470-530"
+ },
+ "sizes": {
+  "fab_390": [
+   {
+    "id": "btn-arcade",
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px"
+   },
+   {
+    "id": "btn-team",
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px"
+   },
+   {
+    "id": "btn-mute",
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px"
+   },
+   {
+    "id": "btn-journal",
+    "w": 44,
+    "h": 44,
+    "radius": "50%",
+    "fontSize": "20px"
+   }
+  ],
+  "fab_375": [
+   {
+    "id": "btn-arcade",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   },
+   {
+    "id": "btn-team",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   },
+   {
+    "id": "btn-mute",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   },
+   {
+    "id": "btn-journal",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   }
+  ],
+  "fab_1280": [
+   {
+    "id": "btn-arcade",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   },
+   {
+    "id": "btn-team",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   },
+   {
+    "id": "btn-mute",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   },
+   {
+    "id": "btn-journal",
+    "w": 44,
+    "h": 44,
+    "radius": "50%"
+   }
+  ],
+  "cards_skip": {
+   "x": 33.59375,
+   "y": 574.5,
+   "w": 322.796875,
+   "h": 42
+  },
+  "boss_opts": [
+   {
+    "x": 28.59375,
+    "y": 465,
+    "w": 332.796875,
+    "h": 48
+   },
+   {
+    "x": 28.59375,
+    "y": 523,
+    "w": 332.796875,
+    "h": 48
+   },
+   {
+    "x": 28.59375,
+    "y": 581,
+    "w": 332.796875,
+    "h": 48
+   }
+  ],
+  "boss_box": {
+   "x": 15.59375,
+   "y": 426,
+   "w": 358.796875,
+   "h": 227
+  },
+  "panels_ms": {
+   "arcade": {
+    "openMs": 10.7,
+    "closeMs": 11.1
+   },
+   "team": {
+    "openMs": 19.8,
+    "closeMs": 11.9
+   },
+   "journal": {
+    "openMs": 24.6,
+    "closeMs": 16.3
+   },
+   "arcade375": {
+    "openMs": 7.1,
+    "closeMs": 19.7
+   },
+   "journal1280": {
+    "openMs": 24.2,
+    "closeMs": 5.5
+   }
+  },
+  "close_btn_arcade": {
+   "w": 44,
+   "h": 44,
+   "x": 323.390625,
+   "y": 169
+  },
+  "shop_card_heights": {
+   "v390_newbie": [
+    122
+   ],
+   "v390_afterGrant": [
+    119,
+    122
+   ],
+   "v390_afterBuy": [
+    136
+   ],
+   "v390_arcade": null,
+   "v390_teamDecor": null,
+   "v390_journal": null,
+   "v390_afterReload": [
+    136
+   ],
+   "v375": [
+    125
+   ],
+   "v375_arcade": null,
+   "v1280": [
+    136
+   ],
+   "v1280_journal": null,
+   "v390_dsf1": [
+    136
+   ],
+   "v1280_dsf1": [
+    136
+   ]
+  },
+  "hud_combo": {
+   "subW": 366,
+   "overflow": false,
+   "comboText": "连×9",
+   "comboHidden": false,
+   "comboRect": {
+    "x": 335.734375,
+    "y": 44,
+    "w": 44.265625,
+    "h": 22
+   },
+   "rankText": "实习生 0%",
+   "rankClipped": false
+  },
+  "canvas_each": {
+   "v390_newbie": {
+    "x": 0,
+    "y": 131,
+    "w": 390,
+    "h": 552,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 552,
+    "clientH": 552
+   },
+   "v390_afterBuy": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "v390_arcade": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "v390_afterReload": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "v375": {
+    "x": 0,
+    "y": 55.2,
+    "w": 375,
+    "h": 454,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 375,
+    "clientW": 375,
+    "scrollH": 454,
+    "clientH": 454
+   },
+   "v1280": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   },
+   "v390_dsf1": {
+    "x": 0,
+    "y": 75,
+    "w": 390,
+    "h": 595,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 595,
+    "clientH": 595
+   },
+   "v1280_dsf1": {
+    "x": 190,
+    "y": 75,
+    "w": 900,
+    "h": 551,
+    "radius": "0px",
+    "fontSize": "16px",
+    "display": "block",
+    "overflow": "clip",
+    "scrollW": 900,
+    "clientW": 900,
+    "scrollH": 551,
+    "clientH": 551
+   }
+  }
+ },
+ "wall_decor": {
+  "v390_newbie": {
+   "items": {
+    "windowGlass": {
+     "x": 72,
+     "y": 203,
+     "w": 154,
+     "h": 101
+    },
+    "clock": {
+     "x": 277.19999999999993,
+     "y": 205.4,
+     "w": 43.2,
+     "h": 43.2
+    },
+    "aquarium": null,
+    "board": {
+     "x": 208,
+     "y": 278,
+     "w": 96,
+     "h": 57
+    },
+    "projector": null,
+    "lamp": null
+   },
+   "overlaps": {
+    "windowGlass-clock": {
+     "w": -51.2,
+     "h": 43.2,
+     "area": 0.0,
+     "positive": false
+    },
+    "windowGlass-board": {
+     "w": 18,
+     "h": 26,
+     "area": 468,
+     "positive": true
+    },
+    "clock-board": {
+     "w": 26.8,
+     "h": -29.4,
+     "area": 0.0,
+     "positive": false
+    }
+   }
+  },
+  "v375": {
+   "items": {
+    "windowGlass": {
+     "x": 72,
+     "y": 127.2,
+     "w": 154,
+     "h": 101
+    },
+    "clock": {
+     "x": 262.19999999999993,
+     "y": 129.60000000000002,
+     "w": 43.2,
+     "h": 43.2
+    },
+    "aquarium": {
+     "x": 14,
+     "y": 178.2,
+     "w": 58,
+     "h": 43
+    },
+    "board": null,
+    "projector": null,
+    "lamp": {
+     "x": 106,
+     "y": 180.2,
+     "w": 34,
+     "h": 15
+    }
+   },
+   "overlaps": {
+    "windowGlass-clock": {
+     "w": -36.2,
+     "h": 43.2,
+     "area": 0.0,
+     "positive": false
+    },
+    "windowGlass-aquarium": {
+     "w": 0,
+     "h": 43.0,
+     "area": 0.0,
+     "positive": false
+    },
+    "windowGlass-lamp": {
+     "w": 34,
+     "h": 15.0,
+     "area": 510.0,
+     "positive": true
+    },
+    "clock-aquarium": {
+     "w": -190.2,
+     "h": -5.4,
+     "area": 0,
+     "positive": false
+    },
+    "clock-lamp": {
+     "w": -122.2,
+     "h": -7.4,
+     "area": 0,
+     "positive": false
+    },
+    "aquarium-lamp": {
+     "w": -34,
+     "h": 15.0,
+     "area": 0.0,
+     "positive": false
+    }
+   }
+  },
+  "v1280": {
+   "items": {
+    "windowGlass": {
+     "x": 286,
+     "y": 171,
+     "w": 205,
+     "h": 134
+    },
+    "clock": {
+     "x": 939.6,
+     "y": 174.2,
+     "w": 57.6,
+     "h": 57.6
+    },
+    "aquarium": {
+     "x": 209,
+     "y": 204,
+     "w": 77,
+     "h": 57
+    },
+    "board": null,
+    "projector": null,
+    "lamp": {
+     "x": 531,
+     "y": 207,
+     "w": 46,
+     "h": 20
+    }
+   },
+   "overlaps": {
+    "windowGlass-clock": {
+     "w": -448.6,
+     "h": 57.6,
+     "area": 0.0,
+     "positive": false
+    },
+    "windowGlass-aquarium": {
+     "w": 0,
+     "h": 57,
+     "area": 0,
+     "positive": false
+    },
+    "windowGlass-lamp": {
+     "w": -40,
+     "h": 20,
+     "area": 0,
+     "positive": false
+    },
+    "clock-aquarium": {
+     "w": -653.6,
+     "h": 27.8,
+     "area": 0.0,
+     "positive": false
+    },
+    "clock-lamp": {
+     "w": -362.6,
+     "h": 20,
+     "area": 0,
+     "positive": false
+    },
+    "aquarium-lamp": {
+     "w": -245,
+     "h": 20,
+     "area": 0,
+     "positive": false
+    }
+   }
+  }
+ },
+ "bottoms": {
+  "v390_newbie": {
+   "workerBottomBelowDeskBoardU": 0.146,
+   "coolerBottomAboveGroundU": 0.125,
+   "fridgeBottomVsGroundU": null,
+   "catbedBottomVsGroundU": null,
+   "plantBottomVsGroundU": null,
+   "contactShadowCount": 1
+  },
+  "v375": {
+   "workerBottomBelowDeskBoardU": 0.146,
+   "coolerBottomAboveGroundU": 0.146,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.333,
+   "plantBottomVsGroundU": 0,
+   "contactShadowCount": 3
+  },
+  "v1280": {
+   "workerBottomBelowDeskBoardU": -0.016,
+   "coolerBottomAboveGroundU": 0.063,
+   "fridgeBottomVsGroundU": 0,
+   "catbedBottomVsGroundU": -0.328,
+   "plantBottomVsGroundU": 0,
+   "contactShadowCount": 3
+  }
+ }
+}
